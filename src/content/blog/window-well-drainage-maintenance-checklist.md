@@ -99,7 +99,7 @@ Most of this checklist is safe and simple for any homeowner to handle. But a few
 - **You smell sewage or see water backing up from inside the drain.** That can mean a tie-in problem with your foundation drain tile, which needs a licensed contractor.
 - **Anything involves electrical conduit or wiring near the well**, such as low-voltage well lighting that's been damaged by water. Don't troubleshoot live wiring near standing water.
 
-If you're not sure which category your well falls into, a quick call costs nothing. Reach us 24/7 at [(402) 261-0485](tel:+14022610485), especially if you're facing a closing deadline or a flooded well that needs same-day attention.
+If you're not sure which category your well falls into, a quick call costs nothing. Call [(402) 261-0485](tel:+14022610485), and say so if you're facing a closing deadline or a flooded well.
 
 ## Building Maintenance Into Your Routine
 

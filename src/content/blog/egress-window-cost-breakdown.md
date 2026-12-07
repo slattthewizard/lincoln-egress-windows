@@ -91,7 +91,7 @@ If you're weighing a discount installer against a licensed one, it's worth readi
 
 The only way to get a number you can trust is a written estimate from someone who actually looks at your foundation, not just your zip code. A real estimate walks through wall thickness and material, current opening size versus code minimum, soil conditions, drainage, and whether the interior finish work is part of the scope.
 
-We give free written estimates across Lincoln and the surrounding towns, including Waverly, Hickman, Seward, Crete, Beatrice, and Ashland. We're licensed and insured, and we keep a line open 24/7 for inspection deadlines and closing timelines that can't wait for a normal business-hours callback.
+We give free written estimates across Lincoln and the surrounding towns, including Waverly, Hickman, Seward, Crete, Beatrice, and Ashland. If you're working to an inspection deadline or a closing date, say so when you call.
 
 When you're comparing quotes from different contractors, make sure you're comparing the same scope of work. A $3,800 quote and a $6,500 quote for what sounds like the same job usually aren't actually the same job. Ask each contractor whether the price includes the permit, haul-away of excavated dirt and old concrete, a code-compliant well and cover, and any drainage tie-in.
 

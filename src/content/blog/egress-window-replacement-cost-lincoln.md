@@ -111,7 +111,7 @@ You can't change your foundation type, but you do have some control over the fin
 
 **Don't cheap out on the well material.** A budget plastic well that cracks in three winters costs more over ten years than a steel or corrugated well installed correctly the first time.
 
-**Time the job around your schedule, not a deadline crunch.** If you're not racing a home sale closing or a rental inspection, booking during Lincoln's shoulder seasons can mean more scheduling flexibility and fewer rush fees. If you are on a deadline, our 24/7 line exists specifically for that situation, so don't let timing pressure push you toward a lower-quality shortcut.
+**Time the job around your schedule, not a deadline crunch.** If you're not racing a home sale closing or a rental inspection, booking during Lincoln's shoulder seasons can mean more scheduling flexibility and fewer rush fees. If you are on a deadline, say so when you call, and don't let timing pressure push you toward a lower-quality shortcut.
 
 **Avoid DIY on anything involving concrete cutting or the foundation wall.** Cutting a load-bearing wall wrong, or misjudging drainage slope, can turn a $5,000 job into a $12,000 repair. Electrical lines near window wells also need a licensed eye before anyone starts digging. This is one area where a professional quote genuinely protects your wallet, not just your safety.
 

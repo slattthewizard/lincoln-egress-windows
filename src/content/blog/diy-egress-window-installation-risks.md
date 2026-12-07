@@ -104,7 +104,7 @@ The Ashland homeowners who called us after their DIY well backfilled with mud du
 
 Those shortcuts compound. Water finds the low spot. A slightly-off opening means a window that seals poorly. A skipped permit means no one checked the sill height, and you don't find out it's wrong until an inspector or a buyer's agent does.
 
-If you're partway into a DIY egress window project and something feels off, whether it's water pooling, a crack you didn't expect, or a window that won't seat right, stop before you go further. A quick call often costs nothing and can save you from turning a small fix into a big one. Reach us through [our contact page](/#contact) or at [(402) 261-0485](tel:+14022610485), 24/7 for anything time-sensitive like a closing deadline or storm damage.
+If you're partway into a DIY egress window project and something feels off, whether it's water pooling, a crack you didn't expect, or a window that won't seat right, stop before you go further. A quick call often costs nothing and can save you from turning a small fix into a big one. Reach us through [our contact page](/#contact) or at [(402) 261-0485](tel:+14022610485). Mention it if you're working to a closing deadline or dealing with storm damage.
 
 ## Frequently Asked Questions
 

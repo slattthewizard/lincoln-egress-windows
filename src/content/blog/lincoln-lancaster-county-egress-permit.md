@@ -101,7 +101,7 @@ The permit process isn't the hard part of an egress window project, the concrete
 
 If you're not sure whether your project needs a permit, or you want someone who already knows the Lincoln Building & Safety process to handle it, that's exactly what we do. We pull the permit, schedule the inspections, and make sure the finished opening meets the sill height, clear opening, and well dimension requirements the first time.
 
-Get a free written estimate by [contacting our team](/#contact) or calling [(402) 261-0485](tel:+14022610485). We're licensed, insured, and available 24/7 if you're up against an inspection deadline or a closing date.
+Get a free written estimate by [contacting our team](/#contact) or calling [(402) 261-0485](tel:+14022610485). If you're up against an inspection deadline or a closing date, say so when you call.
 
 ## Frequently Asked Questions
 

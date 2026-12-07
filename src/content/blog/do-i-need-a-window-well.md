@@ -111,7 +111,7 @@ What you should not do yourself:
 
 **Mini example:** A Beatrice homeowner named the Petersons tried to save money by digging their own window well before calling us for the window install. They hit a buried gas line marker they hadn't seen and had to stop the job, call the utility company, and wait two days before work could resume. Between the delay and re-grading the yard afterward, it added about $400 to a project that would have cost less if they'd called a licensed contractor from the start.
 
-If your project involves anything beyond swapping a window in an existing, correctly sized opening, get a professional opinion first. Our crews are licensed and insured, and every estimate is free and in writing, including after-hours calls if you're up against a closing deadline.
+If your project involves anything beyond swapping a window in an existing, correctly sized opening, get a professional opinion first. Every estimate is free and in writing, and if you're up against a closing deadline, say so when you call.
 
 ## Frequently Asked Questions
 

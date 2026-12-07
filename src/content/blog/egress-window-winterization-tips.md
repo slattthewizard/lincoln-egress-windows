@@ -113,7 +113,7 @@ Winterizing an egress window doesn't need to eat your whole Saturday. Clear the 
 
 If your walkthrough turns up rust, a bowing wall, a window that won't open freely, or water that isn't draining, that's past the DIY line. Southeast Nebraska's freeze-thaw cycles are unforgiving on window wells that are already compromised, and a small crack in November can be a $1,000 repair by March.
 
-We offer free written estimates and a 24/7 line for anything that turns into an inspection deadline or an emergency closing issue. Call [(402) 261-0485](tel:+14022610485) or [request an estimate online](/#contact) before the first hard freeze locks up the ground.
+We offer free written estimates, and if something turns into an inspection deadline or a closing issue, say so when you call. Call [(402) 261-0485](tel:+14022610485) or [request an estimate online](/#contact) before the first hard freeze locks up the ground.
 
 ## Frequently Asked Questions
 

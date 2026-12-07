@@ -92,7 +92,7 @@ Our advice, plainly: if the job requires cutting concrete, altering a load-beari
 
 There's also the permit and inspection side, which trips up plenty of DIYers in Ashland and Crete who assume nobody checks. Lincoln and Lancaster County require a permit for foundation cuts and window well installs, and the work gets inspected before it's signed off. Skip the permit and you can run into trouble later at resale, when a title company or buyer's inspector asks for the paperwork and there isn't any.
 
-We offer free written estimates and can usually tell you over the phone whether your project is a simple swap or a full cut-in before we ever step on your property. [Reach out here](/#contact) or call [(402) 261-0485](tel:+14022610485), we run a 24/7 line for anyone facing an inspection deadline or a closing date that's coming up fast.
+We offer free written estimates and can usually tell you over the phone whether your project is a simple swap or a full cut-in before we ever step on your property. [Reach out here](/#contact) or call [(402) 261-0485](tel:+14022610485), and mention it if you're facing an inspection deadline or a closing date that's coming up fast.
 
 ## Frequently Asked Questions
 

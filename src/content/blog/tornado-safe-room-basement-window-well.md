@@ -21,7 +21,7 @@ faq:
 ---
 The siren goes off at 6:40 on a June evening and your family is already halfway down the basement stairs before you've had time to think. That's the right instinct. In Lincoln and across Southeast Nebraska, the basement is the default tornado shelter for most homes, and tornado shelter basement window well safety is worth thinking about before storm season, not during it. A code-compliant egress window doesn't make your basement a target for wind. It makes it a room you can get out of if the house above it gets damaged, and in a lot of Lincoln homes it's also what makes that basement bedroom legal to rent, finish, or sell.
 
-This isn't a scare piece. Basements are genuinely one of the safest places to be during a tornado warning, and nothing here changes that. The goal is to walk through what egress windows and window wells actually add to a basement shelter plan, what Nebraska code requires for basement bedrooms, and how to get your window well ready before the next warning instead of after. If you want a second opinion on your current setup, our crew offers free written estimates and a [24/7 line](tel:+14022610485) for anything urgent.
+This isn't a scare piece. Basements are genuinely one of the safest places to be during a tornado warning, and nothing here changes that. The goal is to walk through what egress windows and window wells actually add to a basement shelter plan, what Nebraska code requires for basement bedrooms, and how to get your window well ready before the next warning instead of after. If you want a second opinion on your current setup, we offer free written estimates, and you can [call us](tel:+14022610485) about anything urgent.
 
 ## Why Nebraska Basements Are the Default Tornado Shelter
 

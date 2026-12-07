@@ -71,7 +71,7 @@ If the well itself is also rusted, bowed, or pulling away from the foundation, a
 
 If you're in a similar spot, our [selling a house with a non-compliant basement bedroom](/blog/selling-house-non-compliant-basement-bedroom/) post covers what inspectors and lenders typically look for.
 
-Want a similar quick turnaround before a closing date or a home inspection deadline? [Request a free estimate](/#contact) and we'll work around your timeline, including our 24/7 line for tight deadlines.
+Want a similar quick turnaround before a closing date or a home inspection deadline? [Request a free estimate](/#contact) and tell us if you're working to a deadline.
 
 ## Cracked Window Well Cover Replacement Cost in Lincoln
 

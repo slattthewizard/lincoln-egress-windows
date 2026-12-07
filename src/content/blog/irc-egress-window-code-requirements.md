@@ -111,7 +111,7 @@ Measuring your existing window against these numbers is a job any homeowner can 
 
 Swapping a window well cover or adding a ladder to an existing well is reasonable DIY territory for most people. Cutting a foundation wall wider to meet the 20-inch minimum width is not. That's structural work, it usually needs a permit, and getting it wrong can crack a foundation or create a water intrusion problem that costs far more than the window did.
 
-Anything involving concrete cutting, foundation work, or electrical lines running near a window well should go to a licensed contractor. Our [egress window installation service](/egress-window-installation-lincoln/) is licensed and insured for exactly this kind of work, and we handle Lincoln permitting as part of every cut-in install.
+Anything involving concrete cutting, foundation work, or electrical lines running near a window well should go to a licensed contractor. Our [egress window installation service](/egress-window-installation-lincoln/) covers exactly this kind of work, and the Lincoln permit should be part of every cut-in quote.
 
 If your basement bedroom window is questionable and you're not sure which side of that line you're on, [reach out here](/#contact) and we'll tell you honestly, even if the fix is small enough that you don't need us for it.
 
