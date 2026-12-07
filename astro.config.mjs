@@ -23,6 +23,8 @@ export default defineConfig({
   trailingSlash: 'always',
   integrations: [
     sitemap({
+      // privacy and terms are noindex; keep them out of the sitemap
+      filter: (page) => !/\/(privacy|terms)\/$/.test(page),
       serialize(item) {
         const lastmod = lastmods[item.url];
         if (lastmod) item.lastmod = lastmod;
