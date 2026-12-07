@@ -23,7 +23,7 @@ Stand in your basement and look up at that window. Can you see the ground outsid
 
 The short answer is yes, if that window sits below grade and it's supposed to serve as an emergency exit or meet code for a bedroom. Here's how to know for sure, what it costs to fix, and what happens if you skip it.
 
-We get this question year-round from homeowners across Lincoln, Waverly, Hickman, Seward, Crete, Beatrice, and Ashland. Sometimes it comes up because a basement finishing project is underway. Sometimes it's a home inspector's report that mentions "non-conforming bedroom" and nobody explained what that means. Either way, the fix is usually more straightforward than people expect once they know what to look for.
+This question comes up year-round for homeowners across Lincoln, Waverly, Hickman, Seward, Crete, Beatrice, and Ashland. Sometimes it comes up because a basement finishing project is underway. Sometimes it's a home inspector's report that mentions "non-conforming bedroom" and nobody explained what that means. Either way, the fix is usually more straightforward than people expect once they know what to look for.
 
 ## How to Tell If You Need a Window Well
 
@@ -56,7 +56,7 @@ Minimum specs worth knowing:
 
 Read more on the full standard in our post on [IRC egress window code requirements](/blog/irc-egress-window-code-requirements/). If you're buying or selling, it's worth checking with your agent whether a basement bedroom without a compliant exit is being marketed correctly, since that gap tends to surface during inspection either way.
 
-The permit and inspection process itself is fairly quick once the project is scoped correctly. Lincoln-Lancaster County typically reviews and issues a residential egress permit within a few business days, and the final inspection happens after the well and window are installed, before you close up drywall around it. Skipping the permit to save time is one of the most common mistakes we see, and it almost always costs more later when a buyer's inspector or appraiser catches an unpermitted opening.
+The permit and inspection process itself is fairly quick once the project is scoped correctly. Lincoln-Lancaster County typically reviews and issues a residential egress permit within a few business days, and the final inspection happens after the well and window are installed, before you close up drywall around it. Skipping the permit to save time is one of the most common mistakes, and it almost always costs more later when a buyer's inspector or appraiser catches an unpermitted opening.
 
 ## Egress Window vs. Basement Window: They're Not the Same Thing
 
@@ -66,7 +66,7 @@ You can have a basement window that looks fine and still fails code as an egress
 
 This distinction matters most at resale. A basement room with a bed in it but no egress window is, on paper, not a legal bedroom no matter what the listing says. Appraisers and lenders both check for it, and a room that gets reclassified from "bedroom" to "flex space" during an appraisal can shave real dollars off your sale price. It's a cheap fix compared to what it costs you at the closing table.
 
-**Mini example:** In Hickman, a homeowner named Dana was finishing her basement into a guest bedroom for her mother-in-law. She figured the existing 24-inch basement window was close enough. Our crew measured it: the clear opening came in under 4 square feet, well short of code. Cutting a proper egress opening and installing a new well ran $6,200 total. Skipping it would have meant an unpermitted bedroom that couldn't legally be called one, and a headache at resale.
+**Mini example:** Say you're finishing a basement in Hickman into a guest bedroom for your mother-in-law, and you figure the existing 24-inch basement window is close enough. Measured properly, the clear opening comes in under 4 square feet, well short of code. Cutting a proper egress opening and installing a new well is a new cut-in job, typically $3,500 to $7,000. Skipping it would mean an unpermitted bedroom that can't legally be called one, and a headache at resale.
 
 ## Signs Your Existing Window Well Isn't Doing Its Job
 
@@ -77,11 +77,11 @@ Maybe you already have a window well, but something's off. Watch for these signs
 - **Cracked or missing cover.** An open or broken cover is a fall and drowning hazard, especially for kids and pets. The Consumer Product Safety Commission lists uncovered wells and similar backyard openings among common in-home drowning risks worth eliminating, a point covered in its [in-home drowning safety guidance](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/In-Home-Drowning-Safety-Information-Center).
 - **Gaps between the well and the foundation.** Settling soil can pull a well away from the house, leaving a channel for water straight into your basement wall.
 
-**Mini example:** In Crete, a couple named Mike and Rosa had a 1980s corrugated steel well that had rusted almost all the way through on one side. After a heavy spring rain, water pooled in the well and seeped past the window seal, soaking their carpet. Replacing the well with a polyethylene unit and resealing the window cost $1,150 and solved the leak for good.
+**Mini example:** In Crete, picture a 1980s corrugated steel well that has rusted almost all the way through on one side. After a heavy spring rain, water pools in the well and seeps past the window seal, soaking the carpet. Replacing the well with a polyethylene unit and resealing the window is typically a $600 to $1,500 job and solves the leak for good.
 
 ## What It Costs to Add or Replace a Window Well in Lincoln
 
-Costs vary based on whether you're patching an existing well, replacing it, or cutting a brand-new egress opening where none existed. Here's what we typically see across Lincoln and the surrounding towns.
+Costs vary based on whether you're patching an existing well, replacing it, or cutting a brand-new egress opening where none existed. Here's what these projects typically run across Lincoln and the surrounding towns.
 
 | Project | Typical Cost | What's Included |
 |---|---|---|
@@ -109,7 +109,7 @@ What you should not do yourself:
 - **Working near electrical panels or outlets close to the well.** Water and electricity near an excavation is a serious hazard.
 - **Pulling a permit yourself if you're not the general contractor of record.** Lincoln-Lancaster County requires the work to match the permit, and DIY egress cuts are one of the most common reasons a home inspection flags an issue at resale.
 
-**Mini example:** A Beatrice homeowner named the Petersons tried to save money by digging their own window well before calling us for the window install. They hit a buried gas line marker they hadn't seen and had to stop the job, call the utility company, and wait two days before work could resume. Between the delay and re-grading the yard afterward, it added about $400 to a project that would have cost less if they'd called a licensed contractor from the start.
+**Mini example:** Say a Beatrice homeowner tries to save money by digging their own window well before calling for the window install. They hit a buried gas line marker they hadn't seen and have to stop the job, call the utility company, and wait days before work can resume. Between the delay and re-grading the yard afterward, it adds cost to a project that would have been cheaper if they'd called a licensed contractor from the start.
 
 If your project involves anything beyond swapping a window in an existing, correctly sized opening, get a professional opinion first. Every estimate is free and in writing, and if you're up against a closing deadline, say so when you call.
 

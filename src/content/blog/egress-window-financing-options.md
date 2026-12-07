@@ -39,7 +39,7 @@ If you've owned your home for more than a few years, a home equity loan or home 
 
 The tradeoff is time. A home equity loan or HELOC can take two to four weeks to close, since it involves an appraisal and underwriting. That's fine if you're planning ahead for a basement finishing project, but it's not the right fit if you have a closing deadline on a home sale next week and a non-compliant bedroom to fix fast.
 
-Marcus and his wife in Waverly used a HELOC to cover a $6,800 cut-in and window well install last spring, rolling it into a larger basement finishing loan. Because the egress window was one line item in a bigger renovation, the HELOC made sense. Their monthly payment landed under $90 at a rate well below what a personal loan would have cost them. The <a href="https://www.consumerfinance.gov/consumer-tools/home-equity-lines-of-credit/" target="_blank" rel="noopener">Consumer Financial Protection Bureau publishes a plain-language guide</a> to how home equity loans and lines of credit work if you want to compare terms before you apply.
+Say a couple in Waverly uses a HELOC to cover a cut-in and window well install, rolling it into a larger basement finishing loan. Because the egress window is one line item in a bigger renovation, the HELOC makes sense, and the rate is typically well below what a personal loan would cost. The <a href="https://www.consumerfinance.gov/consumer-tools/home-equity-lines-of-credit/" target="_blank" rel="noopener">Consumer Financial Protection Bureau publishes a plain-language guide</a> to how home equity loans and lines of credit work if you want to compare terms before you apply.
 
 ## Personal Loans for Egress Window Installation
 
@@ -47,7 +47,7 @@ Not everyone has equity to borrow against, and not everyone wants to put their h
 
 Personal loans from a bank, credit union, or online lender typically fund in a few business days, sometimes even the same day. Rates run higher than home equity products since there's no collateral, but they're usually lower than credit card rates, especially if you have decent credit. Local credit unions in the Lincoln area often beat national lenders on rate for members, so it's worth a phone call before you apply somewhere else.
 
-Renee owns a rental duplex in Hickman and needed to add a legal egress window to a basement bedroom before she could list it for rent again. She took out a $4,200 personal loan through her credit union at a fixed rate, paid off over three years. Because the loan wasn't tied to the house, she didn't have to worry about closing costs or an appraisal eating into her timeline, and she had the unit rented within six weeks. If you're in a similar spot, our guide on <a href="/blog/rental-property-egress-window-inspection/">rental property egress window inspections</a> covers what inspectors and lenders look for.
+Picture a landlord who owns a rental duplex in Hickman and needs to add a legal egress window to a basement bedroom before listing it for rent again. A personal loan through a credit union at a fixed rate, paid off over a few years, can fit. Because the loan isn't tied to the house, there are no closing costs or appraisal eating into the timeline. If you're in a similar spot, our guide on <a href="/blog/rental-property-egress-window-inspection/">rental property egress window inspections</a> covers what inspectors and lenders look for.
 
 Get a <a href="/#contact">free written estimate</a> first if you're leaning toward a personal loan. Most lenders will ask for a contractor quote as part of the application, and having one ready speeds things up. Call <a href="tel:+14022610485">(402) 261-0485</a> and we'll get you a number the same week.
 
@@ -59,7 +59,7 @@ Read the fine print carefully. Zero-interest promotional periods often convert t
 
 Whichever contractor you're considering, whether they offer financing or not, vet them the same way. Check their license and insurance, ask for references, and get everything in writing before work starts. Our <a href="/blog/hiring-egress-window-contractor-checklist/">hiring an egress window contractor checklist</a> walks through the questions worth asking. Lincoln Egress Windows doesn't run an in-house financing program, but we always provide a free written estimate you can bring to any lender or payment plan you're comparing.
 
-Tom in Seward went this route for a $2,400 window well cover and drainage upgrade, financing it through a third-party lender his contractor partnered with, paid off in 18 months at a promotional rate. He made sure to set a calendar reminder two months before the promo period ended so he could pay off the remainder and avoid deferred interest.
+Say a homeowner in Seward goes this route for a window well and drainage upgrade, financing it through a third-party lender the contractor partners with, to be paid off in 18 months at a promotional rate. The smart move is setting a calendar reminder two months before the promo period ends so the remainder gets paid off and deferred interest is avoided.
 
 ## Credit Cards for Smaller Egress Window Projects
 
@@ -67,7 +67,7 @@ For smaller jobs like a window well cover replacement ($150 to $600) or a baseme
 
 The catch is obvious: standard credit card interest rates are steep once a promotional period ends, often north of 20%. This route works best when you can pay off the balance within a few months, or when you're stacking a 0% intro offer with a firm payoff plan.
 
-Denise in Beatrice put a $520 window well cover and ladder installation on a rewards card with a 15-month 0% offer, paying it off in five months while banking the cash back. That's a smart use of plastic. Carrying a $6,000 full installation on a card at 22% interest for years, on the other hand, would cost far more than a personal loan or home equity product over the same period.
+Say a homeowner in Beatrice puts a window well cover and ladder installation on a rewards card with a 15-month 0% offer, pays it off in five months, and banks the cash back. That's a smart use of plastic. Carrying a full cut-in installation on a card at 22% interest for years, on the other hand, would cost far more than a personal loan or home equity product over the same period.
 
 ## Comparing Egress Window Financing Options by Total Cost
 

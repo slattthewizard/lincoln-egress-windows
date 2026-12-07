@@ -68,13 +68,13 @@ Missing even one of these can flag the whole bedroom as non-compliant, which is 
 
 ## Common Reasons Lincoln Rentals Fail Egress Inspections
 
-A few patterns show up over and over across our service area, and they usually trace back to age, neglect, or a shortcut taken by a previous owner.
+A few patterns show up over and over across the Lincoln area, and they usually trace back to age, neglect, or a shortcut taken by a previous owner.
 
-In Hickman, a landlord named Dave managed a duplex with a finished basement bedroom that had been rented out for years without issue. A tenant reported the window wouldn't open at all, it had been painted shut through several coats over a couple decades. Once it was flagged during a rental license renewal, Dave had it fixed for $1,450, a straightforward egress replacement in the existing opening plus new trim, done in a single day.
+Say a Hickman landlord manages a duplex with a finished basement bedroom that has been rented out for years without issue. A tenant reports the window won't open at all, since it has been painted shut through several coats over a couple decades. Once it's flagged during a rental license renewal, the fix is a straightforward egress replacement in the existing opening, which typically runs $1,200-$3,000.
 
-In Beatrice, a landlord named Renee had a window well that had rusted through at the base and filled partway with gravel and yard debris over the years. During a home fire drill her tenant realized she couldn't get a foothold to climb out. Renee replaced the well with a powder-coated steel unit and added a code-compliant ladder for a combined $1,320, and the tenant now has a clear path out in an emergency instead of a rusted metal trap.
+In Beatrice, picture a landlord with a window well that has rusted through at the base and filled partway with gravel and yard debris over the years. During a home fire drill the tenant realizes they can't get a foothold to climb out. Replacing the well with a powder-coated steel unit typically runs $600-$1,500, and a code-compliant ladder is a $150-$600 add-on, so the tenant gets a clear path out in an emergency instead of a rusted metal trap.
 
-In Waverly, a landlord named Tom had listed a basement bedroom as a fourth bedroom for years, but the actual window opening measured well under the 5.7 square foot minimum. It surfaced during a refinance appraisal on his rental portfolio, and the appraiser wouldn't count the room as a legal bedroom until it was fixed. Tom ended up needing a full cut-in, a new opening cut into the foundation with a properly sized window and well, for $6,200. It hurt, but it also restored the bedroom's value on paper and protected his rental income going forward.
+In Waverly, say a landlord has listed a basement bedroom as a fourth bedroom for years, but the actual window opening measures well under the 5.7 square foot minimum. It surfaces during a refinance appraisal on a rental portfolio, and the appraiser won't count the room as a legal bedroom until it's fixed. That can mean a full cut-in, a new opening cut into the foundation with a properly sized window and well, and a full Lincoln project like that commonly runs $5,500-$9,500. It hurts, but it also restores the bedroom's value on paper and protects rental income going forward.
 
 If any of that sounds familiar, our post on [/blog/home-inspection-egress-window-red-flags/](/blog/home-inspection-egress-window-red-flags/) covers the specific flags inspectors look for before a sale or refinance closes.
 

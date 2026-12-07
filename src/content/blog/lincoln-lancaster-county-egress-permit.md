@@ -49,7 +49,7 @@ Either the homeowner or the licensed contractor doing the work can pull the perm
 
 ## Egress Window Permit Costs and Timeline in Lincoln and Lancaster County
 
-Homeowners usually ask two things: what does the permit cost, and how long does it take. Here's the range we see most often.
+Homeowners usually ask two things: what does the permit cost, and how long does it take. Here's the typical range.
 
 | Item | Typical Cost or Timeframe |
 |---|---|
@@ -69,13 +69,13 @@ If you want the bigger picture on full project pricing, our [egress window cost]
 
 Ready to get the permit process started? [Reach out here](/#contact) or call [(402) 261-0485](tel:+14022610485) and we'll walk you through what your specific project needs before we ever touch the foundation.
 
-## Mini-Stories: How the Permit Process Actually Plays Out
+## Examples: How the Permit Process Typically Plays Out
 
-**Lincoln.** Dana, who lives near South 40th Street, was finishing her basement into a rental suite. She assumed the window swap she wanted counted as routine maintenance. It didn't, because she was enlarging the opening for a proper egress unit. Once she pulled the $150 permit and scheduled the rough-in inspection, the rest of the job moved fast. Total project cost, including a new window well, landed at $6,200.
+**Lincoln.** Say a homeowner near South 40th Street is finishing a basement into a rental suite. They assume the window swap they want counts as routine maintenance. It doesn't, because they're enlarging the opening for a proper egress unit. Once the permit is pulled (typically $75-$200) and the rough-in inspection is scheduled, the rest of the job moves fast. A full Lincoln project with a new window well commonly runs $5,500-$9,500.
 
-**Hickman.** Outside Lincoln's city limits, permitting runs through Lancaster County rather than Lincoln Building & Safety, though the code requirements are the same IRC-based standards. Marcus in Hickman found this out when he called the wrong office first. Once he got routed to the county, his permit and inspection took about two weeks start to finish, and his cut-in and well came out to $5,800.
+**Hickman.** Outside Lincoln's city limits, permitting runs through Lancaster County rather than Lincoln Building & Safety, though the code requirements are the same IRC-based standards. A common mix-up is a Hickman homeowner calling the wrong office first. Once they're routed to the county, the permit and inspection can take about two weeks start to finish.
 
-**Ashland.** Renae was selling her Ashland home and listed the basement as a three-bedroom. During the buyer's inspection, the inspector flagged the smallest basement bedroom because its window well was too shallow and the sill sat above the code maximum. She had to pull a retroactive permit and pay for a well deepening and window swap, about $2,100, before closing could proceed. It's a good example of why we cover this exact scenario in [selling a house with a non-compliant basement bedroom](/blog/selling-house-non-compliant-basement-bedroom/).
+**Ashland.** Picture an Ashland seller who lists the basement as a three-bedroom. During the buyer's inspection, the inspector flags the smallest basement bedroom because its window well is too shallow and the sill sits above the code maximum. The seller has to pull a retroactive permit and pay for a well deepening and window swap before closing can proceed. It's a good example of why we cover this exact scenario in [selling a house with a non-compliant basement bedroom](/blog/selling-house-non-compliant-basement-bedroom/).
 
 ## What Happens If You Skip the Permit
 

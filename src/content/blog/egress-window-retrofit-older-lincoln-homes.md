@@ -37,7 +37,7 @@ A good share of homes built before 1940 in Lincoln sit on coursed limestone or f
 
 Block foundations, common in Lincoln's 1940s and 1950s bungalows, bring their own issue: the cores are hollow, and cutting through them without a header or reinforced lintel above the new opening can compromise the wall's load path. A retrofit crew has to size and set a proper lintel before the opening gets any bigger than the original, especially on load-bearing sections.
 
-Mike Sedlacek in Havelock found this out when he priced an egress window retrofit for his 1925 stone-foundation four-square. The stone was nearly 20 inches thick in places, and the crew had to hand-cut a section that wouldn't cooperate with the concrete saw. His total landed at $7,400 with the well, drainage, and a steel lintel included, above the standard cut-in range because of the extra stone work.
+Picture a Havelock homeowner pricing an egress window retrofit for a 1925 stone-foundation four-square. The stone is nearly 20 inches thick in places, and the crew has to hand-cut a section that won't cooperate with the concrete saw. The total, with the well, drainage, and a steel lintel included, can land above the standard cut-in range of $3,500-$7,000 because of the extra stone work.
 
 ## Small Original Openings vs Code-Minimum Egress Size
 
@@ -45,7 +45,7 @@ Nebraska follows the International Residential Code for egress, which sets minim
 
 Original basement windows in older Lincoln homes are frequently 16 to 24 inches wide and set high on the wall near grade. That means almost every retrofit involves enlarging the opening in at least one direction, not just swapping the sash. This is where the job differs most from new construction, where the rough opening is framed to code size from day one.
 
-Dana Pribil in the Near South neighborhood had a 1936 house with a block foundation and a basement window barely 18 inches wide. Getting it to code meant cutting down and to the side, adding a window well, and reinforcing the enlarged opening with a header. Her total came in at $6,800, which is toward the upper half of a typical full-service Lincoln quote, but she now has a legal bedroom she's renting out.
+Say you own a 1936 house in the Near South neighborhood with a block foundation and a basement window barely 18 inches wide. Getting it to code means cutting down and to the side, adding a window well, and reinforcing the enlarged opening with a header. A full Lincoln project like that commonly runs $5,500-$9,500, but you end up with a legal bedroom you can rent out.
 
 For more on how the size math works, our guide on [egress window size requirements in Nebraska](/blog/egress-window-size-requirements-nebraska/) breaks down the exact clear-opening numbers inspectors check.
 
@@ -80,7 +80,7 @@ Pricing follows the same broad ranges as any Lincoln egress project, but retrofi
 | Lincoln building permit | $75 - $200 | Same fee regardless of home age |
 | Covers and ladders | $150 - $600 | Code-required on wells deeper than 44 inches |
 
-Renee Dvorak's 1958 home near Seward's downtown square was a lucky exception. Her opening was close enough to code minimums that the crew could enlarge it without touching structural stone, and the full job, including a new well, came in at $2,100. Not every older home needs the top end of the range, but plan for it until a contractor has actually opened the wall.
+A 1958 home near Seward's downtown square can be a lucky exception. If the opening is close enough to code minimums, the crew may be able to enlarge it without touching structural stone, and the job, including a new well, can stay toward the low end of the ranges above. Not every older home needs the top end of the range, but plan for it until a contractor has actually opened the wall.
 
 For a full walkthrough of what goes into a quote, see our [egress window cost](/egress-window-cost/) page, which breaks down every line item that shows up on a typical Lincoln bid.
 
@@ -106,7 +106,7 @@ Some parts of an egress window retrofit are fine to plan and budget yourself. De
 
 A wrong guess on any of these can mean a cracked foundation, a sagging wall above the window, or an inspection failure that costs more to fix than doing it right the first time. If you're not sure what your basement is dealing with, [request a free written estimate](/#contact) and have someone look at the actual wall before you plan around a number you found online.
 
-Ready to talk through your specific house? Call [(402) 261-0485](tel:+14022610485) any time, including after hours if you're working against a closing deadline or a code complaint.
+Ready to talk through your specific house? Call [(402) 261-0485](tel:+14022610485), and say so if you're working against a closing deadline or a code complaint.
 
 ## Frequently Asked Questions
 

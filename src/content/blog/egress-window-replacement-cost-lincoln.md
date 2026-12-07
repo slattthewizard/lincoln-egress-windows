@@ -23,7 +23,7 @@ A cracked frame, a rusted well, or a code inspector's letter can turn a quiet Tu
 
 In Lincoln, egress window replacement cost typically runs from $1,200 for a simple swap in an existing opening up to $9,500 for a full new cut-in with a well and interior finishing. Where you land on that range depends on whether you're replacing what's there or building an opening from scratch, what your foundation is made of, and how much the well and drainage need.
 
-This guide breaks down real pricing by project type, walks through three actual jobs from around Lancaster and Seward counties, and shows you where the money goes so you're not guessing when a contractor hands you a quote.
+This guide breaks down real pricing by project type, walks through three example scenarios from around Lancaster and Seward counties, and shows you where the money goes so you're not guessing when a contractor hands you a quote.
 
 ## What Drives Egress Window Replacement Cost in Lincoln
 
@@ -61,17 +61,17 @@ Here's how the numbers break down for the most common jobs we quote around Linco
 
 These are Lincoln-market ranges, not national averages. Rural properties in Saline or Gage County sometimes run slightly lower on labor but higher on travel, so ask for a written quote specific to your address.
 
-## Real Lincoln-Area Job Costs
+## Example Lincoln-Area Job Costs
 
-Numbers on a page are one thing. Here's what three actual projects looked like.
+Numbers on a page are one thing. Here's what three typical projects look like.
 
-In Waverly, a homeowner named Rita had a 1990s window well that had rusted through at the base and was letting groundwater seep into her finished basement every spring. The window itself was fine. We replaced the well with a heavier-gauge steel unit, regraded the drainage, and added a cover. Total cost: $1,350, done in a single afternoon.
+Say a Waverly homeowner has a 1990s window well that has rusted through at the base and lets groundwater seep into a finished basement every spring. The window itself is fine. The fix is replacing the well with a heavier-gauge steel unit, regrading the drainage, and adding a cover. A well replacement like that typically runs $600-$1,500 and can often be done in a single afternoon.
 
-Out in Hickman, Marcus was finishing his basement and needed a legal bedroom for his teenage son. The existing foundation had no opening big enough for egress, so the crew cut a new 4-foot by 3-foot opening through 8-inch poured concrete, installed a vinyl casement egress window, built a corrugated steel well with a drainage line to daylight, and pulled the Lincoln-Lancaster County permit. That job landed at $8,200, on the higher end because of the well depth and the poured foundation.
+Out in Hickman, say you're finishing a basement and need a legal bedroom for a teenager. The existing foundation has no opening big enough for egress, so the crew cuts a new 4-foot by 3-foot opening through 8-inch poured concrete, installs a vinyl casement egress window, builds a corrugated steel well with a drainage line to daylight, and pulls the Lincoln-Lancaster County permit. A full Lincoln project like that commonly runs $5,500-$9,500, toward the higher end when the well is deep and the foundation is poured.
 
-In Crete, a young couple bought an older home with a basement bedroom that had a window too small to meet current code. It technically had an opening, so the crew didn't need to cut new concrete, but they did need to enlarge it slightly and swap in a compliant casement unit with a wider well. That came in at $4,600, right in the middle of the cut-in range because part of the opening already existed.
+In Crete, say a young couple buys an older home with a basement bedroom that has a window too small to meet current code. It technically has an opening, so the crew doesn't need to cut new concrete, but they do need to enlarge it slightly and swap in a compliant casement unit with a wider well. A new egress cut-in typically runs $3,500-$7,000, and a job like this tends to land toward the lower half of that range because part of the opening already exists.
 
-Three houses, three very different price tags, all inside a 30-minute drive of each other. That's why "how much does an egress window cost" almost never has a single answer, only a range tied to your specific foundation and opening.
+Three houses, three very different price tags, all within a short drive of each other. That's why "how much does an egress window cost" almost never has a single answer, only a range tied to your specific foundation and opening.
 
 Not sure which category your house falls into? Call (402) 261-0485 and describe your basement. We can usually tell you which price bracket you're in before we even schedule a visit.
 
@@ -115,7 +115,7 @@ You can't change your foundation type, but you do have some control over the fin
 
 **Avoid DIY on anything involving concrete cutting or the foundation wall.** Cutting a load-bearing wall wrong, or misjudging drainage slope, can turn a $5,000 job into a $12,000 repair. Electrical lines near window wells also need a licensed eye before anyone starts digging. This is one area where a professional quote genuinely protects your wallet, not just your safety.
 
-Ready to find out your real number? [Reach out through our contact page](/#contact) or call (402) 261-0485 anytime, including after hours if you're facing a closing deadline or an inspection notice. Estimates are free and written, with no pressure to book on the spot.
+Ready to find out your real number? [Reach out through our contact page](/#contact) or call (402) 261-0485, and say so if you're facing a closing deadline or an inspection notice. Estimates are free and written, with no pressure to book on the spot.
 
 ## Frequently Asked Questions
 

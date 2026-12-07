@@ -21,7 +21,7 @@ faq:
 ---
 A basement bedroom without a legal way out isn't a bedroom. It's a room your appraiser, your insurance company, and Lincoln's building inspector will all quietly refuse to count.
 
-That's the number one reason homeowners across Lancaster County call us. They finished a basement, hung a door, bought a bed, and then found out the room can't be listed as a bedroom without an emergency escape opening. So what does it actually cost to fix that? The cost to add an egress window for a basement bedroom in the Lincoln area runs $3,500 to $7,000 for a standard cut-in installation, with full Lincoln quotes commonly landing at $5,500 to $9,500 once you add the window well and interior finishing. If you already have a window opening and just need to swap in a code-size unit, the job is far cheaper. We'll walk through the real numbers, what changes the price, and where local homeowners have actually spent their money.
+That's the number one reason homeowners across Lancaster County call us. They finished a basement, hung a door, bought a bed, and then found out the room can't be listed as a bedroom without an emergency escape opening. So what does it actually cost to fix that? The cost to add an egress window for a basement bedroom in the Lincoln area runs $3,500 to $7,000 for a standard cut-in installation, with full Lincoln quotes commonly landing at $5,500 to $9,500 once you add the window well and interior finishing. If you already have a window opening and just need to swap in a code-size unit, the job is far cheaper. We'll walk through the real numbers, what changes the price, and what typical scenarios look like for local homeowners.
 
 If you're staring down a home sale, a rental license inspection, or a basement remodel that's stalled on this exact question, [get a free written estimate](/#contact) or call [(402) 261-0485](tel:+14022610485). We quote the job in person, not over a guess.
 
@@ -63,15 +63,15 @@ A few things worth noting about that table. The permit fee is separate from inst
 
 ## Real-World Examples: Basement Bedroom Egress Costs Around Lincoln
 
-Numbers on a page are one thing. Here's what three actual scenarios looked like for homeowners in our service area.
+Numbers on a page are one thing. Here are three common scenarios for homeowners in our service area.
 
-In **Waverly**, the Dunlap family was finishing their basement for a teenager's bedroom and already had a small basement window in a poured concrete wall. We enlarged the opening, installed a code-size vinyl casement window, and added a mid-depth window well with a clear polycarbonate cover. Total project cost came in at $6,400, including the permit.
+In **Waverly**, say a family is finishing their basement for a teenager's bedroom and already has a small basement window in a poured concrete wall. The job is enlarging the opening, installing a code-size vinyl casement window, and adding a mid-depth window well with a clear polycarbonate cover. A full project like that, permit included, commonly falls in the $5,500 to $9,500 range.
 
-In **Crete**, a homeowner named Marcus was getting his rental property ready for a Lancaster County rental inspection and found out his basement "bedroom" had no egress at all, just a small hopper window that didn't meet minimum size. Because the foundation was older block construction, the cut took longer than a poured wall would have. With a new opening, window, well, and drainage rock, the job landed at $7,800.
+In **Crete**, picture a landlord getting a rental property ready for a Lancaster County rental inspection and discovering the basement "bedroom" has no egress at all, just a small hopper window that doesn't meet minimum size. Because the foundation is older block construction, the cut takes longer than a poured wall would. A new cut-in with window, well, and drainage rock typically runs $3,500 to $7,000, and more once finishing is added.
 
-In **Beatrice**, Renee and her husband were selling their home when a home inspection report flagged the basement bedroom as non-compliant, right in the middle of an accepted offer. We prioritized the job for a tight closing timeline, replaced the undersized window in an existing opening with a code-compliant slider, and added a well extension. That one came in near $2,600 because the opening already existed and didn't need to be enlarged.
+In **Beatrice**, imagine a couple selling their home when a home inspection report flags the basement bedroom as non-compliant, right in the middle of an accepted offer. With a tight closing timeline, the fastest route is replacing the undersized window in an existing opening with a code-compliant slider and adding a well extension. That kind of job typically lands in the $1,200 to $3,000 range because the opening already exists and doesn't need to be enlarged.
 
-Three houses, three very different price tags, all driven by the same factors: foundation type, whether an opening already existed, and how much well work was involved.
+Three houses, three very different price ranges, all driven by the same factors: foundation type, whether an opening already existed, and how much well work was involved.
 
 Not sure which category your basement falls into? [Request a free written estimate](/#contact) and we'll tell you straight, no upsell on scope you don't need.
 

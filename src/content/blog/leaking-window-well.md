@@ -21,7 +21,7 @@ faq:
 ---
 You checked the basement after last night's storm and there it was again: a puddle creeping across the carpet, right under the window well that's given you trouble for two years running. If your window well is leaking after rain, you're not imagining a pattern. It happens because something specific is broken, and that thing is almost always fixable once you know where to look.
 
-This is one of the most common calls we get in Lincoln and the surrounding towns, especially after a heavy spring or summer downpour. A window well leaking after rain isn't just an inconvenience. Left alone, it can warp flooring, feed mold behind drywall, and in older homes, put real pressure on the foundation wall itself. The good news is that most leaks trace back to one of five causes, and several of them cost less to fix than a new phone.
+This is one of the most common problems in Lincoln and the surrounding towns, especially after a heavy spring or summer downpour. A window well leaking after rain isn't just an inconvenience. Left alone, it can warp flooring, feed mold behind drywall, and in older homes, put real pressure on the foundation wall itself. The good news is that most leaks trace back to one of five causes, and several of them cost less to fix than a new phone.
 
 Let's walk through why it's happening, what you can try yourself this weekend, and when it's smarter to call someone who does this every day. If you want a second opinion right now, [contact us](/#contact) or call [(402) 261-0485](tel:+14022610485) for a free written estimate. We cover Lincoln, Waverly, Hickman, Seward, Crete, Beatrice, and Ashland.
 
@@ -31,7 +31,7 @@ Before you start patching anything, it helps to know which of these five you're 
 
 **1. No drain, or a drain that's clogged.** Older window wells were often installed without a drain tied into the footing drain system at all. If yours has one, leaves, dirt, and gravel migration can pack it solid in a season or two.
 
-**2. Grading that slopes toward the house.** If the soil around your foundation settles or was never sloped correctly, rain runs straight into the well instead of away from it. This is the single most common cause we find in homes built before 2000.
+**2. Grading that slopes toward the house.** If the soil around your foundation settles or was never sloped correctly, rain runs straight into the well instead of away from it. This is the single most common cause in homes built before 2000.
 
 **3. A cracked or missing cover.** A well without a tight-fitting cover collects rainfall directly, and a cracked plastic cover lets water through even when it looks intact from a distance.
 
@@ -45,13 +45,13 @@ A window well is supposed to do one job: keep soil and water away from a below-g
 
 Here's the part homeowners miss: a window well that overflows during a hard rain is doing more than dripping into your basement. Standing water against a foundation wall for hours at a time is exactly the kind of exposure the National Weather Service tracks for our region's flash flood advisories, and it's worth checking [NWS Omaha/Valley](https://www.weather.gov/oax/) rainfall data if you're trying to figure out whether a storm was unusually intense or your well is just undersized for normal Lincoln rainfall.
 
-## Real Leaks We've Fixed Around Lincoln
+## Common Leaks Around Lincoln
 
-Denise in Hickman called us after two straight springs of water in her son's basement bedroom, the one with the window well right outside. Turned out the drain had never been connected to anything, just gravel over dirt. We tied it into a proper dry well and replaced the cover for about $950 total, and she hasn't had water since.
+Picture a Hickman homeowner with two straight springs of water in a kid's basement bedroom, the one with the window well right outside. The usual culprit is a drain that was never connected to anything, just gravel over dirt. Tying it into a proper dry well and replacing the cover is typically a $150-$600 job for the cover and drain work, and it ends the water for good.
 
-Out in Waverly, a family bought a 1970s rambler with a corrugated steel window well that had rusted through at the base. Water was pouring straight through the seam every time it rained. A full window well replacement ran $1,350 including haul-away of the old one, and it solved a problem the home inspector had flagged as "monitor."
+Out in Waverly, say a family buys a 1970s rambler with a corrugated steel window well that has rusted through at the base. Water pours straight through the seam every time it rains. A full window well replacement typically runs $600-$1,500, and it solves a problem the home inspector may have flagged as "monitor."
 
-And in Beatrice, Mark thought his leak was a drainage issue, but the real cause was a bowing well wall pressing against the foundation hard enough to crack the mortar joint behind it. That one needed more than a patch. We'll get into why below, but it's a good example of why it pays to have someone look before you spend money guessing.
+And in Beatrice, a homeowner might assume the leak is a drainage issue when the real cause is a bowing well wall pressing against the foundation hard enough to crack the mortar joint behind it. That one needs more than a patch. We'll get into why below, but it's a good example of why it pays to have someone look before you spend money guessing.
 
 ## DIY Fixes Worth Trying This Weekend
 
@@ -77,7 +77,7 @@ There's also a code angle worth knowing about if the window behind that well ser
 
 ## What It Costs to Fix a Leaking Window Well
 
-Pricing depends entirely on whether you're dealing with drainage, the cover, or the well itself. Here's what we typically see across Lincoln and the surrounding counties.
+Pricing depends entirely on whether you're dealing with drainage, the cover, or the well itself. Here's what's typical across Lincoln and the surrounding counties.
 
 | Problem | Typical Fix | Cost Range |
 |---|---|---|

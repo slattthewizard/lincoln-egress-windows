@@ -7,7 +7,7 @@ primaryKeyword: "window well ladder requirements"
 secondaryKeywords: "egress window well ladder code, IRC window well ladder rules, window well ladder height requirement, window well steps vs ladder, egress window well depth"
 publishedDate: "2026-08-15"
 tag: "Well Care"
-subtitle: "A Lincoln home inspector failed a basement bedroom last spring, and it wasn't the window or the well that killed the deal. It was a missing ladder."
+subtitle: "A basement bedroom can fail a Lincoln inspection even when the window and the well are fine. It was a missing ladder."
 canonical: "https://lincolnegresswindows.com/blog/window-well-ladder-requirements/"
 faq:
   - question: "How deep does a window well have to be before it needs a ladder?"
@@ -19,7 +19,7 @@ faq:
   - question: "What happens if my window well doesn't meet ladder requirements during a home sale?"
     answer: "It usually shows up on the buyer's inspection report and either delays closing or gets negotiated as a repair credit. Since a non-compliant well can affect whether a basement room legally counts as a bedroom, it can also affect the home's appraised value. Fixing it before listing, rather than after an inspection flags it, almost always costs less and moves faster. Related reading on that topic is in our post on selling a house with a non-compliant basement bedroom. Window well ladder requirements aren't complicated once you know the numbers: 44 inches triggers the rule, 18-inch rung spacing, 12-inch minimum width, and permanent anchoring. Whether you're fixing a well before a sale, finishing a basement, or just noticed your ladder looks shaky, Lincoln Egress Windows can check it and give you a straight answer. Call (402) 261-0485 or contact us for a free written estimate."
 ---
-A Lincoln home inspector failed a basement bedroom last spring, and it wasn't the window or the well that killed the deal. It was a missing ladder.
+A basement bedroom can fail a Lincoln inspection even when the window and the well are fine. It was a missing ladder.
 
 If your window well is deeper than 44 inches, code doesn't care how nice the window looks or how big the well is. Window well ladder requirements kick in automatically, and skipping them is one of the most common reasons Lancaster County inspections stall or home sales stumble right before closing.
 
@@ -70,13 +70,13 @@ Code gives homeowners two paths to compliance. Both show up in the same section 
 
 Most retrofits in existing homes use a fixed ladder because it's faster and cheaper than rebuilding the well. New construction or full well replacements sometimes build steps in from the start, especially on deeper wells.
 
-## Real Stories From Southeast Nebraska Wells
+## Example Scenarios for Southeast Nebraska Wells
 
-**Hickman.** A seller named Dana had a signed contract and a closing date nine days out when the buyer's inspector flagged a 52-inch well with no ladder at all. The basement bedroom was part of the listed square footage, so the deal was at risk. Lincoln Egress Windows got a corrosion-resistant ladder anchored and inspected within four days, for $380, and the sale closed on schedule.
+**Hickman.** Say you're a seller with a signed contract and a closing date nine days out when the buyer's inspector flags a 52-inch well with no ladder at all. The basement bedroom is part of the listed square footage, so the deal is at risk. A corrosion-resistant ladder anchored and inspected within a few days, typically $150-$600, can keep the sale on schedule.
 
-**Waverly.** A homeowner named Tom tried to save money by screwing a hardware-store ladder into the well liner himself. It looked fine until the county inspector pushed on it during a routine permit check for an unrelated project. The ladder wasn't anchored into the foundation wall, just the thin liner, and it failed on the spot. Redoing it properly with wall anchors cost $450, on top of the ladder Tom had already bought.
+**Waverly.** Say a homeowner tries to save money by screwing a hardware-store ladder into the well liner himself. It looks fine until the county inspector pushes on it during a routine permit check for an unrelated project. The ladder isn't anchored into the foundation wall, just the thin liner, and it fails on the spot. Redoing it properly with wall anchors means paying again, on top of the ladder already bought, and a compliant add-on typically runs $150-$600.
 
-**Beatrice.** A landlord named Priya was preparing a rental property for a city rental license inspection. Two of her basement units had window wells with no ladders and cracked covers. Adding compliant ladders and new covers to both wells ran $520 total, and it cleared the rental inspection without a follow-up visit.
+**Beatrice.** Say a landlord is preparing a rental property for a city rental license inspection. Two basement units have window wells with no ladders and cracked covers. Ladder and cover add-ons typically run $150-$600 per well, and getting them done first can clear the rental inspection without a follow-up visit.
 
 If any of that sounds familiar, don't wait for an inspector to find it. [Reach out through our contact form](/#contact) or call [(402) 261-0485](tel:+14022610485) and we'll tell you plainly whether your well needs a ladder, steps, or nothing at all.
 

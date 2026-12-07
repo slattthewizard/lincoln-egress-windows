@@ -66,17 +66,17 @@ Give any DIY fix about two to three weeks before judging whether it worked. Humi
 
 ## When Condensation Points to a Bigger Egress Window Problem
 
-Sometimes the fogging is a symptom, not the disease. Here are three situations we see across our service area that started as "just condensation."
+Sometimes the fogging is a symptom, not the disease. Here are three common situations that start as "just condensation."
 
-In Hickman, a homeowner named Rob noticed frost forming between the panes of his egress window, not just on the inside surface. That's a sign the seal has failed, and once a double-pane unit seals fail, no amount of dehumidifying fixes it. Rob ended up replacing the unit in the existing opening for right around $1,800, and the fogging never came back.
+In Hickman, say a homeowner notices frost forming between the panes of an egress window, not just on the inside surface. That's a sign the seal has failed, and once a double-pane unit's seal fails, no amount of dehumidifying fixes it. Replacing the unit in the existing opening, typically $1,200-$3,000, is what ends the fogging.
 
-Out in Beatrice, a family renovating their basement for a fourth bedroom found black staining creeping up the drywall next to their egress window. The window well had been holding standing water for two seasons because the original drain had never been connected properly. Regrading the well and rebuilding the drain ran about $950, on top of replacing a section of moldy drywall.
+Out in Beatrice, picture a family renovating their basement for a fourth bedroom who find black staining creeping up the drywall next to the egress window. The window well has been holding standing water for two seasons because the original drain was never connected properly. Regrading the well and rebuilding the drain typically runs $600-$1,500, on top of replacing a section of moldy drywall.
 
-In Ashland, a couple selling their home got a home inspection report flagging "excessive moisture and fogging" at the basement bedroom egress window. It turned out the window itself was original to a 1980s cut-in and had never met current glazing standards. A full replacement in the existing opening, done before closing, cost $2,400 and cleared the inspection item so the sale could proceed on schedule.
+In Ashland, imagine a couple selling their home whose home inspection report flags "excessive moisture and fogging" at the basement bedroom egress window. The window turns out to be original to a 1980s cut-in and has never met current glazing standards. A full replacement in the existing opening, done before closing, clears the inspection item so the sale can proceed on schedule.
 
-Every one of these started as something a homeowner could have shrugged off as normal basement dampness. None of them were.
+Every one of these starts as something a homeowner could shrug off as normal basement dampness. None of them are.
 
-There's a pattern worth noticing in all three stories. The condensation itself wasn't the real problem, it was the warning sign. The actual issues were a failed seal, a broken drain, and an outdated window, and in each case the fix was straightforward once someone diagnosed it correctly. Waiting usually just means more drywall, more flooring, or a rushed repair right before a closing date.
+There's a pattern worth noticing in all three scenarios. The condensation itself wasn't the real problem, it was the warning sign. The actual issues were a failed seal, a broken drain, and an outdated window, and in each case the fix was straightforward once someone diagnosed it correctly. Waiting usually just means more drywall, more flooring, or a rushed repair right before a closing date.
 
 ## Egress Window Condensation Problems: Repair vs Replace Costs
 
@@ -104,7 +104,7 @@ DIY steps are worth trying first, since a lot of mild fogging really does clear 
 
 That last one especially isn't a DIY project. Regrading a saturated well, cutting or reinforcing a foundation opening, or running new drainage lines involves excavation and, sometimes, work close to buried utility lines. That's a job for a licensed, insured contractor, not a weekend project.
 
-According to the U.S. Environmental Protection Agency, indoor moisture that isn't addressed within 24 to 48 hours creates conditions where mold can begin growing, which is exactly why a window well that stays wet season after season deserves attention sooner rather than later (EPA, [Mold Course for Environmental and Public Health Professionals](https://www.epa.gov/mold)). The U.S. Department of Energy also notes that window condensation is frequently a sign of inadequate insulation or an aging seal rather than a simple ventilation problem, which lines up with what we see in the field (Energy.gov, [Energy Saver: Insulation](https://www.energy.gov/energysaver/insulation)).
+According to the U.S. Environmental Protection Agency, indoor moisture that isn't addressed within 24 to 48 hours creates conditions where mold can begin growing, which is exactly why a window well that stays wet season after season deserves attention sooner rather than later (EPA, [Mold Course for Environmental and Public Health Professionals](https://www.epa.gov/mold)). The U.S. Department of Energy also notes that window condensation is frequently a sign of inadequate insulation or an aging seal rather than a simple ventilation problem, which fits the scenarios above (Energy.gov, [Energy Saver: Insulation](https://www.energy.gov/energysaver/insulation)).
 
 If your basement bedroom needs to stay a legal bedroom, whether for your own family or for a future sale, a non-functioning or moisture-damaged egress window is a real liability. We cover that angle in [selling a house with a non-compliant basement bedroom](/blog/selling-house-non-compliant-basement-bedroom/) if you're weighing a sale timeline against a repair.
 

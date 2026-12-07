@@ -33,11 +33,11 @@ Think about it from a practical angle. Most basement bedroom emergencies, whethe
 
 There's also a practical daily-life reason. A basement bedroom with a dim, shadowy window well can feel more like a storage closet than a real room. Buyers notice that during showings, and appraisers factoring in "legal bedroom" value care about the whole package, not just whether the window technically opens wide enough. For more on what actually counts as a legal bedroom in Nebraska, see our [basement bedroom egress guide](/blog/what-counts-as-a-legal-bedroom-nebraska/).
 
-We also hear from homeowners selling a house with a finished basement, and this is often the first thing a sharp buyer's agent checks. They'll walk down, look at the bedroom, then walk outside and peer into the window well. A well that's clogged with leaves, hard to see into, and clearly never lit reads as neglect, even if the window itself is technically compliant. It's a small detail that shapes a buyer's confidence in the whole basement.
+If you're selling a house with a finished basement, this is often the first thing a sharp buyer's agent checks. They'll walk down, look at the bedroom, then walk outside and peer into the window well. A well that's clogged with leaves, hard to see into, and clearly never lit reads as neglect, even if the window itself is technically compliant. It's a small detail that shapes a buyer's confidence in the whole basement.
 
 ## Solar Window Well Lighting Options (Best for Most Homeowners)
 
-Solar lights are the most popular window well lighting option we see in Lincoln, and for good reason. They install without any wiring, cost the least up front, and hold up fine through most of the year with our amount of sun.
+Solar lights are among the most popular window well lighting options in Lincoln, and for good reason. They install without any wiring, cost the least up front, and hold up fine through most of the year with our amount of sun.
 
 A basic solar puck or stake light runs $15 to $40 per unit, and most window wells need two to four lights depending on well size. That puts a full solar setup at roughly $60 to $160 for a typical well, installed in an afternoon with no electrician involved. The tradeoff is winter performance. Nebraska's short, cloudy December and January days mean solar lights can run dim or die out by 2 a.m., right when you'd want them most in an emergency.
 
@@ -55,7 +55,7 @@ This is also where we tell people to stop DIYing. Running electrical wire outdoo
 
 Both solar and hardwired lights can be upgraded with motion sensors, which is worth considering if the window well sits near a walkway, a pet door, or an area where wildlife (raccoons, cats, the occasional curious dog) tends to wander through. Motion-sensor kits add roughly $20 to $60 per fixture over a standard light.
 
-Smart lighting is the newer option we're fielding more questions about. Wi-Fi-enabled window well lights let you control brightness and scheduling from a phone app, and some tie into a home security system so the light triggers alongside an alarm. Expect to pay $40 to $90 per smart fixture, plus installation if it's hardwired rather than battery or solar powered.
+Smart lighting is the newer option. Wi-Fi-enabled window well lights let you control brightness and scheduling from a phone app, and some tie into a home security system so the light triggers alongside an alarm. Expect to pay $40 to $90 per smart fixture, plus installation if it's hardwired rather than battery or solar powered.
 
 For a basement bedroom specifically, we generally recommend skipping fancy automation and prioritizing dependability. A simple switch inside the room that turns the well light on with zero delay beats a smart fixture that needs an app to load during an emergency.
 
@@ -74,13 +74,13 @@ Whatever you choose, pair it with a solid window well cover. A clear, snap-in co
 
 Not sure which option fits your well and budget? That's a normal question, and it's easier to answer once we've seen the well in person. Call [(402) 261-0485](tel:+14022610485) and we'll walk you through what makes sense for your specific setup, no pressure either way.
 
-## Real Basement Bedrooms Around Lincoln
+## Example Basement Bedrooms Around Lincoln
 
-A family in south Lincoln finished their basement two summers ago and turned an unused storage room into a bedroom for their teenage son. The egress window and well cut-in ran them about $6,800, and once the room was framed and drywalled, they almost skipped lighting the well entirely to save money. We talked them into a simple hardwired fixture on a switch by the headboard, about $220 installed, and the homeowner told us later it was the cheapest peace of mind in the whole project.
+Say a family in south Lincoln finishes a basement and turns an unused storage room into a bedroom for a teenage son. The egress window and well cut-in is the big expense, and once the room is framed and drywalled, it's tempting to skip lighting the well entirely to save money. A simple hardwired fixture on a switch by the headboard, typically $150 to $400 installed, is some of the cheapest peace of mind in the whole project.
 
-Out in Waverly, a homeowner named Kyle had an old rusted window well that was letting water pool against the foundation every spring. He replaced the well for $950, right in the typical $600 to $1,500 range for a well swap, and added two solar stake lights for about $70 total. It's a lightly used guest bedroom, so the solar lights have been enough for his situation, though he knows he'll want to upgrade if he ever rents the room out.
+Out in Waverly, picture a homeowner with an old rusted window well that lets water pool against the foundation every spring. Replacing the well typically runs $600 to $1,500, and two solar stake lights add $15 to $40 each. If it's a lightly used guest bedroom, the solar lights can be enough, though upgrading makes sense if the room ever gets rented out.
 
-In Crete, a landlord named Dana was preparing a basement unit for a new tenant and needed the window well brought up to a standard she could defend if a housing inspector ever asked questions. She spent $380 on a new cover with an integrated motion-sensor light, on top of routine well maintenance. For rental properties specifically, lighting isn't just a nice touch, it's part of showing that the egress path is genuinely usable, not just technically present. Our [rental property egress inspection guide](/blog/rental-property-egress-window-inspection/) covers what else landlords should check.
+In Crete, picture a landlord preparing a basement unit for a new tenant who needs the window well brought up to a standard the landlord can defend if a housing inspector ever asks questions. A new cover with an integrated motion-sensor light, on top of routine well maintenance, helps, and cover add-ons typically run $150 to $600. For rental properties specifically, lighting isn't just a nice touch, it's part of showing that the egress path is genuinely usable, not just technically present. Our [rental property egress inspection guide](/blog/rental-property-egress-window-inspection/) covers what else landlords should check.
 
 If you're planning a basement bedroom project and want lighting built into the estimate from the start, that's easier and usually cheaper than adding it after the fact. Give us a call at [(402) 261-0485](tel:+14022610485) and we'll include it in your written quote.
 

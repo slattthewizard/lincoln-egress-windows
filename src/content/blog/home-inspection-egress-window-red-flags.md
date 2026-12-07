@@ -11,7 +11,7 @@ subtitle: "Your basement bedroom looks great in the listing photos. Then the hom
 canonical: "https://lincolnegresswindows.com/blog/home-inspection-egress-window-red-flags/"
 faq:
   - question: "What is the most common egress window red flag on a home inspection?"
-    answer: "An opening that's too small for code is the most common one we see, usually a hopper or slider window under 5.7 square feet of clear opening. Missing window well ladders and wells full of standing water or debris are close behind. Both are fixable, but the small-opening issue usually costs more since it often means a full cut-in."
+    answer: "An opening that's too small for code is the most common one, usually a hopper or slider window under 5.7 square feet of clear opening. Missing window well ladders and wells full of standing water or debris are close behind. Both are fixable, but the small-opening issue usually costs more since it often means a full cut-in."
   - question: "Can a house sale close with a non-compliant egress window?"
     answer: "Yes, it can close, but the room typically can't be counted as a legal bedroom until the window meets code. Many buyers and sellers negotiate a credit at closing or agree the seller will complete the repair before the deal finalizes. Talk to your agent about how it should be disclosed and priced."
   - question: "How long does it take to fix an egress window red flag before closing?"
@@ -21,7 +21,7 @@ faq:
 ---
 Your basement bedroom looks great in the listing photos. Then the home inspector climbs down into the window well with a tape measure, and suddenly your closing date is in question. Egress window home inspection red flags are one of the most common reasons a basement bedroom loses its "legal bedroom" status mid-sale in Lincoln and the surrounding towns. The good news: most of these problems are fixable in days, not weeks, if you catch them early.
 
-We've been called into deals in Lincoln, Waverly, Hickman, Seward, Crete, Beatrice, and Ashland where a home inspection report threatened to blow up a closing over a window well. Some fixes take an afternoon. Others need a full cut-in. This guide walks through what inspectors actually check, the red flags that show up most often on Southeast Nebraska homes, and what it typically costs to fix each one before you're back at the closing table.
+In Lincoln, Waverly, Hickman, Seward, Crete, Beatrice, and Ashland, a home inspection report can threaten to blow up a closing over a window well. Some fixes take an afternoon. Others need a full cut-in. This guide walks through what inspectors actually check, the red flags that show up most often on Southeast Nebraska homes, and what it typically costs to fix each one before you're back at the closing table.
 
 ## What Home Inspectors Check on a Basement Egress Window
 
@@ -37,7 +37,7 @@ If a window fails any one of these, the inspector will note it, and most buyers'
 
 If you're mid-negotiation right now, don't wait on this. Call us at [(402) 261-0485](tel:+14022610485) or [request a free estimate](/#contact) and we'll tell you within a day whether your window is a quick fix or a full cut-in.
 
-## The Egress Window Inspection Red Flags We See Most Often
+## The Egress Window Inspection Red Flags That Show Up Most Often
 
 Not every red flag is created equal. Some are a $200 fix. Others mean tearing into the foundation. Here's what actually shows up on inspection reports around Lincoln.
 
@@ -51,25 +51,25 @@ Not every red flag is created equal. Some are a $200 fix. Others mean tearing in
 
 **Window painted or nailed shut.** Inspectors test operation. If a window doesn't open without tools, a key, or extra force, that's an automatic red flag even if the opening is the right size.
 
-**Missing window well entirely.** Occasionally we find a basement window sitting flush with grade, with no well at all. Water pools right against the glass every time it rains.
+**Missing window well entirely.** Occasionally a basement window turns out to sit flush with grade, with no well at all. Water pools right against the glass every time it rains.
 
 **Bowing or rusted window well wall.** A corrugated steel well that's rusting through or leaning inward from soil pressure won't hold up an inspector's confidence, even if the window itself passes every measurement. This is usually a straightforward [window well installation](/window-well-installation-lincoln/) job rather than a full window replacement.
 
 **No permit on file.** If a previous owner added or replaced the egress window without pulling a permit, some inspectors and appraisers will flag it as unverified work, especially if it's listed as a bedroom.
 
-## Real Deals That Almost Fell Apart Over Egress Windows
+## Example Deals That Can Fall Apart Over Egress Windows
 
-**Waverly:** Denise had her house under contract in April, with a basement bedroom listed as a fourth bedroom. The buyer's inspector found the window well was filled with silt and standing water from years of poor drainage, and the sill panel had started to rust through. Denise paid $1,150 for a new well and a proper gravel drainage base, and the sale closed on schedule two weeks later.
+**Waverly:** Say a house is under contract in April, with a basement bedroom listed as a fourth bedroom. The buyer's inspector finds the window well filled with silt and standing water from years of poor drainage, and the sill panel has started to rust through. A new well with a proper gravel drainage base, typically $600-$1,500, can get the sale closed on schedule.
 
-**Beatrice:** Marcus was under contract to buy a 1970s split-level with a finished basement bedroom advertised in the listing. The inspection turned up a 4.1-square-foot hopper window, well under the 5.7-square-foot minimum. He and the seller split the cost of a full cut-in to a larger casement window with a new well, at $6,400, and the price got adjusted at closing to reflect it.
+**Beatrice:** Picture a buyer under contract on a 1970s split-level with a finished basement bedroom advertised in the listing. The inspection turns up a 4.1-square-foot hopper window, well under the 5.7-square-foot minimum. The buyer and seller can split the cost of a full cut-in to a larger casement window with a new well, commonly $5,500-$9,500 for the full project, and adjust the price at closing to reflect it.
 
-**Hickman:** Todd's window well was over five feet deep with no ladder at all, just a straight steel wall. The inspector flagged it as a safety hazard, not just a code issue, since anyone who went out that window in an emergency would have no way to climb up and out. A galvanized steel ladder installed to code ran $240, and it was done before the appraisal walkthrough.
+**Hickman:** Imagine a window well over five feet deep with no ladder at all, just a straight steel wall. The inspector flags it as a safety hazard, not just a code issue, since anyone who went out that window in an emergency would have no way to climb up and out. A galvanized steel ladder installed to code is a $150-$600 add-on, and it can be done before the appraisal walkthrough.
 
-Every one of those situations started the same way: a report with a red flag, and a closing date on the line. None of them needed to become a crisis.
+Every one of those situations starts the same way: a report with a red flag, and a closing date on the line. None of them needs to become a crisis.
 
 ## What It Costs to Fix Egress Window Red Flags Before Closing
 
-Costs vary based on whether you're replacing a window in the existing opening or cutting a new, larger opening into the foundation. Here's what we typically see across Lincoln, Lancaster County, and the surrounding towns.
+Costs vary based on whether you're replacing a window in the existing opening or cutting a new, larger opening into the foundation. Here's what's typical across Lincoln, Lancaster County, and the surrounding towns.
 
 | Red Flag | Typical Fix | Cost Range |
 |---|---|---|
@@ -111,7 +111,7 @@ Window falls are also a real safety concern the code is designed around, not jus
 
 ## Don't Let a Window Well Hold Up Your Closing
 
-An egress window red flag on a home inspection report feels bigger than it usually is. Most of what we see in Lincoln, Waverly, Hickman, Seward, Crete, Beatrice, and Ashland comes down to a well that needs replacing, a ladder that was never installed, or an opening that's a few inches short of code. Those are solvable in a matter of days, not a reason to walk away from a deal.
+An egress window red flag on a home inspection report feels bigger than it usually is. Most of what turns up in Lincoln, Waverly, Hickman, Seward, Crete, Beatrice, and Ashland comes down to a well that needs replacing, a ladder that was never installed, or an opening that's a few inches short of code. Those are solvable in a matter of days, not a reason to walk away from a deal.
 
 If you've got an inspection report in hand or a closing date coming up fast, we can look at it and give you a straight answer on cost and timeline. Call [(402) 261-0485](tel:+14022610485) or [get a free written estimate](/#contact) and we'll help you get past this before it costs you the sale.
 
@@ -119,7 +119,7 @@ If you've got an inspection report in hand or a closing date coming up fast, we 
 
 ### What is the most common egress window red flag on a home inspection?
 
-An opening that's too small for code is the most common one we see, usually a hopper or slider window under 5.7 square feet of clear opening. Missing window well ladders and wells full of standing water or debris are close behind. Both are fixable, but the small-opening issue usually costs more since it often means a full cut-in.
+An opening that's too small for code is the most common one, usually a hopper or slider window under 5.7 square feet of clear opening. Missing window well ladders and wells full of standing water or debris are close behind. Both are fixable, but the small-opening issue usually costs more since it often means a full cut-in.
 
 ### Can a house sale close with a non-compliant egress window?
 

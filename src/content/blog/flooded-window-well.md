@@ -41,23 +41,23 @@ None of this fixes the underlying problem. It just keeps you from losing more of
 
 ## Why Window Wells Flood in the First Place
 
-Most flooding cases we see in Lincoln and the surrounding towns come down to one of four things.
+Most window well flooding in Lincoln and the surrounding towns comes down to one of four things.
 
 **A dead or clogged drain.** Window wells are supposed to tie into either a gravel bed that lets water percolate away or a drain line connected to your sump system. Over ten or fifteen years, that gravel bed silts up and stops absorbing water the way it used to.
 
-**Bad grading.** If the ground around your foundation slopes toward the well instead of away from it, every rain sends runoff straight into the pit. This is one of the most common issues we find on older homes in Lincoln's established neighborhoods.
+**Bad grading.** If the ground around your foundation slopes toward the well instead of away from it, every rain sends runoff straight into the pit. This is one of the most common issues on older homes in Lincoln's established neighborhoods.
 
 **No cover, or a cracked one.** An open well collects rain, snowmelt, and leaves directly. A cracked or missing cover means the well fills every time it storms, which is a big part of why window well flooding basement calls spike every spring.
 
 **Undersized or missing wells.** Some older homes have basement windows with barely any well at all, just a shallow depression that was never built to handle real drainage. In some cases the fix isn't a repair. It's a proper window well installed correctly the first time.
 
-## Real Situations from Around Lincoln
+## Example Situations from Around Lincoln
 
-Dana in Crete called us after two straight nights of thunderstorms left three inches of water sitting in her basement bedroom's window well, right up against the glass. The drain underneath had never been connected to anything, it was just a well sitting on clay soil. We excavated, added a gravel bed with a proper drain tied into her existing sump line, and put in a new well liner. Total cost came to $1,450, on the low end because the window itself didn't need work.
+Say two straight nights of thunderstorms leave three inches of water sitting in a Crete basement bedroom's window well, right up against the glass. The drain underneath was never connected to anything, it's just a well sitting on clay soil. The fix is excavating, adding a gravel bed with a proper drain tied into the existing sump line, and putting in a new well liner. A drainage rebuild like that typically runs $600-$1,500, on the low end when the window itself doesn't need work.
 
-Over in Hickman, the Ostrander family had a different problem. Their grading had shifted over the years so that a corner of the yard funneled straight at the window well every time it rained. No amount of clearing the drain helped because the volume of water coming in was just too much. We regraded that section and added an extension to their downspout to carry water further from the foundation. That job ran about $900 and solved what three years of DIY patching hadn't.
+Over in Hickman, picture a different problem. The grading has shifted over the years so that a corner of the yard funnels straight at the window well every time it rains. No amount of clearing the drain helps because the volume of water coming in is just too much. The fix is regrading that section and adding an extension to the downspout to carry water further from the foundation. That kind of job often runs $300-$900 and solves what years of DIY patching can't.
 
-In Waverly, Tom found standing water in his window well every spring for two years running before he called. By the time we got there, the wood-framed basement window itself had started to rot from constant moisture exposure. We replaced the window well and swapped the window, since patching the well alone wouldn't have fixed a frame that was already failing. That combined job landed around $2,700, which is more than either fix alone but a lot less than dealing with a full window failure later.
+In Waverly, imagine standing water in a window well every spring for two years running before anyone calls. By then the wood-framed basement window itself may have started to rot from constant moisture exposure. Replacing the well and swapping the window together makes sense, since patching the well alone won't fix a frame that's already failing. That combined job costs more than either fix alone ($600-$1,500 for the well, $400-$1,200 for the window swap) but a lot less than dealing with a full window failure later.
 
 If any of these sound familiar, [get in touch with us](/#contact) before the next storm rolls through. A lot of these fixes are faster and cheaper when they're planned instead of done in a panic at 11pm.
 

@@ -45,7 +45,7 @@ The city needs to confirm the opening size, sill height, and well dimensions mee
 
 Before digging starts, the crew also calls in utility locates so gas, electric, water, and sewer lines are marked. Window wells often land close to a home's foundation drain tile or a buried electrical line for outdoor lighting, and hitting either one turns a planned project into an emergency repair.
 
-Dana, a homeowner in Waverly finishing her basement for a home office and guest bedroom, learned this the practical way. Her contractor flagged a shallow gas line run just eighteen inches from her preferred window location during the locate process, so they shifted the opening two feet down the wall before any concrete came out. That one adjustment avoided a repair that would have cost more than the entire project.
+Say a homeowner in Waverly is finishing a basement for a home office and guest bedroom. The locate process flags a shallow gas line run just eighteen inches from the preferred window location, so the opening gets shifted two feet down the wall before any concrete comes out. That one adjustment avoids a repair that could cost more than the entire project.
 
 ## Step 2: Cutting the Foundation Opening
 
@@ -57,7 +57,7 @@ Foundation walls carry real structural load, even below grade. Cutting a rough o
 
 If you're a confident DIYer tackling other parts of a basement finish, this is the step to leave to a licensed contractor. Concrete cutting on a load-bearing wall isn't a place to learn on the job.
 
-Marcus, a homeowner in Beatrice, found this out firsthand. He rented a saw and attempted his own cut-in to save money, and a hairline crack ran nearly three feet up the wall from an uneven cut before he stopped and called a professional. The repair and correct cut-in together cost him close to $8,900, well above what a planned professional job would have run in the first place.
+Picture a homeowner in Beatrice who rents a saw and attempts a DIY cut-in to save money. A hairline crack runs nearly three feet up the wall from an uneven cut before they stop and call a professional. The repair and correct cut-in together can run well above what a planned professional job would have cost in the first place.
 
 ## Step 3: Framing, Waterproofing, and Setting the Window
 
@@ -73,7 +73,7 @@ A cut-in isn't finished until there's a proper window well outside the new openi
 
 Wells get lined with steel, corrugated plastic, or built out of block or stone depending on your soil and budget, then backfilled with gravel for drainage down to a drain line or dry well. This is where the egress window cut-in process intersects most directly with long-term maintenance. A well built without proper drainage is a flooded basement waiting to happen the first heavy Nebraska spring rain.
 
-Pete and Ann Kowalski in Hickman went through this when preparing their home for sale after a home inspector flagged their basement bedroom as non-compliant. Their full cut-in, including a steel well and cover, ran $5,800, and it closed the exact gap their inspection report had called out. The listing went under contract three weeks later with no egress-related contingencies.
+Say a couple in Hickman is preparing their home for sale after a home inspector flags their basement bedroom as non-compliant. A full cut-in, including a steel well and cover, commonly runs $5,500 to $9,500, and it closes the exact gap the inspection report called out, leaving no egress-related contingencies for the sale.
 
 For excavation deeper than a few feet, or any digging near a foundation with unstable soil, OSHA's [trenching and excavation safety guidance](https://www.osha.gov/trenching-excavation) is a useful reference for why licensed crews use shoring and proper slope angles rather than just digging a hole freehand. It's not overkill; cave-ins are the leading cause of injury in this kind of work.
 
@@ -97,7 +97,7 @@ Most straightforward cut-in projects in Lincoln take two to four days from the f
 
 Permit review can add time on the front end, sometimes a week or more depending on the city's current workload, so it's worth applying as soon as you've settled on a contractor rather than waiting until you're ready to start. Winter jobs can also stretch out, since frozen ground slows excavation and concrete curing needs steady temperatures. If your timeline is tied to a home sale closing date, tell your contractor up front so they can plan around permit review and weather.
 
-Basement finishing has plenty of tasks a handy homeowner can tackle: framing interior walls, running some electrical with the right permits, painting, flooring. The egress window cut-in process is not one of them, for three specific reasons. Concrete cutting on a load-bearing wall risks structural cracks that are far more expensive to fix than the original project, as Marcus in Beatrice found out. Excavation near a foundation without proper shoring is a real safety hazard, not just a slower way to do the job.
+Basement finishing has plenty of tasks a handy homeowner can tackle: framing interior walls, running some electrical with the right permits, painting, flooring. The egress window cut-in process is not one of them, for three specific reasons. Concrete cutting on a load-bearing wall risks structural cracks that are far more expensive to fix than the original project, as the Beatrice scenario above shows. Excavation near a foundation without proper shoring is a real safety hazard, not just a slower way to do the job.
 
 An improperly sized or placed egress window can also fail inspection outright, which means paying to redo work you already paid for once. If you're weighing whether your situation calls for a full cut-in versus a simpler repair, a short phone call before you rent any equipment can save thousands of dollars in avoidable mistakes.
 

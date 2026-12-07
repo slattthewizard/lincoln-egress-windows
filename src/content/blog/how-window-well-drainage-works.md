@@ -23,7 +23,7 @@ Pour a five-gallon bucket of water into your window well and time how long it ta
 
 So how does window well drainage work when it's actually working? It's a simple gravity system: rain falls into the well, filters through a gravel bed, and either drains through a pipe tied into your foundation's drainage system or soaks slowly into the surrounding soil. Every part has to do its job, and if even one piece is missing or clogged, water backs up against your basement window instead of moving away from it.
 
-We get asked about this constantly in Lincoln, especially by homeowners who just found water in a basement bedroom and want to understand what went wrong before they pay to fix it. This guide breaks down the actual mechanics: what's really down there, how the water is supposed to move, and what separates a system that works for decades from one that fails every spring. If you're already looking at a wet window well and want eyes on it now, [contact our team](/#contact) or call [(402) 261-0485](tel:+14022610485) for a free written estimate.
+This comes up constantly in Lincoln, especially for homeowners who just found water in a basement bedroom and want to understand what went wrong before they pay to fix it. This guide breaks down the actual mechanics: what's really down there, how the water is supposed to move, and what separates a system that works for decades from one that fails every spring. If you're already looking at a wet window well and want eyes on it now, [contact our team](/#contact) or call [(402) 261-0485](tel:+14022610485) for a free written estimate.
 
 ## The Three Ways Window Wells Actually Drain in Lincoln
 
@@ -49,15 +49,15 @@ If there's no pipe, the water simply has to soak into the ground faster than it'
 
 The whole system depends on grading working with it, not against it. Soil around the foundation should slope away from the house, roughly an inch of drop for every foot out for the first several feet. When that slope is correct, less rainwater even reaches the well in the first place, which takes pressure off everything downstream.
 
-## Real Window Well Drainage Systems We've Built and Fixed
+## Common Window Well Drainage Failures and Fixes
 
-Seeing this play out in actual Lincoln-area homes makes the mechanics easier to picture.
+Seeing this play out in typical Lincoln-area homes makes the mechanics easier to picture.
 
-In Seward, a homeowner named Carla had a window well that filled with two inches of standing water after every rain, even light ones. We dug down and found gravel over bare clay, no pipe, no dry well, nothing. We tied a new drain line into her existing foundation drain tile and rebedded the well with fresh gravel for $1,150, and the well now drains within minutes instead of sitting full for days.
+Say a Seward homeowner has a window well that fills with two inches of standing water after every rain, even light ones. Dig down and the usual finding is gravel over bare clay, no pipe, no dry well, nothing. The fix is a new drain line tied into the existing foundation drain tile and a well rebedded with fresh gravel, and then the well drains within minutes instead of sitting full for days.
 
-Out in Ashland, a family had a drain that used to work fine but had slowly clogged with cottonwood fluff and silt over about eight years. Water was pooling for a day or two after every storm before it finally seeped in through the window seal. Clearing and re-establishing the drain connection ran about $400, since the pipe itself was intact and just needed to be reopened.
+Out in Ashland, picture a family whose drain used to work fine but has slowly clogged with cottonwood fluff and silt over about eight years. Water pools for a day or two after every storm before it finally seeps in through the window seal. If the pipe itself is intact, clearing and re-establishing the drain connection is usually all it needs, typically in the $150-$600 range.
 
-And in Lincoln proper, a homeowner finishing a basement bedroom for a rental property wanted to confirm the window well would actually meet drainage expectations before he sold the house. His well had a drain, but it emptied into a dry well that had never been dug deep enough, so it filled up and backed water into the main well during heavy rain. We rebuilt the dry well correctly for $875, and it passed inspection without issue when the property sold six months later.
+And in Lincoln proper, say a homeowner is finishing a basement bedroom in a rental property and wants to confirm the window well will meet drainage expectations before selling the house. The well has a drain, but it empties into a dry well that was never dug deep enough, so it fills up and backs water into the main well during heavy rain. Rebuilding the dry well correctly is usually in the $800-$1,500 range, and it's the kind of fix that clears a pre-sale inspection without issue.
 
 Three different failure points, three different fixes, and none of them required tearing out the egress window itself. That's typical. Drainage problems and window problems are separate issues that just happen to show up in the same hole in the ground.
 

@@ -52,7 +52,7 @@ Most sellers don't find out about a non-compliant basement bedroom from a lawyer
 
 From there, one of three things typically happens. A cash buyer might not care and simply adjusts their offer down. A financed buyer's lender may require the fix as a repair condition before closing, which puts you on a clock. Or the appraiser quietly recounts your home as a 3-bedroom instead of a 4-bedroom, which can shave real money off the appraised value regardless of what the buyer wants.
 
-**Kim Osterhaus in Waverly** listed her raised ranch as a 4-bedroom in early spring. The appraiser, working off a tape measure and the city's egress chart, ruled the basement window non-compliant and reappraised the home as a 3-bedroom, about $14,000 under the agreed price. Her buyer's lender wouldn't close without a fix. She called us on a Tuesday, and we cut in a proper egress window and matching well for $4,200. The appraisal was corrected and the sale closed only 11 days behind schedule.
+**A Waverly seller.** Say a homeowner lists a raised ranch as a 4-bedroom in early spring. The appraiser, working off a tape measure and the city's egress chart, rules the basement window non-compliant and reappraises the home as a 3-bedroom, below the agreed price. The buyer's lender won't close without a fix. The seller has a proper egress window and matching well cut in, a job that commonly runs $5,500-$9,500 for a full Lincoln project. The appraisal gets corrected and the sale closes a little behind schedule.
 
 Not every buyer requires a fix before closing, but every serious buyer will ask about it once an inspector flags it. That's why the timing of your egress work matters as much as the work itself. Our page on [what an egress window replacement or new cut-in installation actually costs](/egress-window-cost/) breaks down pricing by scope, so you can price out the fix before you're negotiating under deadline pressure.
 
@@ -66,7 +66,7 @@ There's no single right answer here. What's right depends on your timeline, your
 
 **Option 3: Negotiate a credit or fix-at-close arrangement.** Some buyers, especially cash buyers or investors, will accept a repair credit instead of requiring the work up front. This keeps your listing timeline intact but usually costs you more in the negotiation than doing the fix yourself would have, since buyers tend to overestimate repair costs.
 
-**Dave Wozniak in Hickman** went with option two. He disclosed the basement bedroom's window issue up front, listed the home priced as a 3-bedroom with a den, and took an offer $8,000 under what a compliant 4-bedroom would have fetched. It sold in nine days with zero renegotiation, which he preferred over gambling on a buyer accepting a fix-at-close deal.
+**A Hickman seller who picks option two.** Say a homeowner discloses the basement bedroom's window issue up front, lists the home priced as a 3-bedroom with a den, and takes an offer below what a compliant 4-bedroom would have fetched. It can sell quickly with no renegotiation, which some sellers prefer over gambling on a buyer accepting a fix-at-close deal.
 
 If you're weighing these options and want a same-day quote on what a fix would actually cost for your specific basement, call [(402) 261-0485](tel:+14022610485) or use our [contact form](/#contact). We do free written estimates, and knowing the real number often makes the fix-vs-disclose decision a lot easier.
 
@@ -79,18 +79,18 @@ Here's how the numbers typically compare for a Lincoln-area seller weighing a pr
 | New egress cut-in + well (fix before listing) | $3,500-$7,000 (full quote $5,500-$9,500 with well and finishing) | Bedroom count holds up at appraisal; fewer contract surprises |
 | Replace egress window in existing opening | $1,200-$3,000 | Fixes an undersized or failing window that already has a well |
 | Window well only (add or replace) | $600-$1,500 | Needed if a compliant window exists but the well is missing or too shallow |
-| Sell as-is, disclosed, priced as 3-bedroom | $0 upfront | Often $8,000-$15,000+ off asking price, based on local sales |
+| Sell as-is, disclosed, priced as 3-bedroom | $0 upfront | Buyers and appraisers may count it as a smaller home, and offers can drop |
 | Sell as-is, undisclosed | $0 upfront, high risk | Legal exposure, failed appraisals, buyer walkaways, possible post-sale claims |
 
-The math tends to favor fixing it if you have any lead time before listing. A $4,000 to $9,000 investment against an $8,000 to $15,000 price hit isn't a close call for most sellers, and it also removes the risk of a deal collapsing during underwriting.
+The math tends to favor fixing it if you have any lead time before listing. A fix in the $1,200 to $9,500 range, depending on whether the opening already exists, is usually easier to plan for than a lower offer or a lost buyer, and it also removes the risk of a deal collapsing during underwriting.
 
-## Real Lincoln-Area Sales That Hinged on a Basement Bedroom
+## How Lincoln-Area Sales Can Hinge on a Basement Bedroom
 
-**Renee Castillo**, flipping a rambler in Beatrice, budgeted for a full egress cut-in before she ever listed the property. The window and well work ran $6,800 including the permit and interior finish. Because the home appraised cleanly as a true 4-bedroom, it sold above asking in eight days, and her buyer's inspector had nothing to flag.
+**A flipper in Beatrice** budgets for a full egress cut-in before ever listing the rambler. The window and well work, including the permit and interior finish, commonly runs $5,500-$9,500. Because the home appraises cleanly as a true 4-bedroom, it sells quickly, and the buyer's inspector has nothing to flag.
 
-Compare that to a seller in Crete who skipped the fix and didn't disclose the issue, assuming the inspector wouldn't notice. The inspector noticed. The buyer's lender required proof of a compliant egress window before the loan would fund, and the seller ended up paying for a rushed installation during an active under-contract period, at a premium over what a planned installation would have cost. Rush jobs under closing deadlines rarely come in cheaper.
+Compare that to a seller in Crete who skips the fix and doesn't disclose the issue, assuming the inspector won't notice. The inspector notices. The buyer's lender requires proof of a compliant egress window before the loan will fund, and the seller ends up paying for a rushed installation during an active under-contract period, at a premium over what a planned installation would have cost. Rush jobs under closing deadlines rarely come in cheaper.
 
-The pattern holds across every town we work in, from Seward to Ashland: sellers who address a non-compliant basement bedroom early spend less and lose fewer buyers than sellers who wait for an inspector to find it.
+The pattern holds across the region, from Seward to Ashland: sellers who address a non-compliant basement bedroom early spend less and lose fewer buyers than sellers who wait for an inspector to find it.
 
 ## Why You Shouldn't DIY the Fix on a Deadline
 

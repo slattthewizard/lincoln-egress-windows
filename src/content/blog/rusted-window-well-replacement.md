@@ -43,7 +43,7 @@ If you're only seeing the first item on that list, a repair is often on the tabl
 
 If the rust is surface-level and the well is still bolted tight to the foundation, a repair can buy you several more years. That usually means wire-brushing the affected area, treating it with a rust-inhibiting primer, and recoating or bracing the weak spots.
 
-Dan Kowalski in Waverly called us after noticing rust streaks on his window well liner during spring cleanup. The steel was still solid underneath, just corroded on the surface from years of standing water at the base. Our crew cleared out the old gravel bed, treated the rust, and reset the drainage rock for $420. No new well needed, and the fix has held up through two winters.
+Say a Waverly homeowner notices rust streaks on the window well liner during spring cleanup. The steel is still solid underneath, just corroded on the surface from years of standing water at the base. Clearing out the old gravel bed, treating the rust, and resetting the drainage rock is a modest job. No new well needed, and a fix like that can hold up for years.
 
 Repair is the right call when:
 
@@ -61,7 +61,7 @@ This is also a good time to fix the root cause. Most rust starts because water i
 
 Once rust has eaten through the metal in more than a spot or two, patching stops being a repair and starts being a stall tactic. Corrugated steel wells corrode from the inside out, so by the time you see a hole, the surrounding metal is usually weaker than it looks.
 
-Maria Lopez in Beatrice had a corrugated steel well that was original to her 1970s house. It had thinned out enough that soil was pushing through small holes near the base every time it rained, and the whole structure had started to lean. A new polymer well, sized to code and properly backfilled with gravel, ran $980 installed. She hasn't had a drainage complaint since.
+Picture a Beatrice homeowner with a corrugated steel well that's original to a 1970s house. It has thinned out enough that soil pushes through small holes near the base every time it rains, and the whole structure has started to lean. A new polymer well, sized to code and properly backfilled with gravel, typically runs $600-$1,500 installed, and it ends the drainage complaints.
 
 Replacement is the right call when:
 
@@ -87,7 +87,7 @@ Here's how the two options stack up for a typical Lincoln-area basement window.
 | Permit usually needed | No | Sometimes, $75-$200 |
 | Best for | Surface rust, one section | Holes, leaning, repeated flooding |
 
-If the egress window itself also needs attention, replacing a window in an existing opening typically runs $1,200-$3,000, separate from the well. A full cut-in for a new egress opening, including a code-legal well and permit, usually lands between $3,500 and $7,000, with complete Lincoln jobs that include finishing work commonly totaling $5,500-$9,500. Most rust calls we get, though, are well-only fixes, not full window replacements.
+If the egress window itself also needs attention, replacing a window in an existing opening typically runs $1,200-$3,000, separate from the well. A full cut-in for a new egress opening, including a code-legal well and permit, usually lands between $3,500 and $7,000, with complete Lincoln jobs that include finishing work commonly totaling $5,500-$9,500. Most rust problems, though, are well-only fixes, not full window replacements.
 
 Not sure which bucket your situation falls into? A written estimate takes the guesswork out. [Reach out through our contact form](/#contact) or call [(402) 261-0485](tel:+14022610485) and we'll walk the property with you.
 
@@ -95,7 +95,7 @@ Not sure which bucket your situation falls into? A written estimate takes the gu
 
 Rust doesn't stay put. Left alone, it keeps thinning the metal until the well can't hold back the soil around it anymore. That's when small problems turn into expensive ones.
 
-In Crete, the Petersons noticed a little rust on their window well two summers ago and figured it could wait. By this spring, the corroded section had given way under saturated soil after a heavy May storm, and dirt had pushed against the basement window frame hard enough to crack the seal. What could have been a $700 well swap turned into a $2,450 job that included a new well, a repaired window frame, and cleanup for water that got into the finished basement wall.
+In Crete, say a homeowner notices a little rust on the window well one summer and figures it can wait. By the next spring, the corroded section gives way under saturated soil after a heavy May storm, and dirt pushes against the basement window frame hard enough to crack the seal. What could have been a $600-$1,500 well swap becomes a bigger job that includes a new well, a repaired window frame, and cleanup for water that got into the finished basement wall.
 
 Beyond the cost, there's a safety angle. A window well is part of your home's emergency escape route if it serves a bedroom. A well that's collapsing or filling with debris can block that exit when it matters most.
 
@@ -108,7 +108,7 @@ If you're chipping away at a badly rusted well and hit a spot where it's bolted 
 If you're replacing a rusted well anyway, it's worth spending a few extra minutes on material choice so you're not back here in another decade.
 
 - **Galvanized steel** is the cheapest option and holds up fine if drainage is good, but it's also what rusted the first time.
-- **Polymer or plastic wells** cost slightly more but never rust, and they're the most common upgrade we install now.
+- **Polymer or plastic wells** cost slightly more but never rust, and they're the most common upgrade now.
 - **Corrugated aluminum** resists rust better than steel and costs less than polymer, though it can dent more easily.
 
 Whatever material you pick, the well is only as good as the drainage underneath it. A gravel bed with a working drain tile connection keeps water moving away from the metal instead of sitting against it and starting the corrosion cycle over again. Our breakdown of [egress window well material options](/blog/window-well-material-comparison/) compares all three side by side if you want the full picture before you decide.

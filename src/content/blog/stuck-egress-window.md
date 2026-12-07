@@ -23,11 +23,11 @@ You push on the crank, lean into the frame, and your basement bedroom's window s
 
 The good news is that a stuck egress window almost always has a specific, fixable cause. Most of them show up in Lincoln and the surrounding towns for the same handful of reasons, and none of them require you to panic. They do require you to actually fix it, though, and soon.
 
-We see this call come in year-round, but it spikes twice: right after a hard freeze breaks and right after a wet spring. Both stretches put extra stress on frames and hardware that were already borderline, which is why a window that opened fine last fall can suddenly refuse to move in April.
+This problem shows up year-round, but it spikes twice: right after a hard freeze breaks and right after a wet spring. Both stretches put extra stress on frames and hardware that were already borderline, which is why a window that opened fine last fall can suddenly refuse to move in April.
 
 ## Why an Egress Window Won't Open in the First Place
 
-Egress windows get stuck for a shorter list of reasons than most homeowners expect. In our experience working on homes across Lancaster, Seward, Saline, and Gage counties, it usually comes down to one of these:
+Egress windows get stuck for a shorter list of reasons than most homeowners expect. In homes across Lancaster, Seward, Saline, and Gage counties, it usually comes down to one of these:
 
 - **Paint sealing the sash to the frame.** A fresh coat on the trim can glue the window shut without anyone noticing until they actually try to open it.
 - **Swollen wood or vinyl.** Nebraska's humidity swings and freeze-thaw cycles make wood frames swell in summer and contract in winter, which can bind a sash tight.
@@ -41,7 +41,7 @@ Some of these are a five-minute fix. Others mean the frame itself has failed and
 
 By far the most common reason an egress window won't open is also the least dramatic: paint or grime sealing the sash shut. This happens more than people admit, usually after a DIY painting project or years of nobody touching a window that's rarely used.
 
-Renee in Hickman found this out the hard way. She'd repainted her basement trim the previous spring, and by fall her son's egress window wouldn't move more than a quarter inch. She assumed the whole window needed replacing and was bracing for a big bill. Our technician scored the paint seam with a utility knife, cleared out the track, and re-lubricated the hardware. Total cost was $165, and the window opened like new.
+Say you repainted your basement trim last spring in Hickman, and by fall your son's egress window won't move more than a quarter inch. It's easy to assume the whole window needs replacing and start bracing for a big bill. Often the real fix is scoring the paint seam with a utility knife, clearing out the track, and re-lubricating the hardware, which is a cheap repair, and the window opens like new.
 
 That's the outcome we want for every homeowner who calls in a panic. Before you assume the worst, try this: run a putty knife or utility knife along the seam where the sash meets the frame to break any paint bond, then clean the track with a stiff brush and a little mild soap and water. Don't force it with a pry bar. If it still won't move after that, something else is going on, and that's when it's worth having a professional take a look rather than risking a cracked frame or shattered tempered glass.
 
@@ -55,7 +55,7 @@ If your window operates on a crank and it spins freely without the sash moving, 
 
 Sometimes the window itself is fine and the real problem is sitting outside it. A window well that doesn't drain properly holds water against the frame after every heavy rain or spring thaw, and over a few seasons that moisture rots wood frames and rusts steel hardware from the outside in.
 
-That's what happened to the Petersons in Waverly. Their window well had a clogged drain that nobody had checked in years, so every spring thaw left standing water pressed against the basement window for days at a time. By the third spring, the frame had swollen and warped enough that the window wouldn't seat back into its opening at all. We had to replace the egress window in the existing opening, which ran $2,100 once the rotted framing was factored in. A functioning well drain would have prevented the whole thing.
+A common case: a Waverly homeowner has a window well with a clogged drain that nobody has checked in years, so every spring thaw leaves standing water pressed against the basement window for days at a time. By the third spring, the frame has swollen and warped enough that the window won't seat back into its opening at all. The fix is replacing the egress window in the existing opening, typically $1,200-$3,000 once the rotted framing is factored in. A functioning well drain would have prevented the whole thing.
 
 If your window well fills with water, leaves, or silt on a regular basis, that's worth addressing before it becomes a window problem. We walk through the fixes in our post on [clearing a clogged window well drain](/blog/window-well-drain-clogged/), and our piece on [Nebraska's freeze-thaw cycle and window well damage](/blog/nebraska-freeze-thaw-window-well-damage/) explains why this region is particularly hard on frames.
 
@@ -86,7 +86,7 @@ Cost depends entirely on which of the problems above you're dealing with. Here's
 | Warped frame from window well water damage | Poor drainage, standing water against frame | $1,200-$3,000 (replacement in existing opening) |
 | No functioning egress window at all | Never cut in, or damage too extensive to repair | $3,500-$7,000 (new cut-in installation) |
 
-Todd and Carla in Seward learned about that middle tier the stressful way. Two weeks before closing on the sale of their house, the home inspector flagged their basement egress window as inoperable, rusted shut from years of moisture exposure. With the sale timeline tight, we replaced the window in the existing opening for $2,400 and got it done before the closing date. That's a common enough scenario that it's worth checking your egress window's operation well before you list a house, not after an inspector finds it for you.
+Sellers learn about that middle tier the stressful way. Say you're two weeks from closing on your Seward house and the home inspector flags the basement egress window as inoperable, rusted shut from years of moisture exposure. With the sale timeline tight, the usual fix is replacing the window in the existing opening and finishing before the closing date. That's a common enough scenario that it's worth checking your egress window's operation well before you list a house, not after an inspector finds it for you.
 
 If you want a clearer sense of where your situation falls before you call anyone, our [egress window cost guide](/egress-window-cost/) breaks down pricing across every type of project, and our [egress window replacement page](/egress-window-replacement-lincoln/) covers what that process looks like start to finish.
 
@@ -96,11 +96,11 @@ Keep in mind that Lincoln requires a permit for egress window replacement and cu
 
 It's tempting to treat a stuck egress window as a minor maintenance item, something to get to eventually. Two things make that risky. First, an inoperable egress window means that bedroom doesn't have a legal, functioning second way out in an emergency. Second, it means that room technically isn't a legal bedroom under Lincoln and Lancaster County building code, which matters more than most homeowners realize when it's time to sell.
 
-Home inspectors test every basement egress window by hand, and a window that doesn't open is one of the most common red flags they write up. That single item can hold up financing, spook a buyer, or force a rushed repair during closing, like it did for Todd and Carla. [Lincoln's Building & Safety department](https://www.lincoln.ne.gov/City/Departments/PDS/Building-Safety/Residential-Charts-and-Diagrams/Typical-Egress-Window-and-Well-Detail) publishes the official egress window and well diagram used for permits, which is worth reviewing if you want to see the exact size and clearance requirements for your property.
+Home inspectors test every basement egress window by hand, and a window that doesn't open is one of the most common red flags they write up. That single item can hold up financing, spook a buyer, or force a rushed repair during closing, as in the Seward example above. [Lincoln's Building & Safety department](https://www.lincoln.ne.gov/City/Departments/PDS/Building-Safety/Residential-Charts-and-Diagrams/Typical-Egress-Window-and-Well-Detail) publishes the official egress window and well diagram used for permits, which is worth reviewing if you want to see the exact size and clearance requirements for your property.
 
 We've written more on what inspectors specifically look for in our post on [home inspection egress window red flags](/blog/home-inspection-egress-window-red-flags/), which is worth a read if you're planning to sell in the next year or two.
 
-Fixing a stuck window now, while it's a $200 hardware repair, is a lot better than fixing it later as a $2,400 emergency during a home sale. If you've got a window that won't open and you're not sure which category it falls into, get it looked at before it decides the timeline for you.
+Fixing a stuck window now, while it's a $200 hardware repair, is a lot better than fixing it later as a $1,200-$3,000 emergency replacement during a home sale. If you've got a window that won't open and you're not sure which category it falls into, get it looked at before it decides the timeline for you.
 
 ## Frequently Asked Questions
 

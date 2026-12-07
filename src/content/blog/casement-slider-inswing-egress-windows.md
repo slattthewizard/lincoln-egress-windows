@@ -41,7 +41,7 @@ If you want the exact code language, our post on [IRC egress window code require
 
 Casement egress windows are the most common style we install across Lincoln and the surrounding towns, and there's a simple reason why. Because the sash cranks nearly fully open, a casement window doesn't need extra width in the well to reach its net clear opening. That makes it the easiest style to fit into a standard window well without digging the well any wider than it already is.
 
-In Waverly, a homeowner named Marcus was finishing his basement into a fourth bedroom and had a window well that had been sitting narrow and unused for years. A slider would have meant excavating the well a foot wider on each side to hit the required net clear opening. His contractor installed a casement unit in the existing rough opening instead, and the full job, window and well work included, came in at $2,850. No extra digging needed.
+Say you're finishing a basement in Waverly into a fourth bedroom, and the window well has been sitting narrow and unused for years. A slider would mean excavating the well a foot wider on each side to hit the required net clear opening. A casement unit in the existing rough opening avoids that, and the job typically falls in the $1,200 to $3,000 range for an existing opening. No extra digging needed.
 
 Casement windows also seal tighter against drafts than sliders because the crank mechanism compresses the sash against the frame rather than relying on a sliding track. That's a real plus in a Nebraska winter, when every gap around a basement window turns into a cold spot.
 
@@ -53,7 +53,7 @@ Slider egress windows have their place, especially in a wide window well where s
 
 The upside is price. Slider hardware is simpler than a casement crank mechanism, and the frames are often less expensive per square foot. For a homeowner who already has a generously sized well, a slider can be the more affordable path to code compliance.
 
-In Seward, a homeowner named Diane wanted to keep costs down while finishing a basement guest room. Her existing well was already wide from an old construction-era opening, so a slider egress window fit without any well modification at all. The replacement in the existing opening ran $1,650, on the lower end of the typical $1,200-$3,000 range for that kind of swap.
+In Seward, picture a homeowner who wants to keep costs down while finishing a basement guest room. The existing well is already wide from an old construction-era opening, so a slider egress window fits without any well modification at all. A replacement in the existing opening like that typically falls in the $1,200-$3,000 range.
 
 Where sliders get expensive fast is when the well isn't wide enough already. Widening a well means new excavation, a new liner, and sometimes a permit revision, which can push a project from a simple $1,200 swap into a $4,000-plus job once digging is involved. If your frame is original to the house, our post on [vinyl vs. wood egress window frames](/blog/vinyl-vs-wood-egress-window-frames/) is worth a read before you decide between a repair and a full replacement.
 
@@ -63,7 +63,7 @@ In-swing egress windows are the style you'll see the least in our service area, 
 
 The tradeoff is real. An in-swing sash takes up floor space inside the bedroom when it's open, which can conflict with furniture placement, closet doors, or a required clear path to the exit. Some jurisdictions also restrict how far an in-swing window can encroach into the room, so this isn't a style to choose casually.
 
-Out in Crete, a family remodeling their basement had a walkout patio built just eighteen inches from their old basement window, leaving no room for an outward-swinging sash. Rather than force a casement or slider into a space that couldn't accommodate it, their contractor installed an in-swing unit and repositioned the bed frame to keep the swing path clear. The new cut-in install, patio obstruction and all, ran $6,200.
+Out in Crete, imagine a family remodeling their basement with a walkout patio built just eighteen inches from the old basement window, leaving no room for an outward-swinging sash. Rather than force a casement or slider into a space that can't accommodate it, the contractor installs an in-swing unit and the bed frame gets repositioned to keep the swing path clear. A new cut-in install like that typically runs $3,500-$7,000.
 
 Before choosing in-swing for a similar reason, it's worth getting a second opinion. In most cases, regrading the well or trimming back an obstruction costs less over the life of the window than living with a sash that opens into your bedroom every time there's a fire drill. Our [egress window installation](/egress-window-installation-lincoln/) page covers how we evaluate a site before recommending any particular style.
 

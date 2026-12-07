@@ -83,13 +83,13 @@ If you're weighing whether a basement bedroom is worth bringing up to code befor
 
 The code numbers are one thing. What they mean in real dollars and real timelines is another, and that's usually what homeowners actually want to know.
 
-Take Marcus in Hickman. He listed his three-bedroom rambler, and the home inspector flagged the basement bedroom window as 2 inches short on width. It looked like a minor issue, but the buyer's lender wouldn't fund the loan against a listing that advertised a bedroom the window didn't legally support. Marcus ended up paying $2,400 for a cut-in replacement with a wider frame, done in three days, and the sale closed only a week late.
+Take a Hickman seller who lists a three-bedroom rambler, and the home inspector flags the basement bedroom window as 2 inches short on width. It looks like a minor issue, but the buyer's lender won't fund the loan against a listing that advertises a bedroom the window doesn't legally support. The fix is a replacement unit with a wider frame, which typically runs $1,200-$3,000 for an egress window replacement in an existing opening, and the sale can still close, just a little late.
 
-In Waverly, Priya and her husband were finishing their basement for a home office and guest room. They assumed the existing window would work since it "let in plenty of light." It measured 5.1 square feet, under the 5.7 minimum, and the sill sat at 46 inches. Rather than gamble on a failed final inspection, they had it swapped for a proper egress unit with a new well for about $6,800, permit included, before drywall ever went up.
+In Waverly, say a couple is finishing their basement for a home office and guest room. They assume the existing window will work since it "lets in plenty of light." It measures 5.1 square feet, under the 5.7 minimum, and the sill sits at 46 inches. Rather than gamble on a failed final inspection, they swap it for a proper egress unit with a new well before drywall ever goes up, and a full Lincoln project like that commonly runs $5,500-$9,500.
 
-Then there's Dana, who owns a rental duplex in Seward. A code enforcement complaint from a tenant led to an inspection that flagged both the window size and a window well with no ladder, a 52-inch drop with nothing to climb. Dana paid $650 for a well with an integrated ladder and closed out the violation before it turned into a fine.
+Then there's the owner of a rental duplex in Seward. A code enforcement complaint from a tenant leads to an inspection that flags both the window size and a window well with no ladder, a 52-inch drop with nothing to climb. Adding a ladder or cover typically runs $150-$600, and closing out the violation quickly keeps it from turning into a fine.
 
-None of these were dramatic renovations. Each one was a targeted fix once the homeowner knew exactly which R310 number they'd missed.
+None of these are dramatic renovations. Each one is a targeted fix once the homeowner knows exactly which R310 number they've missed.
 
 Here's how those numbers stack up against typical pricing across Southeast Nebraska:
 

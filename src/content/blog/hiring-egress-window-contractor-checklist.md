@@ -31,7 +31,7 @@ An egress window isn't a cosmetic upgrade. Under the code Lincoln enforces, any 
 
 That's the part homeowners underestimate when they're comparing bids. A contractor who skips the permit or eyeballs the opening size might save you a few hundred dollars up front. But if you go to sell the house and the buyer's inspector flags a basement bedroom with no legal egress, you're looking at a price renegotiation or a rushed fix under deadline pressure, which almost always costs more than doing it right the first time.
 
-Renata, a homeowner in Crete, found this out when she listed her house last spring. Her finished basement had a bedroom with a small hopper window that didn't meet code. The buyer's lender wouldn't count the room as a bedroom until it had a real egress window, which knocked the appraised value down and stalled closing for three weeks. She ended up paying $6,400 for a rush cut-in install to save the sale. Hiring the right contractor before you list, not after an inspection flags the problem, would have cost less and saved the stress.
+Here's how that plays out. Say a Crete homeowner lists a house with a finished basement bedroom that has a small hopper window that doesn't meet code. The buyer's lender won't count the room as a bedroom until it has a real egress window, which knocks the appraised value down and stalls closing for weeks. Now it's a rush cut-in install to save the sale, typically $3,500-$7,000, or $5,500-$9,500 with the well and finishing. Hiring the right contractor before you list, not after an inspection flags the problem, costs less and saves the stress.
 
 ## The Checklist: How to Hire an Egress Window Contractor in Lincoln Step by Step
 
@@ -74,7 +74,7 @@ A short phone call before you sign a contract can save you weeks of headaches. A
 - "What's covered under warranty, and for how long?"
 - "Who do I call if the well floods after a heavy rain?"
 
-Marcus, who owns a rental duplex in Hickman, asked that last question to three different contractors while shopping for an egress window install ahead of a tenant move-in. Two of them didn't have a clear answer. The third walked him through their drainage plan in detail and backed the well with a written warranty. He paid $6,900 for the cut-in, a bit more than the lowest bid he got, but he hasn't had a callback in the two years since. If you're weighing similar tradeoffs, our post on [warranty questions to ask an egress window contractor](/blog/egress-window-warranty-questions/) covers this in more depth.
+Picture the owner of a rental duplex in Hickman who asks that last question to three different contractors while shopping for an egress window install ahead of a tenant move-in. Two of them don't have a clear answer. The third walks through their drainage plan in detail and backs the well with a written warranty. Paying a bit more than the lowest bid for that contractor is often the better trade. If you're weighing similar tradeoffs, our post on [warranty questions to ask an egress window contractor](/blog/egress-window-warranty-questions/) covers this in more depth.
 
 Don't be shy about asking for references tied to jobs similar to yours, especially cut-ins on older foundations. A contractor who's done dozens of basement bedroom conversions in Lincoln neighborhoods like Near South or the older parts of Waverly should be able to point you to comparable work without hesitation.
 
@@ -100,7 +100,7 @@ Some homeowners want to handle part of the project themselves, and that's fine f
 
 If your project involves any of the following, stop and call a licensed contractor: cutting a new opening where none exists, working near buried utility lines, or dealing with a foundation wall that already shows cracking or bowing. Our [egress window installation guide for Lincoln](/egress-window-installation-lincoln/) walks through what a professional cut-in actually involves, and it's worth reading even if you're planning to hire out the whole job, just so you know what to expect on install day.
 
-Deb in Beatrice learned this the hard way when a family member attempted to enlarge an existing basement window opening without a permit or a structural plan. The DIY cut left an uneven opening that no stock window would fit, and she ended up paying $4,100 for a licensed contractor to correct the opening and install a proper unit, more than a straightforward cut-in would have cost from the start.
+Here's how it goes wrong. Say a Beatrice homeowner has a family member try to enlarge an existing basement window opening without a permit or a structural plan. The DIY cut leaves an uneven opening that no stock window will fit, and a licensed contractor then has to correct the opening and install a proper unit, which can cost more than a straightforward cut-in would have from the start.
 
 Even tasks that seem simple can turn into bigger jobs once you're underway. Grading the soil around an existing well, for example, sounds straightforward until you hit clay that doesn't drain the way you expected, or a downspout that's been dumping water toward the foundation for years. A contractor who's graded dozens of wells across Southeast Nebraska will spot that in five minutes. A first-time DIYer might not catch it until after the next big rain.
 

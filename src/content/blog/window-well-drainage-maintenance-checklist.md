@@ -58,13 +58,13 @@ Different seasons stress different parts of the system. Here's how to split the 
 
 Spring is the season that catches most Lincoln homeowners off guard. Our post on [spring-window-well-flooding-prevention](/blog/spring-window-well-flooding-prevention/) goes deeper into why snowmelt on still-frozen ground overwhelms wells that were fine all winter.
 
-## Real Situations from Around Southeast Nebraska
+## Example Situations from Around Southeast Nebraska
 
-**Waverly:** A homeowner named Dana noticed her basement guest room smelled musty every April but never saw standing water. It turned out her window well drain had silted in over two winters, and water was seeping through hairline gaps in the foundation seal instead of pooling visibly. A drain clean-out and gravel refresh solved it for under $300. If she'd waited another season, the fix likely would have been closer to a full window well replacement at $600-$1,500.
+**Waverly:** Say your basement guest room smells musty every April but you never see standing water. It can turn out the window well drain has silted in over two winters, and water is seeping through hairline gaps in the foundation seal instead of pooling visibly. A drain clean-out and gravel refresh is the cheap fix. Wait another season, and the fix is likely closer to a full window well replacement at $600-$1,500.
 
-**Hickman:** Marcus had a corrugated steel well installed nearly two decades ago that had started rusting through at the base. He'd been patching the rust spots himself, but the wall had begun bowing outward under soil pressure. We replaced the well with a heavier-gauge steel unit for around $1,100, well within the typical $600-$1,500 range, and it solved both the rust and the bowing in one visit. His original DIY patches had only masked the problem for about a year.
+**Hickman:** Say a corrugated steel well installed nearly two decades ago has started rusting through at the base. Patching the rust spots yourself only masks the problem, and the wall can begin bowing outward under soil pressure. Replacing the well with a heavier-gauge steel unit, typically $600-$1,500, solves both the rust and the bowing in one visit. DIY patches might only hide the problem for about a year.
 
-**Crete:** Renata was preparing to sell her house and a home inspector flagged water staining on her basement bedroom's egress window frame. The well drain was clogged with years of compacted leaf litter, and moisture had been sitting against the frame long enough to warp it slightly. Because the window itself was still sound, a drain clean-out plus a $450 basement window swap on the frame got her through inspection without a full egress replacement.
+**Crete:** Say you're preparing to sell and a home inspector flags water staining on your basement bedroom's egress window frame. The well drain is clogged with years of compacted leaf litter, and moisture has been sitting against the frame long enough to warp it slightly. If the window itself is still sound, a drain clean-out plus a repair or swap of the frame can get you through inspection without a full egress replacement.
 
 Three different problems, three different price points, and all of them started as small drainage issues that got ignored for too long. Ready to get ahead of yours? [Get a free written estimate](/#contact) or call [(402) 261-0485](tel:+14022610485) and we'll take a look before it turns into a bigger repair.
 

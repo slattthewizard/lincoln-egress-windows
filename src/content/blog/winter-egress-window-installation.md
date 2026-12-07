@@ -43,13 +43,13 @@ A winter egress window installation follows the same core steps as any other sea
 
 For more on how frozen and thawing soil affects the excavation around your foundation, see our post on [Nebraska freeze-thaw window well damage](/blog/nebraska-freeze-thaw-window-well-damage/).
 
-### Real Story: A Waverly Closing That Couldn't Wait for Spring
+### Example Scenario: A Waverly Closing That Can't Wait for Spring
 
-Dana Ruiz in Waverly had a house under contract with a January 15 closing date. The home inspector flagged the basement bedroom as non-compliant, no egress window, just a small awning-style window that didn't come close to meeting the size and sill height requirements. The buyer's lender wouldn't fund the loan with a bedroom listed on the disclosure that didn't legally qualify as one.
+Say you have a Waverly house under contract with a January 15 closing date. The home inspector flags the basement bedroom as non-compliant: no egress window, just a small awning-style window that doesn't come close to meeting the size and sill height requirements. The buyer's lender won't fund the loan with a bedroom listed on the disclosure that doesn't legally qualify as one.
 
-Dana called in early December with about five weeks before closing. The crew scheduled excavation for a stretch of mild days, cut the opening, and installed a new vinyl casement egress window with a steel window well. Total cost came in at $6,800, right in the typical range for a full Lincoln-area cut-in install with well and interior finishing. The job wrapped ten days before closing, with enough buffer for a re-inspection.
+Say you call in early December with about five weeks before closing. The crew schedules excavation for a stretch of mild days, cuts the opening, and installs a new vinyl casement egress window with a steel window well. A full Lincoln-area cut-in install with well and interior finishing commonly runs $5,500-$9,500. If the job wraps ten days before closing, there's enough buffer for a re-inspection.
 
-Without moving forward in winter, Dana would have needed to renegotiate the closing date or drop the price to cover the buyer's risk. Sometimes waiting for warmer weather simply isn't an option.
+Without moving forward in winter, you'd need to renegotiate the closing date or drop the price to cover the buyer's risk. Sometimes waiting for warmer weather simply isn't an option.
 
 ## Winter vs. Warm-Season Installation: Cost and Timeline
 
@@ -75,7 +75,7 @@ Curious what your specific project would run? Our [egress window cost guide](/eg
 
 A few situations come up often enough in Lincoln and the surrounding towns that we'd steer most homeowners toward moving forward in winter rather than waiting.
 
-**Home sales with a firm closing date.** As Dana's story shows, a sale timeline doesn't pause for the calendar. If an inspection turns up a non-compliant basement bedroom, waiting for spring can mean losing the buyer or renegotiating price.
+**Home sales with a firm closing date.** As the Waverly example shows, a sale timeline doesn't pause for the calendar. If an inspection turns up a non-compliant basement bedroom, waiting for spring can mean losing the buyer or renegotiating price.
 
 **Code compliance deadlines.** If a city inspector or landlord-tenant complaint has flagged a basement bedroom, there's often a required correction window. Waiting months isn't always an option. Our [Lincoln-Lancaster County permit guide](/blog/lincoln-lancaster-county-egress-permit/) explains what the city requires before work starts.
 
@@ -83,11 +83,11 @@ A few situations come up often enough in Lincoln and the surrounding towns that 
 
 **Slower contractor schedules.** Ironically, winter is often when you can get a crew out fastest, since most homeowners wait until spring to think about egress projects at all.
 
-### Real Story: A Beatrice Family Finishing a Bedroom Before the Holidays
+### Example Scenario: A Beatrice Family Finishing a Bedroom Before the Holidays
 
-The Okafor family in Beatrice was finishing their basement to create a bedroom for their teenage son, who was tired of sharing a room with his younger brother. They wanted the space usable before winter break in late December. The existing basement had a small hopper window that didn't meet Nebraska's minimum 5.7 square foot net clear opening requirement for a legal bedroom.
+Say a Beatrice family is finishing their basement to create a bedroom for a teenage son who's tired of sharing a room with his younger brother. They want the space usable before winter break in late December. The existing basement has a small hopper window that doesn't meet Nebraska's minimum 5.7 square foot net clear opening requirement for a legal bedroom.
 
-The crew installed a new casement egress window with a corrugated steel window well for $5,200, including permit and interior trim work. The excavation took an extra day because of a hard freeze the week before, but the window was set and the wall finished within the family's timeline. Their son had his own room for Christmas.
+The fix is a new casement egress window with a corrugated steel window well, plus a Lincoln permit ($75-$200). Excavation can take an extra day after a hard freeze, but the window can still be set and the wall finished within the family's timeline, so their son has his own room for Christmas.
 
 ## What to Ask a Contractor Before Booking a Winter Job
 
@@ -101,11 +101,11 @@ Not every contractor handles winter conditions the same way, and asking the righ
 
 A contractor who can answer these clearly, without vague reassurances, is usually one who's done plenty of winter installs before.
 
-### Real Story: A Hickman Landlord Racing a Lease Renewal
+### Example Scenario: A Hickman Landlord Racing a Lease Renewal
 
-Tom Vetter owns a rental property in Hickman with a basement bedroom that a new tenant's lease application flagged during a rental inspection in late January. The city's rental housing code requires egress compliance for any room marketed as a bedroom, and Tom's lease renewal was only three weeks away.
+Say you own a rental property in Hickman with a basement bedroom that a new tenant's lease application flags during a rental inspection in late January. The city's rental housing code requires egress compliance for any room marketed as a bedroom, and your lease renewal is only three weeks away.
 
-The existing opening was usable but the window itself was a single-pane slider well past its service life, with a cracked frame that didn't seal properly. Rather than a full cut-in, the crew replaced the window within the existing opening for $2,400, added a new window well cover, and the unit passed re-inspection with two days to spare. Because it was an existing-opening swap rather than a new cut-in, excavation wasn't a factor at all, which kept the winter timeline simple.
+If the existing opening is usable but the window itself is a single-pane slider well past its service life, with a cracked frame that doesn't seal properly, a full cut-in isn't needed. Replacing the window within the existing opening typically runs $1,200-$3,000, and adding a new window well cover ($150-$600) can get the unit through re-inspection with days to spare. Because it's an existing-opening swap rather than a new cut-in, excavation isn't a factor at all, which keeps the winter timeline simple.
 
 If you're a landlord facing a similar deadline, our [egress window installation page](/egress-window-installation-lincoln/) covers what qualifies for a straightforward swap versus a full new opening.
 

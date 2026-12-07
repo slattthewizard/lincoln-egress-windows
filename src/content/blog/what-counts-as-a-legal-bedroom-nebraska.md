@@ -17,7 +17,7 @@ faq:
   - question: "How do I know if my current basement window is close enough to pass?"
     answer: "Measure the clear opening width and height with the window fully open, not the frame size, and measure the sill height from the finished floor. If you're under 5.7 square feet of net clear opening, under 20 inches wide, under 24 inches tall, or over 44 inches off the floor, it won't pass. Our egress window size guide for Nebraska homes walks through how to measure it yourself."
   - question: "Will fixing a non-compliant bedroom actually increase my home's value?"
-    answer: "In most cases, yes, because appraisers count legal bedrooms directly in their valuation model and buyers search by bedroom count. A $5,500-$9,500 cut-in that legally adds a bedroom to a Lincoln listing often returns more than that in appraised value, especially compared to losing a bedroom count during a sale like Denise did in Waverly."
+    answer: "In most cases, yes, because appraisers count legal bedrooms directly in their valuation model and buyers search by bedroom count. A $5,500-$9,500 cut-in that legally adds a bedroom to a Lincoln listing often returns more than that in appraised value, especially compared to losing a bedroom count during a sale."
 ---
 A Lincoln appraiser can knock a bedroom off your listing with one measuring tape and thirty seconds in your basement. No egress window, no legal bedroom, no matter how nice the carpet is or how many people have slept there.
 
@@ -58,7 +58,7 @@ You can see the exact dimensions the county checks on the [Lincoln-Lancaster Cou
 
 ## Ceiling Height, Room Size, and the Other Boxes a Bedroom Has to Check
 
-Egress gets all the attention, but it's not the only thing that turns a room into a legal bedroom. We still see Lincoln basements that pass on the window and fail on everything else.
+Egress gets all the attention, but it's not the only thing that turns a room into a legal bedroom. Plenty of Lincoln basements pass on the window and fail on everything else.
 
 Ceiling height matters because the code wants at least 7 feet of clearance over the required floor area of a habitable room, though most versions of the code allow local dips down to 6 foot 4 inches under beams, ducts, or soffits as long as they don't cover the whole room. A basement with ductwork run low across the middle, common in older Lincoln and Waverly homes built before central air was standard, can lose its bedroom status over six inches of clearance.
 
@@ -70,9 +70,9 @@ And the room needs a smoke alarm, wired or interconnected in most new work, plus
 
 This is where the code stops being an abstract rulebook and starts costing or saving you real money.
 
-Denise, a homeowner in Waverly, listed her house last spring with the basement's third bedroom included in the square footage and the asking price. The buyer's inspector found a 30-inch-wide window with a 30-inch sill height, non-compliant on both width and height, and flagged it in the report. Her agent had to pull the bedroom count from the listing mid-contract, and the buyer's lender recalculated the appraisal without it. Denise ended up negotiating $4,800 off the sale price to cover a proper egress retrofit instead of paying full price for the fix herself before closing.
+Say a Waverly homeowner lists a house with the basement's third bedroom included in the square footage and the asking price. The buyer's inspector finds a basement window that falls short of the egress size requirements and flags it in the report. The agent has to pull the bedroom count from the listing mid-contract, and the buyer's lender recalculates the appraisal without it. The seller may end up negotiating the sale price down to cover a proper egress retrofit instead of paying for the fix before closing.
 
-That's the pattern we see over and over. Appraisers use bedroom count as one of the biggest levers in comparable-sales value, and they won't count a room without a compliant escape window. A "4-bedroom" house that's really a legal 3-bedroom can lose tens of thousands in appraised value, not just the cost of the window.
+That's a common pattern. Appraisers use bedroom count as one of the biggest levers in comparable-sales value, and they won't count a room without a compliant escape window. A "4-bedroom" house that's really a legal 3-bedroom can lose tens of thousands in appraised value, not just the cost of the window.
 
 If you're getting ready to list, it's worth a quick professional check before a buyer's inspector finds the problem for you. Related reading: [what happens when you try to sell a house with a non-compliant basement bedroom](/blog/selling-house-non-compliant-basement-bedroom/) and our breakdown of the [Lincoln-Lancaster County egress permit process](/blog/lincoln-lancaster-county-egress-permit/).
 
@@ -90,7 +90,7 @@ Costs vary a lot depending on whether you're replacing an undersized window in a
 | Lincoln-Lancaster County building permit | $75 - $200 | Any egress cut-in or window well install |
 | Window well cover or ladder | $150 - $600 | Safety and code compliance for existing wells |
 
-Marcus and his wife in Hickman finished their basement themselves over a winter, framing a bedroom for their teenage son around an old 24-inch hopper window. When they applied for their final permit sign-off, the county wouldn't approve the sleeping room because the sill height sat at 48 inches, four inches over the limit, and the net clear opening came up short. They ended up paying $6,200 for a full cut-in with a new well and ladder, on top of the framing work they'd already done. Getting the egress right before finishing the room would have saved them from redoing drywall around the new opening.
+Say you finish your Hickman basement yourself over a winter, framing a bedroom for a teenage son around an old 24-inch hopper window. When you apply for the final permit sign-off, the county won't approve the sleeping room because the sill height sits at 48 inches, four inches over the limit, and the net clear opening comes up short. The fix is a full cut-in with a new well and ladder, typically $3,500-$7,000, on top of the framing work already done. Getting the egress right before finishing the room would save redoing drywall around the new opening.
 
 See our full [egress window cost](/egress-window-cost/) guide for a deeper breakdown by home type and foundation, and check out [egress window size requirements for Nebraska homes](/blog/egress-window-size-requirements-nebraska/) if you're not sure your current window is close.
 
@@ -100,7 +100,7 @@ Every egress cut-in or window well install in Lincoln and Lancaster County needs
 
 This is also where we tell homeowners to stop doing it themselves. Cutting through a poured concrete foundation wall requires knowing where the rebar and load-bearing points are, and getting it wrong can crack the foundation or compromise the wall. Any work near underground electrical or gas lines around the window well area needs a locate call and, often, a licensed hand. DIY is fine for painting trim or adding a window well cover. It's not the place to save money on structural cutting or anything involving utilities.
 
-In Crete, a landlord named Roger was renting out a three-bedroom house where the basement bedroom's window well had partially collapsed, burying the escape route in dirt. He tried to fix it himself with retaining wall blocks from a home store, and it failed inspection twice before he called a licensed crew to install a proper well to code, roughly $1,100 with the new cover. He'd been renting the unit as a "3-bedroom" for two years without a legal third bedroom, which is a liability most landlords don't want to think about until a tenant asks.
+Picture a Crete landlord renting out a three-bedroom house where the basement bedroom's window well has partially collapsed, burying the escape route in dirt. He tries to fix it himself with retaining wall blocks from a home store, it fails inspection twice, and he finally calls a licensed crew to install a proper well to code, which typically runs $600-$1,500. If he's been renting the unit as a "3-bedroom" for two years without a legal third bedroom, that's a liability most landlords don't want to think about until a tenant asks.
 
 Ready to find out where your room stands? [Request your free written estimate](/#contact) or call [(402) 261-0485](tel:+14022610485) and we'll walk you through exactly what your home needs, no pressure, no guesswork.
 
@@ -120,4 +120,4 @@ Measure the clear opening width and height with the window fully open, not the f
 
 ### Will fixing a non-compliant bedroom actually increase my home's value?
 
-In most cases, yes, because appraisers count legal bedrooms directly in their valuation model and buyers search by bedroom count. A $5,500-$9,500 cut-in that legally adds a bedroom to a Lincoln listing often returns more than that in appraised value, especially compared to losing a bedroom count during a sale like Denise did in Waverly.
+In most cases, yes, because appraisers count legal bedrooms directly in their valuation model and buyers search by bedroom count. A $5,500-$9,500 cut-in that legally adds a bedroom to a Lincoln listing often returns more than that in appraised value, especially compared to losing a bedroom count during a sale.

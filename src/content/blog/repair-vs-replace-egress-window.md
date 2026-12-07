@@ -21,7 +21,7 @@ faq:
 ---
 Your basement window won't stay open, the well is full of water again, and a home inspector just circled it in red. Do you patch it or tear it out? The honest answer to repair or replace egress window questions almost always comes down to three things: what's actually broken, whether the opening meets code, and how long you plan to own the house. Get those three answers and the rest is math.
 
-This guide walks through the signs that point to a simple repair, the signs that mean it's time for a full replacement, and what both actually cost around Lincoln and the surrounding towns. We'll also look at three real situations from Southeast Nebraska homeowners so you can see how this plays out in practice.
+This guide walks through the signs that point to a simple repair, the signs that mean it's time for a full replacement, and what both actually cost around Lincoln and the surrounding towns. We'll also look at three typical situations in Southeast Nebraska homes so you can see how this plays out in practice.
 
 Most homeowners only think about their egress window when something forces the issue: a stuck sash during a storm, a flooded well after spring rain, or a home inspection report that lands the day before closing. That timing pressure is exactly why it helps to know the difference between a quick fix and a real replacement before you're standing in front of a contractor with a deadline.
 
@@ -69,17 +69,17 @@ Here's what homeowners in Lincoln, Waverly, Hickman, Seward, Crete, Beatrice, an
 
 If your project needs a permit, budget for it up front rather than finding out mid-job. Our [egress window cost guide](/egress-window-cost/) breaks down what drives the price up or down on each type of job, and it's a good second read before you call around for quotes.
 
-## Three Southeast Nebraska Homeowners Who Faced This Choice
+## Three Southeast Nebraska Scenarios That Face This Choice
 
-Numbers on a page only tell half the story. Here's how the repair-or-replace decision actually played out for three real situations in our service area.
+Numbers on a page only tell half the story. Here's how the repair-or-replace decision typically plays out in three common situations.
 
-**Dana in Waverly** noticed water sitting in her window well every time it rained hard. The steel well had rusted through at the base and the drain gravel had turned to mud. The window itself, a casement unit installed about a decade earlier, still opened smoothly and sealed tight. There was no reason to touch it. She had the well replaced for $950, and the flooding stopped for good.
+**A well-only fix in Waverly.** Say water sits in the window well every time it rains hard. The steel well has rusted through at the base and the drain gravel has turned to mud. The window itself, a casement unit installed about a decade earlier, still opens smoothly and seals tight. There's no reason to touch it. Replacing just the well typically runs $600-$1,500, and the flooding stops for good.
 
-**Mark in Hickman** was buying a house with a basement bedroom listed as a third bedroom. During the inspection, the buyer's agent found the "egress window" was actually a small steel casement that didn't meet the size requirement and had rusted stiff at the hinge. It wasn't legal, and it wasn't safe. Rather than walk away from the deal, Mark negotiated a credit and had it replaced in the existing opening for $2,150, plus $600 for a new cover and a $125 city permit, before closing.
+**A pre-sale replacement in Hickman.** Say a buyer is purchasing a house with a basement bedroom listed as a third bedroom. During the inspection, the buyer's agent finds the "egress window" is actually a small steel casement that doesn't meet the size requirement and has rusted stiff at the hinge. It isn't legal, and it isn't safe. Rather than walk away from the deal, the buyer negotiates a credit and has it replaced in the existing opening, typically $1,200-$3,000, plus a new cover or ladder at $150-$600 and a permit at $75-$200, before closing.
 
-**Renae in Beatrice** had a different problem. Her window well wall had started bowing inward, with a crack running most of its height. The window frame behind it had warped enough that it wouldn't latch. This wasn't a repair job. The well was structurally failing and needed to come out along with the window. The full cut-in replacement, including a new well, drainage gravel, and interior trim work, came to $6,800.
+**A full replacement in Beatrice.** This one is a different problem. The window well wall has started bowing inward, with a crack running most of its height, and the window frame behind it has warped enough that it won't latch. This isn't a repair job. The well is structurally failing and needs to come out along with the window. A full cut-in replacement, including a new well, drainage gravel, and interior trim work, commonly runs $5,500-$9,500.
 
-Three homeowners, three very different bills, because the actual condition of the well and the window drove the decision every time.
+Three scenarios, three very different bills, because the actual condition of the well and the window drove the decision every time.
 
 ## Code Compliance, Home Sales, and Why "Good Enough" Can Backfire
 
@@ -87,7 +87,7 @@ A basement bedroom without a compliant egress window isn't legally a bedroom. Th
 
 The City of Lincoln publishes the exact size and well specifications inspectors check against, and it's worth a look before you assume your existing window passes. You can see the diagram on the [City of Lincoln's typical egress window and well detail page](https://www.lincoln.ne.gov/City/Departments/PDS/Building-Safety/Residential-Charts-and-Diagrams/Typical-Egress-Window-and-Well-Detail). For the underlying code language on opening size, sill height, and window well dimensions, Boulder County's building department has a clear public summary of the [emergency escape and rescue opening requirements](https://bouldercounty.gov/property-and-land/land-use/building/building-publications/b10-emergency-escape-and-rescue-openings/) that mirrors what Nebraska enforces.
 
-If you're already planning to sell, it's worth reading our guide on [what happens when you're selling a house with a non-compliant basement bedroom](/blog/selling-house-non-compliant-basement-bedroom/) before you list. A $2,000 replacement now is a lot cheaper than a renegotiated price or a delayed closing later.
+If you're already planning to sell, it's worth reading our guide on [what happens when you're selling a house with a non-compliant basement bedroom](/blog/selling-house-non-compliant-basement-bedroom/) before you list. A $1,200-$3,000 replacement now is a lot cheaper than a renegotiated price or a delayed closing later.
 
 None of this is a reason to panic. A window that's a little drafty or a well that needs cleaning out isn't a code problem, it's routine maintenance. But if the opening itself is undersized, the frame won't hold, or a well wall is failing structurally, that's not something to leave for the next owner to deal with.
 

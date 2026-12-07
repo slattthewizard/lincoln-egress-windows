@@ -23,7 +23,7 @@ Your basement bedroom window just cracked, or you're about to cut a new opening 
 
 Here's the short version: most egress windows in Lincoln use tempered glass because it's the standard safety glazing that meets code and it's the cheaper of the two. Laminated glass is an upgrade some homeowners choose for extra storm or security protection, and it costs more. Both satisfy the "tempered glass egress window" requirement in a general sense, since both count as safety glazing, but they behave very differently once something hits them.
 
-We install and replace egress windows all over Lancaster, Seward, Saline, and Gage counties, and this question comes up on almost every basement bedroom job. Below is what the difference actually means for your window, your budget, and your home sale.
+Egress windows get installed and replaced all over Lancaster, Seward, Saline, and Gage counties, and this question comes up on most basement bedroom projects. Below is what the difference actually means for your window, your budget, and your home sale.
 
 ## What's the Difference Between Tempered and Laminated Glass?
 
@@ -60,7 +60,7 @@ Tempered glass is the default for a reason. It's widely stocked, it's less expen
 - No extra resistance to forced entry or high wind debris
 - Can spontaneously break years later from a manufacturing flaw called nickel sulfide inclusion, though this is rare
 
-Take the Nissen family out in Waverly. Their 1980s home had a single-pane basement window with a fixed frame, no tempering, no egress compliance at all. We cut in a new opening, installed a vinyl casement egress window with tempered glass, and built a correctly sloped window well with drainage. Total project cost landed at $6,400, right in the middle of what a typical Lincoln-area cut-in install runs once you add the well and interior finishing.
+Take a 1980s home in Waverly with a single-pane basement window in a fixed frame, no tempering, no egress compliance at all. The fix is a new opening, a vinyl casement egress window with tempered glass, and a correctly sloped window well with drainage. A project like that lands in the typical Lincoln-area range of $5,500-$9,500 once you add the well and interior finishing.
 
 For a straightforward basement bedroom that just needs to meet code, tempered glass gets the job done without inflating the budget. We break down the full range of what these jobs cost in our [egress window cost breakdown](/blog/egress-window-cost-breakdown/).
 
@@ -70,7 +70,7 @@ Laminated glass costs more, usually adding a few hundred dollars per window over
 
 Because laminated glass holds together after impact, it's a common choice for homeowners building or upgrading a basement space into a storm shelter or safe room. It also resists forced entry better than tempered glass, since an intruder has to cut or tear through the plastic interlayer even after cracking the outer pane, not just knock a hole through.
 
-Denise Ortiz in Seward went this route when she finished her basement and wanted the new bedroom to double as a safe space during storm season. She upgraded from standard tempered glazing to laminated glass on her egress window, which added about $380 to her project total, bringing her full install to just under $5,900. She told us it was the cheapest upgrade on the whole job for the peace of mind it bought her family.
+Say you're finishing a basement in Seward and want the new bedroom to double as a safe space during storm season. Upgrading from standard tempered glazing to laminated glass on the egress window adds roughly $250-$500 to the project total, which many homeowners find is the cheapest upgrade on the whole job for the peace of mind it buys.
 
 Laminated glass is worth asking about if you're near a busy street where flying debris is a concern, if you've had break-in attempts in the neighborhood, or if severe weather protection matters to you. It's not required by code, so it's entirely a personal call. If you want a quote comparing both glass types side by side for your home, call [(402) 261-0485](tel:+14022610485) and we'll price it both ways.
 
@@ -92,7 +92,7 @@ For reference, a full new cut-in install with either glass type generally runs $
 
 This is where the glass question gets expensive if you ignore it. Home inspectors and city permit inspectors both check for safety glazing near grade, and a lot of older Lincoln homes still have plain annealed glass in basement window openings that were never upgraded when the house was built or remodeled.
 
-Marcus Whitfield in Hickman found this out mid-sale. His home inspector flagged the basement bedroom window as non-compliant, both for missing egress dimensions and for glass that wasn't tempered or laminated. The buyer's agent wanted it resolved before closing. We came out, confirmed the opening itself was close to code but the glass wasn't, and swapped in a properly sized tempered glass egress window unit for $2,100, finishing the job four days before closing.
+Picture a Hickman seller who finds this out mid-sale. The home inspector flags the basement bedroom window as non-compliant, both for missing egress dimensions and for glass that isn't tempered or laminated, and the buyer's agent wants it resolved before closing. If the opening itself is close to code but the glass isn't, the fix is swapping in a properly sized tempered glass egress window unit, typically $1,200-$3,000 in an existing opening, finished ahead of closing.
 
 That kind of last-minute scramble is common. We cover the warning signs buyers and sellers should watch for in our post on [home inspection egress window red flags](/blog/home-inspection-egress-window-red-flags/), and if you're weighing whether to fix an aging window versus start over, that's a repair-versus-replace decision worth getting a professional opinion on before you list.
 

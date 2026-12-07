@@ -70,11 +70,11 @@ Most basement finishing projects in Lincoln that need a new cut-in land in that 
 
 ## Three Lincoln-Area Basements, Three Different Starting Points
 
-**Waverly:** Dana and her husband bought an older rambler outside Waverly with a partially finished basement from the 1990s. The previous owner had framed a bedroom around a small awning window that measured barely 16 inches wide. Their contractor caught it before drywall went up. The cut-in, well, and new casement window ran $6,200, and it delayed the framing schedule by about two weeks while the concrete cure time worked itself out. Dana says the delay stung, but re-cutting a finished wall later would have cost far more.
+**Waverly:** A common case: a homeowner buys an older rambler outside Waverly with a partially finished basement from the 1990s. The previous owner framed a bedroom around a small awning window that measures barely 16 inches wide. If the contractor catches it before drywall goes up, the cut-in, well, and new casement window typically run $3,500 to $7,000, and the job can delay the framing schedule by about two weeks while the concrete cure time works itself out. The delay stings, but re-cutting a finished wall later would cost far more.
 
-**Hickman:** The Hendersons in Hickman were finishing a basement for a home office and a guest bedroom for aging parents. Their existing window was already 30 by 24 inches, close to code but with a sill height that was two inches too high. A local team lowered the sill and swapped in a compliant slider for $2,400, well under a full cut-in, because the rough opening didn't need to change.
+**Hickman:** Say you're finishing a basement in Hickman for a home office and a guest bedroom for aging parents. The existing window is already 30 by 24 inches, close to code but with a sill height two inches too high. Lowering the sill and swapping in a compliant slider is typically a $1,200 to $3,000 job, well under a full cut-in, because the rough opening doesn't need to change.
 
-**Crete:** Marcus in Crete was finishing his basement specifically to add a legal bedroom for his teenage son. He'd priced a DIY well kit online for a fraction of the cost, but the foundation cut required a masonry saw he didn't own and a drainage tie-in he hadn't planned for. He ended up hiring it out after his first attempt cracked the block wall slightly outside the planned opening. The professional fix, including patching that crack, ran him closer to $7,400, more than a clean install would have cost from the start.
+**Crete:** Say you're finishing a basement in Crete specifically to add a legal bedroom for a teenager. You price a DIY well kit online for a fraction of the cost, but the foundation cut requires a masonry saw you don't own and a drainage tie-in you hadn't planned for. A first attempt can crack the block wall outside the planned opening, and then you're hiring it out anyway. The professional fix, including patching that crack, can end up costing more than a clean install would have from the start.
 
 If your project sounds like any of these, get a walk-through before you commit to a framing date. Call [(402) 261-0485](tel:+14022610485) and we'll tell you honestly whether your existing window can be salvaged or needs a full cut-in.
 
@@ -88,22 +88,22 @@ Sequencing matters more than most homeowners expect. Here's the order that avoid
 4. **Let the concrete cure and inspect the well** before framing starts around the new opening.
 5. **Frame, insulate, and finish** once the window and well pass inspection.
 
-Skipping straight to framing before egress is confirmed is the single most common mistake we see in Lincoln basement finishing projects. Read more on how the process actually unfolds in our [egress window cut-in process](/blog/egress-window-cut-in-process/) guide, and check current local rules in our [Lincoln-Lancaster County egress permit](/blog/lincoln-lancaster-county-egress-permit/) breakdown.
+Skipping straight to framing before egress is confirmed is one of the most common mistakes in Lincoln basement finishing projects. Read more on how the process actually unfolds in our [egress window cut-in process](/blog/egress-window-cut-in-process/) guide, and check current local rules in our [Lincoln-Lancaster County egress permit](/blog/lincoln-lancaster-county-egress-permit/) breakdown.
 
 ## DIY, General Contractor, or Egress Specialist?
 
 Basement finishing brings in a lot of trades: framers, electricians, drywall crews, flooring installers. It's tempting to let your general contractor sub out the egress window to whoever's cheapest. A few things to keep in mind before you do:
 
-- **Cutting the foundation is structural work.** A poorly placed cut can compromise a load-bearing wall section or crack the block beyond the planned opening, like what happened to Marcus in Crete.
+- **Cutting the foundation is structural work.** A poorly placed cut can compromise a load-bearing wall section or crack the block beyond the planned opening, like the cracked block wall in the Crete scenario above.
 - **Drainage matters as much as the window itself.** A well without proper drainage floods, and a flooded well next to a brand-new finished bedroom is a bad combination.
 - **Electrical work near a window well** should always go to a licensed electrician, especially if you're adding well lighting.
 - **DIY well kits can work for simple swaps** on openings that already meet code, but a full cut-in is not a weekend project. If you're not confident cutting concrete block or reinforced foundation, stop and call a professional.
 
-If you're weighing whether to try this yourself, think back to Marcus in Crete. A cracked block wall from a misjudged cut cost him more than the entire professional install would have. For most Lincoln basement finishing jobs, we recommend having a dedicated egress contractor handle the window and well as its own contract, coordinated with your general contractor's schedule. Our [egress window installation](/egress-window-installation-lincoln/) team works this way with finishing contractors across Lincoln, Waverly, Hickman, Seward, Crete, Beatrice, and Ashland regularly.
+If you're weighing whether to try this yourself, think back to the Crete scenario. A cracked block wall from a misjudged cut can cost more than the entire professional install would have. For most Lincoln basement finishing jobs, we recommend having a dedicated egress contractor handle the window and well as its own contract, coordinated with your general contractor's schedule. Our [egress window installation](/egress-window-installation-lincoln/) team works this way with finishing contractors across Lincoln, Waverly, Hickman, Seward, Crete, Beatrice, and Ashland regularly.
 
 ## Planning an ADU or Rental Unit Instead of Just a Bedroom?
 
-If your basement finishing plan is really an accessory dwelling unit or a separate rental space, egress requirements get stricter, not looser. You'll likely need egress for every sleeping room plus a compliant secondary exit path. It's worth reading our dedicated [ADU basement conversion egress](/blog/adu-basement-conversion-egress-lincoln/) guide before you finalize floor plans, since retrofitting egress into an ADU layout after the fact is one of the more expensive mistakes we see.
+If your basement finishing plan is really an accessory dwelling unit or a separate rental space, egress requirements get stricter, not looser. You'll likely need egress for every sleeping room plus a compliant secondary exit path. It's worth reading our dedicated [ADU basement conversion egress](/blog/adu-basement-conversion-egress-lincoln/) guide before you finalize floor plans, since retrofitting egress into an ADU layout after the fact is one of the more expensive mistakes you can make.
 
 ## Get Your Egress Confirmed Before You Frame
 

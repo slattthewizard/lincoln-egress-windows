@@ -61,13 +61,13 @@ Fresh weatherstripping and a tube of exterior-grade silicone caulk cost under $3
 
 If you're dealing with condensation between the panes or fogging that won't wipe away, that's a sign of a failed seal inside the glass unit itself, not something caulk will fix. That points to a seal failure that needs glass replacement rather than more weatherstripping.
 
-## Window Well Covers, Drainage, and a Waverly Case Study
+## Window Well Covers, Drainage, and a Waverly Example
 
-Dale Kowalski in Waverly called us in late October last year after noticing his window well was holding a couple inches of water every time it rained. He figured it would freeze solid by December and didn't want to find out what that did to his window frame.
+Say a Waverly homeowner notices in late October that the window well is holding a couple inches of water every time it rains. It's going to freeze solid by December, and nobody wants to find out what that does to the window frame.
 
-When our tech got out there, the drain gravel had silted in over the years and the cover had a hairline crack running along one edge, letting water sneak under instead of running off. We replaced the cover for $310 and cleared and re-graveled the drain for another $240, a $550 fix that took less than half a day.
+A look at the well usually turns up the same two culprits: drain gravel that has silted in over the years, and a cover with a hairline crack along one edge, letting water sneak under instead of running off. Replacing the cover ($150-$600 as an add-on) and clearing and re-graveling the drain is often less than half a day of work.
 
-Dale's basement bedroom stayed above 60 degrees all winter without any extra help from the furnace, and he didn't have a single frozen puddle in the well through a stretch of single-digit nights in January. Compare that to the alternative: a cracked well wall from ice expansion runs $600 to $1,500 to replace, plus the cost of drying out the wall cavity if water got behind it.
+With that done, the basement bedroom is much less likely to see a frozen puddle in the well through a stretch of single-digit nights in January. Compare that to the alternative: a cracked well wall from ice expansion runs $600 to $1,500 to replace, plus the cost of drying out the wall cavity if water got behind it.
 
 Regular drainage upkeep is the cheapest insurance you can buy for an egress window. We break down a full seasonal routine, gravel, grading, and all, in our [window well drainage maintenance checklist](/blog/window-well-drainage-maintenance-checklist/).
 
@@ -77,11 +77,11 @@ Need someone to look at a well before the ground freezes? Our team handles well 
 
 Egress windows aren't just a comfort issue in winter, they're a legal and financial one if the basement is used as a bedroom. A window that's iced shut or blocked by a collapsed well cover isn't just cold, it fails code as a fire exit.
 
-Priya Shah manages three rental properties in Beatrice and had a tenant call in January because the egress window in a basement bedroom wouldn't budge, frozen shut against a warped frame. She'd skipped fall maintenance that year to save money. The emergency call to free the window and reseal the frame ran $385, more than double what a routine fall check would have cost, and she had a week where that bedroom legally couldn't be rented as sleeping space.
+Picture a landlord with three rental properties in Beatrice who gets a tenant call in January because the egress window in a basement bedroom won't budge, frozen shut against a warped frame. Fall maintenance got skipped that year to save money. An emergency call to free the window and reseal the frame costs more than a routine fall check would have, and for a week that bedroom legally can't be rented as sleeping space.
 
 If you're a landlord, egress window winterization tips are really tenant safety and liability tips. A window that won't open in an emergency is a code violation and a liability, full stop.
 
-The same logic applies if you're planning to sell. A basement bedroom without a fully functional egress window isn't legal to list as a bedroom, and a frozen or damaged one is exactly the kind of thing a home inspector flags in a pre-listing walkthrough. In Barb Nowak's case in Crete, she found this out the hard way when a January inspection ahead of a spring listing turned up a rusted-through window well wall. She had it replaced for $1,150 before listing, well below what a buyer's inspector finding it later would have cost her in negotiated repairs or a lower offer.
+The same logic applies if you're planning to sell. A basement bedroom without a fully functional egress window isn't legal to list as a bedroom, and a frozen or damaged one is exactly the kind of thing a home inspector flags in a pre-listing walkthrough. Say a Crete homeowner finds this out the hard way when a January inspection ahead of a spring listing turns up a rusted-through window well wall. Replacing the well before listing, typically $600-$1,500, costs well below what a buyer's inspector finding it later would cost in negotiated repairs or a lower offer.
 
 If you're weighing whether a patched-up window is good enough before a sale, our post on [selling a house with a non-compliant basement bedroom](/blog/selling-house-non-compliant-basement-bedroom/) goes deeper into the sale-specific risks.
 

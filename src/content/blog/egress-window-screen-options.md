@@ -21,7 +21,7 @@ faq:
 ---
 Picture this: smoke is filling the hallway, your kid is half asleep in the basement bedroom, and the screen on that egress window is bolted, painted shut, or tangled in a frame that takes three tries to release. That two-second delay is exactly what egress code is designed to prevent, and it's why picking the right egress window screen options matters as much as picking the window itself.
 
-Most homeowners never think about the screen until it's stuck, torn, or missing after an inspection. A screen that's easy to open, keeps bugs and debris out, and doesn't interfere with the window's swing or slide is a small detail with a big safety payoff. Here in Lincoln and the surrounding towns, we see the same three or four screen mistakes on almost every basement bedroom we inspect.
+Most homeowners never think about the screen until it's stuck, torn, or missing after an inspection. A screen that's easy to open, keeps bugs and debris out, and doesn't interfere with the window's swing or slide is a small detail with a big safety payoff. Here in Lincoln and the surrounding towns, the same three or four screen mistakes turn up on basement bedroom after basement bedroom.
 
 This guide walks through the egress window screen options that actually work for a legal exit, what they cost, and when a quick screen swap is a DIY job versus a call to a professional.
 
@@ -37,7 +37,7 @@ If your basement bedroom relies on an egress window, [call us at (402) 261-0485]
 
 ## The Egress Window Screen Options Lincoln Homeowners Actually Use
 
-There are really four egress window screen options we install or repair regularly around Lancaster, Seward, Saline, and Gage counties.
+There are really four egress window screen options you'll commonly see around Lancaster, Seward, Saline, and Gage counties.
 
 **Fold-out or hinged mesh screens** attach to the interior or exterior frame and swing open with the sash. They're the simplest fix for casement and awning-style egress windows because the screen moves with the window instead of blocking it.
 
@@ -58,7 +58,7 @@ Every one of these has to pass the same test: can someone inside the room open t
 | Security/impact screen | $250 - $450 | Homes near fields, pets, or hail-prone areas | Heavier frames need real hinges, not clips |
 | Retractable roll screen | $300 - $500 | Shallow window wells with tight clearance | Housing can corrode if the well floods |
 
-These numbers cover the screen and labor on an existing egress window. If you're also replacing the window well cover or ladder at the same time, budget another $150 to $600 depending on material, which lines up with what we quote for most window well covers and ladders in the Lincoln area.
+These numbers cover the screen and labor on an existing egress window. If you're also replacing the window well cover or ladder at the same time, budget another $150 to $600 depending on material, which lines up with typical window well cover and ladder pricing in the Lincoln area.
 
 ## Window Well Screens vs. Egress Window Screens: You Might Need Both
 
@@ -66,7 +66,7 @@ Here's where people get confused. A window well screen or cover sits over the to
 
 You can have one without the other, but most basement bedrooms in Southeast Nebraska end up needing both. The well cover keeps the well from turning into a swamp every spring, and the window screen keeps mosquitoes out on the nights you actually crack the window for air.
 
-Denise in Waverly learned this the hard way last September. She'd replaced her egress window screen after it tore, but skipped the well cover because she thought it was optional. After a heavy rain, leaves and grit clogged the well drain and backed water up against the window frame, which then made the new screen swell and stick in its track. She ended up paying $210 for a replacement screen plus $480 for a window well cover that should have gone in the first time.
+Here's how it goes wrong. Say a Waverly homeowner replaces a torn egress window screen but skips the well cover because it seems optional. After a heavy rain, leaves and grit clog the well drain and back water up against the window frame, which then makes the new screen swell and stick in its track. Now they're paying for a window well cover ($150-$600 as an add-on) that should have gone in the first time.
 
 If your window well doesn't have a cover yet, our [window well installation](/window-well-installation-lincoln/) page walks through the material options and what a proper cover costs in Lincoln.
 
@@ -83,7 +83,7 @@ If you're already looking at a full window replacement, screens are usually bund
 
 Not sure which screen fits your window? [Get a free written estimate](/#contact) and we'll spell out the exact cost before any work starts.
 
-Ray, a landlord in Beatrice with two rental basements, called us in April after a county inspector flagged both units for screens that couldn't be opened without tools. He'd installed a big-box screen kit himself two years earlier to save money. Replacing both with code-appropriate fold-out screens cost him $340 total, far less than the fine he'd have paid if he'd missed the reinspection deadline.
+Consider a Beatrice landlord with two rental basements whose units get flagged by an inspector for screens that can't be opened without tools, after a DIY big-box screen kit went in a couple of years earlier to save money. Replacing both with code-appropriate fold-out screens is a small cost next to missing the reinspection deadline.
 
 If you manage a rental property, it's worth reading our [rental property egress window inspection](/blog/rental-property-egress-window-inspection/) guide before your next tenant turnover or county walkthrough.
 
@@ -100,7 +100,7 @@ Where it stops being a DIY job:
 
 Any of those point to a bigger issue than the screen itself, and cutting corners on a basement exit isn't worth the risk to your family or your resale value. A basement bedroom without a working, code-compliant egress opening isn't legal to advertise as a bedroom, and that shows up fast in a home inspection.
 
-Marcus and his wife in Crete found this out when they tried to fix a jammed sliding screen themselves and discovered the track was bent because the window well had shifted from years of freeze-thaw cycles. What looked like a $150 screen fix turned into a $1,450 well and frame repair. They said they wished they'd called for an inspection the first time the screen started sticking instead of forcing it for two winters.
+Say a Crete couple tries to fix a jammed sliding screen themselves and discovers the track is bent because the window well has shifted from years of freeze-thaw cycles. What looked like a simple screen fix turns into a well and frame repair, and a window well replacement alone typically runs $600-$1,500. They'd have been better off calling for an inspection the first time the screen started sticking instead of forcing it for two winters.
 
 If a screen on your egress window feels stuck, warped, or hard to release, [reach out through our contact page](/#contact) or [call (402) 261-0485](tel:+14022610485) and we'll take a look before a small problem becomes a foundation-level one.
 

@@ -63,17 +63,17 @@ Here's where the numbers matter, because egress work is usually the single bigge
 
 Most basement ADU conversions need at least one new or enlarged egress opening, sometimes two if the unit has more than one bedroom. If your foundation is older block construction, add time and cost for cutting compared to newer poured concrete. We break down every factor that moves these numbers in [basement bedroom egress cost](/blog/basement-bedroom-egress-cost/), and the same cost logic applies whether the bedroom sits in an ADU or a standard finished basement.
 
-## Real Basement ADU Projects Around Lincoln
+## Basement ADU Scenarios Around Lincoln
 
-Numbers on a spreadsheet don't tell the whole story, so here's what a few actual projects around our service area looked like.
+Numbers on a spreadsheet don't tell the whole story, so here are three common starting points around our service area.
 
-In **Lincoln's Near South neighborhood**, a homeowner named Renata was converting her basement into a rental unit for extra income after her kids moved out. The existing basement window was original to the 1960s house, too small and too high off the floor to meet code. We cut a new opening in the poured concrete wall, installed a vinyl casement egress window, and added a window well with a locking cover for security. Total cost came to $6,900, permit included.
+In **Lincoln's Near South neighborhood**, picture a homeowner converting a basement into a rental unit for extra income after the kids move out. The existing basement window is original to a 1960s house, too small and too high off the floor to meet code. The fix is a new opening cut in the poured concrete wall, a vinyl casement egress window, and a window well with a locking cover for security. A new cut-in like this typically runs $3,500 to $7,000, with the permit ($75 to $200) on top.
 
-In **Hickman**, a couple building a basement ADU for an aging parent already had a decent-size basement window near where the new bedroom would go. We swapped it for a code-compliant slider in the existing opening and added a shallow window well extension. Because there was no new cutting involved, the job came in at $2,700.
+In **Hickman**, picture a couple building a basement ADU for an aging parent who already have a decent-size basement window near where the new bedroom will go. Swapping it for a code-compliant slider in the existing opening and adding a shallow window well extension means no new cutting, so the job usually falls in the $1,200 to $3,000 range for an existing opening.
 
-In **Seward**, a landlord finishing out a basement unit in a rental property had an older block foundation with no usable window in the planned bedroom location. That meant a full cut-in through thicker block, plus a deeper well due to the home's grade. With the window, well, drainage rock, and permit, the total landed at $7,400.
+In **Seward**, picture a landlord finishing out a basement unit in a rental property with an older block foundation and no usable window in the planned bedroom location. That means a full cut-in through thicker block, plus a deeper well due to the home's grade. With the window, well, drainage rock, and permit, a full project like this commonly lands in the $5,500 to $9,500 range.
 
-Three different starting points, three different price tags, but the same underlying rule: no code-size egress opening, no legal bedroom, no legal ADU. Not sure where your basement falls on that spectrum? [Request a free written estimate](/#contact) and we'll walk the space with you before you finalize a floor plan.
+Three different starting points, three different price ranges, but the same underlying rule: no code-size egress opening, no legal bedroom, no legal ADU. Not sure where your basement falls on that spectrum? [Request a free written estimate](/#contact) and we'll walk the space with you before you finalize a floor plan.
 
 ## The Lincoln ADU Permit and Zoning Process
 
@@ -81,7 +81,7 @@ Egress is a building code issue, but an ADU also has to clear zoning review befo
 
 The right move is a direct conversation with Lincoln Building & Safety and the Planning Department before you finalize your layout. They can confirm whether your lot qualifies for an ADU, what permits you'll need for the basement conversion itself, and whether your planned bedroom count and egress locations will pass inspection. You can find current permit and residential building information through [Building and Safety, City of Lincoln](https://www.lincoln.ne.gov/city/build/).
 
-Skipping this step is a common and expensive mistake. We've seen homeowners finish drywall and flooring before finding out their egress opening was two inches too small, which means tearing out finished work to fix it. Order of operations matters: confirm zoning eligibility, confirm egress and permit requirements, then finish the space. For background on how accessory dwelling units fit into housing policy more broadly, the U.S. Department of Energy has a useful overview of [accessory dwelling units](https://www.energy.gov/energysaver/accessory-dwelling-units) and the building considerations that come with them.
+Skipping this step is a common and expensive mistake. It's common for homeowners to finish drywall and flooring before finding out their egress opening was two inches too small, which means tearing out finished work to fix it. Order of operations matters: confirm zoning eligibility, confirm egress and permit requirements, then finish the space. For background on how accessory dwelling units fit into housing policy more broadly, the U.S. Department of Energy has a useful overview of [accessory dwelling units](https://www.energy.gov/energysaver/accessory-dwelling-units) and the building considerations that come with them.
 
 If you'd rather not navigate permit language on your own, [contact us](/#contact) and we'll walk you through what your specific basement needs before you talk to the city.
 

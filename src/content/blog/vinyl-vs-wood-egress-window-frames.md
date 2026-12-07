@@ -21,7 +21,7 @@ faq:
 ---
 A Lincoln basement stays around 55 degrees most of the year, but the window frame sitting in that foundation wall swings from 20 below to 95 above depending on the season. That swing is exactly why the vinyl vs wood egress window frames question matters more here than it does in milder states. Pick the wrong material and you could be recaulking, repainting, or replacing a frame years before you expected to.
 
-If you're planning a basement bedroom, finishing a lower level, or just [replacing a tired egress window](/egress-window-replacement-lincoln/) before it fails an inspection, the frame material is one of the first decisions you'll make. It affects the upfront price, how much maintenance you'll do every spring and fall, and how long the window seals tight against Nebraska's freeze-thaw cycles. We'll walk through both materials, show real cost numbers from Lincoln-area jobs, and help you land on the right call for your house. If you want a straight answer for your specific window before you read another word, call us at [(402) 261-0485](tel:+14022610485) or [reach out here](/#contact) and we'll give you a free written estimate.
+If you're planning a basement bedroom, finishing a lower level, or just [replacing a tired egress window](/egress-window-replacement-lincoln/) before it fails an inspection, the frame material is one of the first decisions you'll make. It affects the upfront price, how much maintenance you'll do every spring and fall, and how long the window seals tight against Nebraska's freeze-thaw cycles. We'll walk through both materials, show typical cost numbers for Lincoln-area projects, and help you land on the right call for your house. If you want a straight answer for your specific window before you read another word, call us at [(402) 261-0485](tel:+14022610485) or [reach out here](/#contact) and we'll give you a free written estimate.
 
 An egress window frame isn't just trim. It's a structural seal between your basement and the outside world, sitting below grade where it takes on soil moisture, snowmelt, and direct sun exposure all in the same week during a Nebraska spring. Lancaster County typically sees more than 100 freeze-thaw cycles a year, according to [National Weather Service climate data for the Lincoln area](https://www.weather.gov/oax/). Every one of those cycles pushes and pulls at the frame material.
 
@@ -91,15 +91,15 @@ Neither risk is a dealbreaker, but both point to the same conclusion: whichever 
 
 Want a second opinion on your existing frame before you decide what to replace it with? [Call (402) 261-0485](tel:+14022610485) and we'll take a look, no obligation.
 
-## Real Installs: How Lincoln-Area Homeowners Chose Between Vinyl and Wood
+## Example Scenarios: Choosing Between Vinyl and Wood
 
-**Beatrice.** Dave, who owns a 1978 split-level in Beatrice, was finishing his basement into two bedrooms and needed two new egress cut-ins. He went with vinyl frames because the house had aluminum siding and no historic trim to match, and the maintenance-free angle appealed to him since he travels for work. His total for both openings, including wells, came to just under $11,000.
+**Beatrice.** Say you own a 1978 split-level in Beatrice and you're finishing the basement into two bedrooms, which means two new egress cut-ins. Vinyl frames make sense when the house has aluminum siding and no historic trim to match, and the maintenance-free angle helps if you travel for work. Each new cut-in runs $3,500-$7,000, so the total for two openings adds up quickly.
 
-**Hickman.** Marcy owns a 1930s farmhouse just outside Hickman with original wood-frame windows throughout the main floor. When her basement egress window needed replacing after a well flood rotted the sill, she chose wood again specifically to keep the look consistent with the rest of the house. The wood-frame replacement in the existing opening ran about $2,400, roughly $500 more than a vinyl equivalent would have cost.
+**Hickman.** Say you own a 1930s farmhouse just outside Hickman with original wood-frame windows throughout the main floor. When the basement egress window needs replacing after a well flood rots the sill, choosing wood again keeps the look consistent with the rest of the house. A wood-frame replacement in the existing opening typically runs $1,600-$3,000, roughly $300-$600 more than a vinyl equivalent.
 
-**Ashland.** Tom and Priya bought an older home near downtown Ashland with a non-compliant basement bedroom they wanted to legalize before renting it out. Budget was the deciding factor, so they went with a standard vinyl frame for the new cut-in, plus a $900 window well and a $180 city permit. Total project cost landed at $6,100, well within the typical Lincoln-area range for that scope of work.
+**Ashland.** Say you buy an older home near downtown Ashland with a non-compliant basement bedroom you want to legalize before renting it out. Budget is the deciding factor, so you go with a standard vinyl frame for the new cut-in, plus a window well and a city permit ($75-$200). A vinyl cut-in typically runs $3,500-$6,200, which keeps the project within the usual Lincoln-area range for that scope of work.
 
-In all three cases, the homeowners were happy with their choice a year later, which tells you the "right" material really does depend on the house and the budget, not a universal rule.
+In all three scenarios, the choice comes down to the house and the budget, which tells you the "right" material really does depend on those, not a universal rule.
 
 ## Which Frame Material Should You Choose (and When to Call a Pro)
 

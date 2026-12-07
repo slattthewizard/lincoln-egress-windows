@@ -21,7 +21,7 @@ faq:
 ---
 Picture this: a bag of leaves, three inches of April slush, and a curious dog all landing in your basement window well before breakfast. A cover stops that mess before it starts, but not every cover is built for Nebraska weather or a kid running across your yard. Choosing among window well cover types isn't just about looks. It's about drainage, safety, and whether the cover still lets you climb out in an emergency.
 
-Homeowners across Lincoln, Waverly, and Seward ask us the same question almost every week: which cover actually fits my well and my budget? The honest answer depends on your well's shape, how much foot traffic your yard sees, and whether the well sits under an egress bedroom window. Below, we'll walk through the real options, what they cost, and how to pick one that won't crack or cave in by next winter.
+Homeowners across Lincoln, Waverly, and Seward tend to ask the same question: which cover actually fits my well and my budget? The honest answer depends on your well's shape, how much foot traffic your yard sees, and whether the well sits under an egress bedroom window. Below, we'll walk through the real options, what they cost, and how to pick one that won't crack or cave in by next winter.
 
 If you already know your well needs work beyond a cover, our team offers free written estimates and can look at the whole system in one visit. Call [(402) 261-0485](tel:+14022610485) or reach out through our [contact page](/#contact) any time.
 
@@ -29,7 +29,7 @@ If you already know your well needs work beyond a cover, our team offers free wr
 
 A window well cover does three jobs at once. It keeps leaves, snow, and rain out of the well so the drain doesn't clog. It keeps kids and pets from falling into a hole that can be three or four feet deep. And on an egress well, it has to pop open from the inside without a key or a wrestling match.
 
-Skip the cover, or buy the wrong one, and you'll deal with soggy window frames, a musty basement smell, or worse. We've replaced more than a few window frames that rotted because a well filled with standing water for two winters straight. A $150-$600 cover is cheap insurance against that kind of repair bill.
+Skip the cover, or buy the wrong one, and you'll deal with soggy window frames, a musty basement smell, or worse. Window frames do rot when a well fills with standing water for two winters straight. A $150-$600 cover is cheap insurance against that kind of repair bill.
 
 Nebraska's freeze-thaw cycles are hard on covers too. Cheap plastic gets brittle in a January cold snap and can shatter under a snow load it handled fine in November. That's why picking the right window well cover types for your climate matters as much as picking the right size.
 
@@ -54,7 +54,7 @@ These are the covers most people picture: clear or tinted plastic domes that sna
 
 Polycarbonate is UV-resistant and won't rust, which is a real advantage over painted metal. The tradeoff is that it's not rated to hold weight. Step on one, or let a dog jump on it repeatedly, and it can crack or punch straight through. In an egress well, a cracked cover still has to release cleanly if someone needs to climb out, so a spiderwebbed or warped one should get swapped before it fails during an emergency.
 
-We replaced a bubble cover for Marcus in Waverly last October after three winters of heavy snow load finally split the plastic down the seam. His well sits right under his son's bedroom window, a full egress setup, so we didn't just patch it. We swapped it for a properly sized dome rated for his well's width, and the whole job ran $310 including the frame.
+Say you have a bubble cover in Waverly that three winters of heavy snow load finally split down the seam. If the well sits right under a son's bedroom window, a full egress setup, a patch isn't the answer. The better fix is swapping in a properly sized dome rated for the well's width, and a well cover add-on typically runs $150-$600.
 
 ## Metal Grate (Walk-On) Covers
 
@@ -62,7 +62,7 @@ If your window well sits near a mower path, a play area, or a spot where the dog
 
 The downside is weight and appearance. Grates are heavier to lift off for well cleaning, and some homeowners find the bar pattern less attractive than a clear dome. Powder-coated aluminum resists rust better than bare steel, which matters here given how many freeze-thaw cycles Nebraska wells go through each winter.
 
-In Beatrice, a family called us after their toddler's play set ended up positioned a few feet from an uncovered well. We measured, ordered a walk-on rated grate sized for their egress well, and installed it along with a quick check of the well's drainage gravel. Total came to $480, and it's the kind of job that pays for itself the first time someone forgets the well is there.
+Say a Beatrice family's toddler play set ends up positioned a few feet from an uncovered well. The fix is a walk-on rated grate sized for the egress well, plus a quick check of the well's drainage gravel. Walk-on grates typically run $250-$500 installed, and it's the kind of job that pays for itself the first time someone forgets the well is there.
 
 Need a broader look at how your whole drainage system holds up, not just the cover? Our [window well installation](/window-well-installation-lincoln/) team can inspect the gravel bed, drain line, and cover together in one visit, and you can book that through [/#contact](/#contact).
 
@@ -74,7 +74,7 @@ Custom covers cost more, generally $350-$600, because they're not mass-produced.
 
 Older galvanized wells in Lincoln's established neighborhoods, the kind installed in the 1960s and 1970s, are a common custom-fit case. Decades of settling can pull a well slightly out of round, and manufacturers didn't standardize sizes back then the way they do now. If your well predates the house's last remodel, it's worth having someone measure it in person rather than guessing off a tape measure and a catalog listing.
 
-Denise in Seward has an older bowed metal well under a bay-style egress window, a shape that no standard cover would seat against. We measured it during a routine [egress window installation](/egress-window-installation-lincoln/) visit and had a custom polycarbonate cover fabricated to match the curve. It ran $540, more than a standard bubble cover, but it finally stopped the puddling she'd fought for two rainy seasons.
+Say you have an older bowed metal well in Seward under a bay-style egress window, a shape that no standard cover would seat against. Measuring it during a routine [egress window installation](/egress-window-installation-lincoln/) visit and having a custom polycarbonate cover fabricated to match the curve runs $350-$600, more than a standard bubble cover, but it can finally stop puddling you've fought for two rainy seasons.
 
 ## How Lincoln's Freeze-Thaw Cycles Wreck the Wrong Cover
 

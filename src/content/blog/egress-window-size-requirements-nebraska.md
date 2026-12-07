@@ -67,15 +67,15 @@ A few patterns show up here. Sliders and single-hung windows almost never pass e
 
 If your existing window is a slider or single-hung under 36 inches wide, it's very likely too small no matter how it looks from the outside.
 
-## What This Looks Like in Real Lincoln-Area Basements
+## What This Looks Like in Lincoln-Area Basements
 
-The numbers get more concrete once you see them applied to actual houses.
+The numbers get more concrete once you see them applied to example houses.
 
-In Seward, a homeowner named Diane put her house on the market and got a note from the buyer's inspector flagging the basement bedroom window. It was a 24-inch slider that only opened 12 inches wide, giving her about 3.1 square feet of net clear opening, well under the 5.7 minimum. The crew enlarged the rough opening slightly and installed a 36-inch casement, which fixed the listing issue for $3,900.
+In Seward, say a homeowner puts a house on the market and gets a note from the buyer's inspector flagging the basement bedroom window. It's a 24-inch slider that only opens 12 inches wide, giving about 3.1 square feet of net clear opening, well under the 5.7 minimum. The fix is enlarging the rough opening slightly and installing a 36-inch casement, which is cut-in work, typically $3,500-$7,000.
 
-In Beatrice, a landlord named Tom was preparing a rental for a new tenant and assumed his basement window was fine because it measured 20 inches wide and 24 inches tall on the frame. It was a single-hung unit that only opened halfway, so the real net clear opening was under 4 square feet. Swapping it for a casement in the same existing opening ran $1,800, right in line with a straight swap.
+In Beatrice, picture a landlord preparing a rental for a new tenant who assumes the basement window is fine because it measures 20 inches wide and 24 inches tall on the frame. It's a single-hung unit that only opens halfway, so the real net clear opening is under 4 square feet. Swapping it for a casement in the same existing opening falls in the straight-swap range, typically $1,200-$3,000.
 
-In Ashland, a young family finishing their basement ordered a window online using the nominal size listed on the retailer's site, 30 by 24 inches, without checking net clear opening. Their contractor caught the problem before installation and upsized the order to a 36-inch casement instead. The full project, including the well and a new legal bedroom, came to $6,400. Catching the mistake before the window was mounted saved them a second trip and a second bill.
+In Ashland, imagine a young family finishing their basement who order a window online using the nominal size listed on the retailer's site, 30 by 24 inches, without checking net clear opening. If the contractor catches the problem before installation and upsizes the order to a 36-inch casement, the full project, including the well and a new legal bedroom, commonly runs $5,500-$9,500. Catching the mistake before the window is mounted saves a second trip and a second bill.
 
 Three different sizing mistakes, three different price tags, and all of them avoidable with a tape measure and the right math before ordering.
 
