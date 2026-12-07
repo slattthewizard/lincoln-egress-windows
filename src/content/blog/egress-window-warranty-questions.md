@@ -105,6 +105,8 @@ For general consumer protection on written warranties, the Federal Trade Commiss
 
 None of this replaces a real conversation about your specific project. Every job is a little different depending on the age of your home, the type of window well, and whether you're doing a new cut-in or replacing an existing opening. If you're weighing options, our comparison of [repair vs. replace for an egress window](/blog/repair-vs-replace-egress-window/) is a good place to start, and then [call (402) 261-0485](tel:+14022610485) or [get in touch](/#contact) for a free written estimate that spells out warranty coverage in plain terms before you sign anything.
 
+Related reading: [egress work and a builder's warranty](/blog/egress-window-builder-warranty/).
+
 ## Frequently Asked Questions
 
 ### What's the difference between a manufacturer warranty and a workmanship warranty on an egress window?

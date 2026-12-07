@@ -115,6 +115,8 @@ We install egress windows and window wells, and we pull the permit for that work
 
 If you want a cover or well that keeps people out and still lets everyone in the house get out, [request a free written estimate](/#contact) or call [(402) 261-0485](tel:+14022610485).
 
+Related reading: [the code rules for covers over egress wells](/blog/egress-window-well-cover-code/).
+
 ## Frequently Asked Questions
 
 ### Can I put a padlock on my window well cover?

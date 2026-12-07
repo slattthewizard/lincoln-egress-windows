@@ -111,6 +111,8 @@ For a deeper look at how egress window pricing breaks down piece by piece, see o
 
 You can also browse our full [window well installation](/window-well-installation-lincoln/) service page or our dedicated [egress window cost](/egress-window-cost/) page for more pricing detail specific to your project type.
 
+Related reading: [galvanized steel window wells](/blog/galvanized-steel-window-wells/).
+
 ## Frequently Asked Questions
 
 ### How much does window well installation cost in Lincoln, NE?

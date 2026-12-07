@@ -129,6 +129,8 @@ Our work centers on the well and the window. If you are replacing a worn well, t
 
 If you want a cover chosen to fit your actual well and window, [request a free written estimate](/#contact) or call [(402) 261-0485](tel:+14022610485).
 
+Related reading: [what code says about covers on egress window wells](/blog/egress-window-well-cover-code/).
+
 ## Frequently Asked Questions
 
 ### Is a bubble cover better than a flat cover for snow?

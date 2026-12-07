@@ -126,6 +126,8 @@ Usually yes, and for reasons beyond code compliance.
 
 **Light and livability.** A real window changes a basement room more than people expect, and [window well lighting options](/blog/window-well-lighting-options/) can extend that further.
 
+Related reading: [blinds and window treatments that keep egress clear](/blog/egress-window-blinds-treatments/).
+
 ## Frequently Asked Questions
 
 ### Can you install an egress window in a finished basement?

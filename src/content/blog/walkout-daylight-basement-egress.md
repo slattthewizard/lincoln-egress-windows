@@ -123,6 +123,8 @@ The expensive version of this mistake is discovering it after the basement is fi
 
 [Basement finishing and egress in Lincoln](/blog/basement-finishing-egress-lincoln/) covers planning the whole sequence.
 
+Related reading: [a basement egress door versus a window](/blog/basement-egress-door-vs-window/).
+
 ## Frequently Asked Questions
 
 ### Does a walkout basement need an egress window?

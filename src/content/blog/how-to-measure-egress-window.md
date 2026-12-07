@@ -145,6 +145,8 @@ If it fails by a little, an egress window replacement in the existing opening ca
 
 If it fails by a lot (a small hopper, a high sill, no well), the opening needs to be cut. A new egress window installation typically runs $3,500 to $7,000, or $5,500 to $9,500 for a full project with a well and finishing. Free written estimates are one call away: [request a free written estimate](/#contact).
 
+Related reading: [sliding egress windows and the clear-opening math](/blog/sliding-egress-window-code/).
+
 ## Frequently Asked Questions
 
 ### Where do you measure an egress window?

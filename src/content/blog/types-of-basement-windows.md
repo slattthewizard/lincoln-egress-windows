@@ -126,6 +126,8 @@ If you want more on measuring, our [basement window sizes](/blog/basement-window
 
 When you're ready for someone to look at yours, [request a free written estimate](/#contact). We'll tell you which type you have, whether it can be egress, and what changing it would involve.
 
+Related reading: [replacing glass block basement windows](/blog/glass-block-basement-window-replacement/).
+
 ## Frequently Asked Questions
 
 ### What are the most common types of basement windows?

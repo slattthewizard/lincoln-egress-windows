@@ -104,6 +104,8 @@ If the basement space is rented, the obligations are firmer and the security mea
 
 Everything above applies, with one addition: whatever release mechanism exists must be explained to the tenant and documented. [Rental property egress window inspection](/blog/rental-property-egress-window-inspection/) and [ADU basement conversions in Lincoln](/blog/adu-basement-conversion-egress-lincoln/) cover the broader requirements.
 
+Related reading: [screen options for egress windows](/blog/egress-window-screen-options/).
+
 ## Frequently Asked Questions
 
 ### Are egress windows a security risk?

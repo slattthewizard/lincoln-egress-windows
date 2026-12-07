@@ -94,6 +94,8 @@ Alarms aren't forever. They have a life span, usually marked on the unit, and th
 
 When you finish the basement bedroom, write down where each alarm is and when it was installed. It's a small thing that saves a lot of guessing years later.
 
+Related reading: [what the inspector checks at the egress final](/blog/egress-window-final-inspection/).
+
 ## Frequently Asked Questions
 
 ### Does a basement bedroom need its own smoke alarm?

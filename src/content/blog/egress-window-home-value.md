@@ -106,6 +106,8 @@ Whatever you spend, three things preserve it:
 
 If cost is the constraint rather than the decision, [egress window financing options](/blog/egress-window-financing-options/) covers ways to spread it.
 
+Related reading: [the egress checklist for buying a home with a basement bedroom](/blog/buying-home-basement-bedroom-egress-checklist/).
+
 ## Frequently Asked Questions
 
 ### Does an egress window increase home value?

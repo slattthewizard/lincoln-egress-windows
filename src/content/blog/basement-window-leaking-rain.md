@@ -114,6 +114,8 @@ If you have two or three of these going at once, which is common, fix the outsid
 
 If you want a second set of eyes on a basement window that leaks, [request a free written estimate](/#contact) and describe where the water shows up and how hard it was raining. We install egress windows and window wells in Lincoln, Ashland, Beatrice, Crete, Hickman, Seward and Waverly, and we will tell you plainly when the problem is outside what we do.
 
+Related reading: [fixing a rotted basement window sill](/blog/rotted-basement-window-sill/).
+
 ## Frequently Asked Questions
 
 ### Why does my basement window only leak during heavy rain?

@@ -119,6 +119,8 @@ If any one number fails, the hopper is not egress. If you are unsure, ask for a 
 
 Most hopper owners learn that the answer is no, and then a second question follows: is a bedroom actually planned? If the answer is no, leave the hopper in place and spend the money elsewhere. If the answer is yes, a cut-in is the route. When you are ready, [request a free written estimate](/#contact) and we will measure the opening and write up what it takes.
 
+Related reading: [egress windows versus ordinary basement windows](/blog/egress-window-vs-basement-window/).
+
 ## Frequently Asked Questions
 
 ### Is a basement hopper window an egress window?

@@ -128,6 +128,8 @@ A new cut-in with the window typically runs $3,500 to $7,000, and a complete Lin
 
 Before you pick a style, [request a free written estimate](/#contact) and we'll measure the opening, tell you what the numbers need to be, and give you the cost in writing.
 
+Related reading: [when a replacement window is exempt from full egress sizing](/blog/replacement-window-egress-exemption/).
+
 ## Frequently Asked Questions
 
 ### What is the minimum size of an egress window?

@@ -99,6 +99,8 @@ Ask about the window itself too. Vinyl frames, wood frames, and different glass 
 
 If you're planning a basement bedroom and want to understand the full cost picture before you commit, our post on [basement bedroom egress cost](/blog/basement-bedroom-egress-cost/) goes deeper into that specific scenario. When you're ready for real numbers on your house, call [(402) 261-0485](tel:+14022610485) or fill out our [contact form](/#contact) and we'll get a written estimate scheduled.
 
+Related reading: [egress window replacement costs in Lincoln](/blog/egress-window-replacement-cost-lincoln/).
+
 ## Frequently Asked Questions
 
 ### How much does an egress window cost in Lincoln, NE?

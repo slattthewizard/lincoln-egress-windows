@@ -116,6 +116,8 @@ Setting the code aside, an egress window in a basement with no bedroom earns its
 
 **Resale.** A finished basement with a proper egress opening is easier to describe accurately and less likely to generate inspection findings. [Does an egress window add value](/blog/egress-window-home-value/) covers where the return actually comes from.
 
+Related reading: [adding egress when converting a crawl space](/blog/egress-window-crawl-space-conversion/).
+
 ## Frequently Asked Questions
 
 ### Does a finished basement need an egress window if there's no bedroom?

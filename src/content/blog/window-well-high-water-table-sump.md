@@ -97,6 +97,8 @@ Any work that means cutting into finished walls or a slab to trace or replace dr
 
 If you're planning a new well or want an existing one evaluated before another wet season, our [window well installation](/window-well-installation-lincoln/) page covers what we handle directly.
 
+Related reading: [egress windows and radon in Nebraska](/blog/egress-window-radon-nebraska/).
+
 ## Frequently Asked Questions
 
 ### Why does a window well flood on a lot with a high water table?

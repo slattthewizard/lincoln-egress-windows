@@ -106,6 +106,8 @@ Those shortcuts compound. Water finds the low spot. A slightly-off opening means
 
 If you're partway into a DIY egress window project and something feels off, whether it's water pooling, a crack you didn't expect, or a window that won't seat right, stop before you go further. A quick call often costs nothing and can save you from turning a small fix into a big one. Reach us through [our contact page](/#contact) or at [(402) 261-0485](tel:+14022610485). Mention it if you're working to a closing deadline or dealing with storm damage.
 
+Related reading: [what egress window kits do and don't include](/blog/egress-window-kits/).
+
 ## Frequently Asked Questions
 
 ### Can I install an egress window myself without a permit?

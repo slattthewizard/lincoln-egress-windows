@@ -95,6 +95,8 @@ It's still worth confirming the exact requirement on your specific permit before
 
 If you'd rather skip the back and forth and just get a number you can trust, [contact us](/#contact) or call [(402) 261-0485](tel:+14022610485). We measure the well against the actual code minimums before we quote, so you're not guessing whether 34 inches is close enough.
 
+Related reading: [egress windows under a deck](/blog/egress-window-under-deck/).
+
 ## Frequently Asked Questions
 
 ### What is the minimum size for a window well in Nebraska?
