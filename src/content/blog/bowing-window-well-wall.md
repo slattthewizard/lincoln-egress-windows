@@ -21,7 +21,7 @@ faq:
 ---
 Look at your basement window well from a few feet back. Does the wall curve inward like someone is pushing on it from the outside? That's not your imagination, and it won't fix itself.
 
-Window well wall bowing is one of the clearest signs that soil pressure, rust, or bad drainage is winning the fight against your well. Left alone, a bowing wall can crack, buckle, or collapse into the window itself. In Lincoln and the surrounding towns, we see this most in older corrugated steel wells that have been in the ground since the house was built.
+Window well wall bowing is one of the clearest signs that soil pressure, rust, or bad drainage is winning the fight against your well. Left alone, a bowing wall can crack, buckle, or collapse into the window itself. In Lincoln and the surrounding towns, this shows up most in older corrugated steel wells that have been in the ground since the house was built.
 
 The good news is that a bowing wall almost never means your foundation is in danger. It usually means the well itself has failed and needs to be replaced or reinforced. Here's what causes it, how to tell how bad it is, and what it actually costs to fix in Southeast Nebraska.
 
@@ -31,7 +31,7 @@ If your well wall is already curved more than an inch or two, don't wait on this
 
 A window well is basically a thin metal or plastic shield holding back a wall of dirt. When that dirt pushes harder than the well can resist, the wall bows. There are a handful of usual suspects.
 
-**Saturated soil.** Nebraska clay soil expands when it's wet and contracts when it dries out. After heavy spring rain or fast snowmelt, saturated clay can weigh far more than dry soil and push directly against the well wall. This is the single biggest cause of window well wall bowing we see on service calls.
+**Saturated soil.** Nebraska clay soil expands when it's wet and contracts when it dries out. After heavy spring rain or fast snowmelt, saturated clay can weigh far more than dry soil and push directly against the well wall. This is the single biggest cause of window well wall bowing.
 
 **Freeze-thaw cycling.** Water that seeps into the soil around a well freezes in the winter and expands. Cycle that enough winters in a row and the repeated pressure will slowly warp even a well that was installed correctly. Nebraska's freeze-thaw swings are hard on wells the same way they're hard on driveways and sidewalks.
 
@@ -71,15 +71,15 @@ Corrugated steel is still the most common well in older Lincoln neighborhoods be
 
 Whatever material you land on, proper backfill and drainage still matter more than the well itself. A great well installed on wet, poorly compacted soil will eventually bow too.
 
-## Real Lincoln-Area Bowing Window Well Repairs and What They Cost
+## Typical Lincoln-Area Bowing Window Well Repairs and What They Cost
 
-Here's what this actually looks like on real houses around here.
+Here's what this typically looks like on houses around here.
 
-In Waverly, a homeowner named Dan noticed his 1980s corrugated well had a noticeable inward curve after a wet April. Up close, the rust was worse than it looked from a distance, with several holes near the base. We pulled the old well, regraded the backfill, and installed a new powder-coated steel well for $950, finished in an afternoon.
+Say a Waverly homeowner notices their 1980s corrugated well has an inward curve after a wet April. Up close, the rust is often worse than it looks from a distance, with several holes near the base. The usual fix is pulling the old well, regrading the backfill, and setting a new powder-coated steel well, which is commonly a one-afternoon job.
 
-Out in Hickman, the Petersons had heavy clay soil pushing their well wall in almost two inches on one side, enough that the window itself was starting to bind. That job needed a full well replacement plus regrading and a new gravel drainage bed underneath, which ran $1,400 total. Two years later, the wall is still straight.
+Out in Hickman, picture heavy clay soil pushing a well wall in almost two inches on one side, enough that the window itself starts to bind. That calls for a full well replacement plus regrading and a new gravel drainage bed underneath, and it lands toward the top of the typical range below.
 
-In Beatrice, Maria's well wasn't bowed badly yet, just starting to curve after spring flooding backed water up against it. Because we caught it early, a $600 poly well swap and about $200 in drainage correction solved it before it became a bigger job. That's the range you want to land in if you catch a bowing wall in its early stages.
+In Beatrice, say a well isn't bowed badly yet, just starting to curve after spring flooding backed water up against it. Caught that early, a poly well swap plus some drainage correction can solve it before it becomes a bigger job. That's the end of the range you want to land in if you catch a bowing wall in its early stages.
 
 Across most Lincoln-area jobs, straightforward window well replacement runs **$600 to $1,500**, depending on well material and how much drainage work is needed. If the bowing has already cracked the foundation wall behind it, that's a separate structural repair and a different conversation, one that usually needs a foundation specialist alongside the window well work.
 

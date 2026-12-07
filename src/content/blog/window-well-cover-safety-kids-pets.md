@@ -47,7 +47,7 @@ Insect screening and light plastic mesh sit at the bottom of the scale, below ev
 
 Step or fall onto a mesh cover and it either tears immediately or the frame it's stapled to gives way. Either result puts the same person or pet into the well the mesh was supposed to protect them from, just with torn screening tangled around them on the way down. If your current cover is a screen or anything held on with clips meant for keeping out debris rather than weight, treat it as no cover at all for safety purposes.
 
-A homeowner in Waverly called us after a padlocked flat cover cracked under a dog jumping onto it repeatedly. The well sat under a basement bedroom window, so the padlock itself was a separate problem beyond the cracked plastic. We replaced it with a walk-on rated, hinged cover with an interior release, which ran $310 installed.
+Say a Waverly homeowner has a padlocked flat cover that cracks under a dog jumping onto it repeatedly. If the well sits under a basement bedroom window, the padlock itself is a separate problem beyond the cracked plastic. The fix is a walk-on rated, hinged cover with an interior release, which fits within the $150 to $600 range for covers.
 
 ## The Rule That Never Bends: No Locks, No Screws, No Keys
 
@@ -55,7 +55,7 @@ This is the rule most people get wrong, usually with good intentions. A cover ov
 
 A padlock defeats that instantly, even if the person who installed it planned to leave a spare key nearby. So does screwing the cover down at the corners, welding a grate shut, or choosing a cover that requires two hands and a running start to lift from below while standing in a dark, four-foot well.
 
-An owner in Hickman had screwed a metal grate to the well's frame after a close call with a toddler in the yard. The grate itself was appropriately rated and a good choice. The screws were the problem, since anyone trying to exit through that window in an emergency would have been sealed in. Swapping the fixed screws for a hinged, quick-release latch cost about $180 in hardware and labor and solved both problems at once.
+A common case in Hickman: an owner screws a metal grate to the well's frame after a close call with a toddler in the yard. The grate itself is appropriately rated and a good choice. The screws are the problem, since anyone trying to exit through that window in an emergency would be sealed in. Swapping the fixed screws for a hinged, quick-release latch solves both problems at once.
 
 If your basement is also where the household plans to shelter during severe weather, this rule matters even more. Our guide to [tornado safe rooms and basement window wells](/blog/tornado-safe-room-basement-window-well/) covers how a shelter plan and an egress window need to work together, not against each other.
 
@@ -77,7 +77,7 @@ A well outside a laundry room or unfinished storage area is a different case. If
 
 That doesn't mean the fall hazard goes away. A four-foot drop into a utility well is exactly as dangerous to a toddler or a dog whether or not a bedroom sits behind the glass. The cover still needs to stop a fall. It just doesn't need to satisfy the same interior-release standard.
 
-A family in Crete asked us to look at a well outside their mechanical room after their dog nearly went in chasing a squirrel. Because no bedroom sat behind that window, we installed a secured, walk-on rated grate without an interior release, at $260 installed, and it has held up through two winters without issue.
+Say a Crete family has a well outside their mechanical room and their dog nearly goes in chasing a squirrel. Because no bedroom sits behind that window, a secured, walk-on rated grate without an interior release can be an appropriate fix, and it typically falls within the $150 to $600 range for covers.
 
 If you're not sure which category your well falls into, call [(402) 261-0485](tel:+14022610485) or send a couple of photos through [/#contact](/#contact) and we'll tell you before you buy anything.
 

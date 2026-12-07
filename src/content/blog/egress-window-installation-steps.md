@@ -21,7 +21,7 @@ faq:
 ---
 Picture this: your basement has the square footage for a fourth bedroom, but the only window down there is a hopper you could barely fit a cat through. Before that room is legally a bedroom, it needs a real way out in a fire or emergency, and that means walking through the actual egress window installation steps instead of guessing at what a crew is doing in your yard for two days.
 
-Homeowners across Lincoln and the surrounding towns ask us some version of the same question almost every week: how long does this take, what happens on cut-in day, and what does it cost start to finish? This guide walks through every stage of the process, from the first site visit to the final inspection sign-off. The concrete-cutting portion gets its own deep dive in [our article on the egress window cut-in process](/blog/egress-window-cut-in-process/), since that single day deserves more detail than fits here. Consider this the map, and that article the zoomed-in view of one stop on it.
+Homeowners across Lincoln and the surrounding towns tend to ask the same questions: how long does this take, what happens on cut-in day, and what does it cost start to finish? This guide walks through every stage of the process, from the first site visit to the final inspection sign-off. The concrete-cutting portion gets its own deep dive in [our article on the egress window cut-in process](/blog/egress-window-cut-in-process/), since that single day deserves more detail than fits here. Consider this the map, and that article the zoomed-in view of one stop on it.
 
 ## The Egress Window Installation Steps, Start to Finish
 
@@ -73,17 +73,17 @@ The last stop is the county inspector, who checks the clear opening dimensions, 
 
 Curious how long all of this actually takes on a real calendar, not just a step list? The timeline usually runs two to four weeks total, with permit review eating up more of that than the physical work does, which is exactly why we cover scheduling in more detail below.
 
-## What Egress Window Installation Steps Look Like in Real Lincoln Basements
+## What Egress Window Installation Steps Look Like in Typical Lincoln Basements
 
-The step list reads the same on paper for every house. In practice, every basement throws its own wrinkle into the process. Here's how it's played out for three homeowners in our service area recently.
+The step list reads the same on paper for every house. In practice, every basement throws its own wrinkle into the process. Here are three typical scenarios in our service area.
 
-In Waverly, a homeowner named Dale wanted to finish his basement into a two-bedroom rental unit but only had small hopper windows down there, no legal egress at all. That meant a full new cut-in on both rooms: excavation, concrete cutting, new openings, wells, and drainage tied into the yard's existing slope. The complete project, including both windows, both wells, and finish work around each opening, came to $12,400 for the pair, which worked out to roughly $6,200 per bedroom, right in line with what a full Lincoln cut-in typically runs with well and finishing included.
+Say a Waverly homeowner wants to finish a basement into a two-bedroom rental unit but only has small hopper windows down there, no legal egress at all. That means a full new cut-in on both rooms: excavation, concrete cutting, new openings, wells, and drainage tied into the yard's existing slope. Each bedroom is its own full project with a window, well, and finish work around the opening, so each one commonly runs $5,500 to $9,500 for a full Lincoln cut-in.
 
-In Crete, a family selling their home got a pre-listing inspection that flagged their basement bedroom window as too small to meet current egress dimensions, even though a window was already there. That's a replacement-in-existing-opening job, not a cut-in, since the foundation opening itself just needed to be enlarged slightly and fitted with a code-sized unit. That job ran $2,650 and closed out about two weeks before their closing date, with the permit and final inspection both squeezed in on a tight schedule.
+In Crete, picture a family selling their home whose pre-listing inspection flags the basement bedroom window as too small to meet current egress dimensions, even though a window is already there. That's a replacement-in-existing-opening job, not a cut-in, when the foundation opening itself only needs to be enlarged slightly and fitted with a code-sized unit. That kind of job typically runs $1,200 to $3,000, but with a closing date looming, the permit and final inspection have to be squeezed in on a tight schedule.
 
-In Seward, a landlord converting a basement storage room into a legal bedroom for a rental property ran into a two-week permit delay because the original well plan didn't meet the 36-inch horizontal projection requirement and had to be resubmitted. It's a good reminder that the planning step isn't a formality. Once the revised plan was approved, the physical work, cut-in through finishing, took four days, and the whole project landed at $5,800.
+In Seward, say a landlord converting a basement storage room into a legal bedroom for a rental property hits a two-week permit delay because the original well plan didn't meet the 36-inch horizontal projection requirement and has to be resubmitted. It's a good reminder that the planning step isn't a formality. Once the revised plan is approved, the physical work, cut-in through finishing, can take just a few days.
 
-None of these homeowners started the process expecting the permit stage or the well sizing to be the part that shaped their timeline the most, but for two of the three, it was.
+Few homeowners start the process expecting the permit stage or the well sizing to be the part that shapes their timeline the most, but it often is.
 
 ## Egress Window Installation Cost by Step
 

@@ -21,7 +21,7 @@ faq:
 ---
 Your window well cover cracked over the winter, or maybe there was never one there at all, and now you just want a number before you call anyone. Window well cover cost in the Lincoln area runs $150 to $600 installed for most homes. That's a wide range, and the width has nothing to do with who you hire. It comes down to your well's size, the cover's material, and whether the well underneath is still in good shape.
 
-This guide walks through what pushes a cover toward the low end of that range versus the top, when a "cover" quote is actually pointing at a bigger well problem, and what real jobs around Lincoln, Waverly, Hickman, Seward, Crete, Beatrice, and Ashland have run recently.
+This guide walks through what pushes a cover toward the low end of that range versus the top, when a "cover" quote is actually pointing at a bigger well problem, and what typical jobs around Lincoln, Waverly, Hickman, Seward, Crete, Beatrice, and Ashland run.
 
 If you're still deciding what style of cover fits your well, our [window well cover types](/blog/window-well-cover-types/) guide walks through flat, dome, mesh, and custom options in more depth than we'll cover here. This article is about the number on the invoice, not the shape of the plastic.
 
@@ -62,13 +62,13 @@ If your well shows any of that, a bigger cover budget won't fix it. There's noth
 
 A cracked or storm-damaged cover on a well that's still square and solid is a different, cheaper problem. If yours snapped or split but the well underneath looks fine, our [cracked window well cover replacement](/blog/cracked-window-well-cover-replacement/) guide walks through repair versus replace for that specific situation.
 
-## Three Lincoln-Area Cover Jobs and What They Ran
+## Three Typical Lincoln-Area Cover Jobs and What They Run
 
-Take a 1990s split-level in Hickman. The bubble cover had gone brittle and split apart under a heavy snow load, but the well underneath was still square and solid. That made the call easy: a heavier-gauge polycarbonate cover sized to the existing frame, installed for $245.
+Take a 1990s split-level in Hickman. Say the bubble cover has gone brittle and split apart under a heavy snow load, but the well underneath is still square and solid. That makes the call easy: a heavier-gauge polycarbonate cover sized to the existing frame, which lands at the low end of the $150 to $600 range.
 
-An older well in Crete told a different story. Decades of settling had pushed it slightly out of round, which happens a lot in that town's older housing stock, and no stock cover would seat against it without leaving gaps. The fix was a custom-fabricated cover measured to the well's actual shape. That job ran $565, near the top of the range, but the well itself never had to be touched.
+An older well in Crete tells a different story. Decades of settling can push it slightly out of round, which happens a lot in that town's older housing stock, and no stock cover will seat against it without leaving gaps. The fix is a custom-fabricated cover measured to the well's actual shape. That lands near the top of the cover range, but the well itself never has to be touched.
 
-Then there's a 1970s ranch in Waverly, on its way to a home inspection ahead of a sale. The basement bedroom well had rust working through the paint and a gap where the wall had eased away from the foundation. No inspector was going to sign off on a new cover bolted to a failing well, so the job turned into a full replacement, cover included, for $875.
+Then there's a 1970s ranch in Waverly, headed for a home inspection ahead of a sale. Say the basement bedroom well has rust working through the paint and a gap where the wall has eased away from the foundation. No inspector is going to sign off on a new cover bolted to a failing well, so the job turns into a full replacement, cover included, in the $600 to $1,500 range.
 
 If any of that sounds close to your situation, [request a free written estimate](/#contact) or call **(402) 261-0485**. We'll tell you honestly whether you're looking at a cover or a bigger fix.
 

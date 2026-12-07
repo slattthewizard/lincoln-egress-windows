@@ -21,7 +21,7 @@ faq:
 ---
 Push on a clear plastic dome from inside a basement bedroom and it usually pops loose with one hand, even for a kid. Push on a metal grate that has sat through ten Nebraska winters with rusted-solid clips, and it might not move at all. That difference, not the color or the price tag, is the real question behind metal vs plastic window well covers.
 
-Homeowners in Lincoln, Waverly, and Hickman ask us this almost every week, usually after a home inspection flags a stuck or cracked cover, or after they notice how dark a basement bedroom feels compared to the room above it. The honest answer is that steel and aluminum grates and polycarbonate or acrylic domes solve different problems, and Nebraska's weather punishes both in different ways.
+Homeowners in Lincoln, Waverly, and Hickman often ask this, usually after a home inspection flags a stuck or cracked cover, or after they notice how dark a basement bedroom feels compared to the room above it. The honest answer is that steel and aluminum grates and polycarbonate or acrylic domes solve different problems, and Nebraska's weather punishes both in different ways.
 
 This is strictly about the cover material, not the well underneath it. If you're also comparing steel vs polyethylene for the well walls themselves, that's a separate product with its own tradeoffs; see our [window well material comparison](/blog/window-well-material-comparison/) guide. And if you haven't settled on a cover style yet (flat, dome, hinged, or custom) our [window well cover types](/blog/window-well-cover-types/) post walks through the shapes before you get to material.
 
@@ -43,7 +43,7 @@ Clear polycarbonate and acrylic domes let daylight reach the window almost unobs
 
 Steel and aluminum grates block a meaningful share of that light. The bars themselves shade the window, and even a wide-gap grate casts a pattern across the glass for most of the day. In a basement bedroom that already gets less natural light than the rest of the house, that difference is noticeable within the first week of living with it.
 
-A homeowner finishing a basement bedroom in Crete told us the grate cover on the model home next door made the room feel more like a stairwell than a bedroom. She chose a bubble-style acrylic dome instead, in the $180 to $260 range, and kept the metal option for a utility window well on the other side of the house where light didn't matter.
+Say you're finishing a basement bedroom in Crete and a grate cover makes the room feel more like a stairwell than a bedroom. A bubble-style acrylic dome is the better fit there, with the metal option kept for a utility window well on the other side of the house where light doesn't matter.
 
 ## Snow and Ice Load: Which Cover Holds Up in a Nebraska Winter
 
@@ -53,7 +53,7 @@ Steel and aluminum grates are rated for real weight. A quality metal cover holds
 
 Polycarbonate and acrylic domes flex under load by design, which is part of how they shed snow. But repeated freeze and thaw cycles work at the plastic's edges and fasteners, and a dome that already has UV damage can crack under a load it would have shrugged off when new.
 
-A Beatrice homeowner replaced a five-year-old acrylic dome after a February ice storm caved in one side while the cover was still buried under snow from the week before. The dome had gone slightly cloudy from sun exposure the summer before, and that brittleness is likely what let it fail instead of flexing. A new metal grate cover, sized for the well and rated for snow load, ran $310 installed.
+A common case in Beatrice: a five-year-old acrylic dome caves in on one side during a February ice storm while the cover is still buried under snow from the week before. The dome had gone slightly cloudy from sun exposure the summer before, and that brittleness is likely what lets it fail instead of flexing. A new metal grate cover, sized for the well and rated for snow load, is a typical fix within the $150 to $600 range for covers.
 
 ## UV Yellowing, Brittleness, and Rust at the Fasteners
 
@@ -63,7 +63,7 @@ Polycarbonate and acrylic break down under ultraviolet light. A clear cover that
 
 Steel and aluminum don't yellow, but they're on their own clock. Even galvanized or powder-coated steel rusts eventually, especially at the screws, hinges, and clips that hold the cover to the well frame. Rust in a fastener swells it slightly and can seize the hinge shut. That's exactly the failure you can't afford on an egress cover.
 
-A homeowner in Ashland found this out during a home inspection ahead of a sale. The metal cover over her basement bedroom's window looked fine from the yard, but the hinge had rusted enough that the inspector couldn't lift it without pliers. Swapping the hardware and adding a stainless replacement cover cost her $265, cheap compared to the closing delay it prevented.
+Say an Ashland homeowner finds this out during a home inspection ahead of a sale. The metal cover over the basement bedroom's window looks fine from the yard, but the hinge has rusted enough that the inspector can't lift it without pliers. Swapping the hardware or adding a replacement cover is typically a small cost within that $150 to $600 range, cheap compared to a closing delay.
 
 Our [cracked window well cover replacement](/blog/cracked-window-well-cover-replacement/) post goes deeper into how to tell whether a plastic cover has crossed from cosmetic yellowing into structural risk.
 
@@ -85,7 +85,7 @@ Metal grates read as more secure because they look harder to force, and a welded
 
 Polycarbonate and acrylic domes are easier to release from inside, which is good for escape and less good for keeping someone out. A determined person can crack an aging, sun-brittled dome faster than they can defeat a metal grate. A newer, impact-rated polycarbonate cover closes most of that gap.
 
-The safest approach we see in Lincoln yards is a cover with an interior release that needs no tool, paired with a latch that resists outside tampering but doesn't require force to open from inside. That combination exists in both materials. It just has to be specified, not assumed. The [Consumer Product Safety Commission](https://www.cpsc.gov) publishes general guidance on window well hazards worth a look if young kids or pets use the yard.
+The safest approach in Lincoln yards is a cover with an interior release that needs no tool, paired with a latch that resists outside tampering but doesn't require force to open from inside. That combination exists in both materials. It just has to be specified, not assumed. The [Consumer Product Safety Commission](https://www.cpsc.gov) publishes general guidance on window well hazards worth a look if young kids or pets use the yard.
 
 If you'd rather have someone walk your well and tell you which option actually fits, [reach out through our contact page](/#contact) or call **(402) 261-0485** for a free written estimate.
 

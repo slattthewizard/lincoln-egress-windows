@@ -19,7 +19,7 @@ faq:
   - question: "Will a clogged window well drain cause basement flooding?"
     answer: "It can. Water that can't drain out of the well will eventually find the path of least resistance, which is often the seal around your basement window. Over time this leads to leaks, and in freeze-thaw conditions it can also put pressure on the well wall itself. Clearing the drain early is a lot cheaper than dealing with basement water damage later."
 ---
-Two inches of rain fell on Lincoln overnight, and by morning the window well outside your basement bedroom is a soup of mud, leaves, and standing water pressing against the glass. That's what a clogged window well drain looks like in real life, and it's one of the most common calls we get every spring.
+Two inches of rain fell on Lincoln overnight, and by morning the window well outside your basement bedroom is a soup of mud, leaves, and standing water pressing against the glass. That's what a clogged window well drain looks like in real life, and it's one of the most common spring problems.
 
 The good news: a window well drain clogged with debris is usually fixable in an afternoon, and keeping it clear afterward takes maybe ten minutes a season. The bad news is that if you ignore it, that standing water doesn't just sit there. It seeps around the window seal, pools against your foundation, and can eventually leak into the room you were counting on as a legal bedroom.
 
@@ -63,7 +63,7 @@ If the ground around your window well slopes toward the house instead of away fr
 
 A missing or damaged window well cover is the other big one. Covers keep out the leaves and dirt that cause clogs to begin with, and they also stop the well from filling like a rain barrel during a downpour. If your cover is cracked, sagging, or missing altogether, you're fighting the clog problem over and over instead of preventing it. Covers and ladders typically run $150-$600 installed depending on well size and material.
 
-**Mini-story:** A homeowner in Waverly called us after her basement bedroom window well flooded twice in one spring. We found the drain wasn't clogged at all, the well had no drain, and the yard graded straight toward the foundation. We regraded the area and installed a proper drained well with a cover for $1,350, and she hasn't had standing water since. If your well needs a full rebuild rather than a repair, our [window well installation](/window-well-installation-lincoln/) page covers what that process looks like.
+**A common case:** Say a Waverly homeowner's basement bedroom window well floods twice in one spring. On inspection the drain isn't clogged at all, because the well has no drain, and the yard grades straight toward the foundation. The usual fix is regrading the area and installing a properly drained well with a cover, which brings the standing water to an end. If your well needs a full rebuild rather than a repair, our [window well installation](/window-well-installation-lincoln/) page covers what that process looks like.
 
 ## Repair vs. Full Window Well Replacement
 
@@ -89,7 +89,7 @@ A little maintenance twice a year keeps this from becoming a recurring headache.
 
 **After any heavy rain:** Take thirty seconds to glance at your window wells. Standing water that doesn't drain within a day is your early warning sign, long before it becomes a flooded basement.
 
-**Mini-story:** In Hickman, a family started doing a two-minute drain check every time they mowed the lawn, about every 10 days in growing season. Small habit, but it meant they caught a slow drain three years running before it ever became standing water, and never had a service call for flooding.
+**Try this habit:** Picture a Hickman family doing a two-minute drain check every time they mow the lawn, about every 10 days in growing season. It's a small habit, but it catches a slow drain before it ever becomes standing water.
 
 We put together a full seasonal walkthrough in our [window well drainage maintenance checklist](/blog/window-well-drainage-maintenance-checklist/) if you want to build this into your routine.
 
@@ -101,7 +101,7 @@ Call a pro if the drain line runs under concrete, a patio, or a walkway, since t
 
 There's also the legal angle to keep in mind. If that window well serves a basement bedroom, a chronically flooded well isn't just a maintenance nuisance, it can mean the window and opening no longer meet egress requirements, which matters at resale. The [Nebraska State Fire Marshal](https://sfm.nebraska.gov/) and local building codes both point back to the International Residential Code for egress window and well standards, and the [U.S. EPA's guidance on foundation drainage](https://www.epa.gov/sites/default/files/2014-08/documents/mold_remediation_in_schools_and_commercial_buildings_2.pdf) is a useful reference for why chronic moisture near a foundation matters beyond just the window itself. If you're not sure whether your setup would pass, our post on [what counts as a legal bedroom in Nebraska](/blog/what-counts-as-a-legal-bedroom-nebraska/) walks through the requirements.
 
-**Mini-story:** A seller in Crete had a home inspection flag a flooded window well right before closing. The buyer's inspector couldn't tell if it was a simple clog or a structural drainage failure, and the deal stalled for a week. We got out there, found a crushed drain pipe from an old tree root, fixed it for $950, and the sale closed on schedule.
+**A common case:** Say a seller in Crete has a home inspection flag a flooded window well right before closing. The buyer's inspector can't tell if it's a simple clog or a structural drainage failure, and the deal stalls. Digging it out and finding a drain pipe crushed by an old tree root, then repairing it, is a typical fix that gets the sale back on schedule.
 
 If you're already past the point of a garden hose and a shop vac, or you just don't want to deal with digging around your foundation, [reach out to our team](/#contact) or call [(402) 261-0485](tel:+14022610485). We give free written estimates and can usually tell you over the phone whether it's a quick fix or something bigger.
 
