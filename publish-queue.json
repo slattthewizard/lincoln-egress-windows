@@ -501,7 +501,8 @@
   },
   {
     "draft": "drafts/basement-fire-escape-plan-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-08T03:51:41.870418Z"
   },
   {
     "draft": "drafts/split-level-egress-windows-2026-11-23.md",
