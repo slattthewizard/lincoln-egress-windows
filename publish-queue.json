@@ -516,7 +516,8 @@
   },
   {
     "draft": "drafts/prepare-basement-for-egress-installation-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-11T07:21:13.238871Z"
   },
   {
     "draft": "drafts/finishing-egress-window-interior-2026-11-23.md",
